@@ -1,0 +1,725 @@
+JOB FIT_000 condor/peak_selection_transfer.sub
+VARS FIT_000 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_000 CPU
+JOB FIT_001 condor/peak_selection_transfer.sub
+VARS FIT_001 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_001 CPU
+JOB FIT_002 condor/peak_selection_transfer.sub
+VARS FIT_002 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_002 CPU
+JOB FIT_003 condor/peak_selection_transfer.sub
+VARS FIT_003 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_003 CPU
+JOB FIT_004 condor/peak_selection_transfer.sub
+VARS FIT_004 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_004 CPU
+JOB FIT_005 condor/peak_selection_transfer.sub
+VARS FIT_005 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_005 GPU
+JOB FIT_006 condor/peak_selection_transfer.sub
+VARS FIT_006 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_006 GPU
+JOB FIT_007 condor/peak_selection_transfer.sub
+VARS FIT_007 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_007 GPU
+JOB FIT_008 condor/peak_selection_transfer.sub
+VARS FIT_008 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_008 GPU
+JOB FIT_009 condor/peak_selection_transfer.sub
+VARS FIT_009 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_009 GPU
+JOB FIT_010 condor/peak_selection_transfer.sub
+VARS FIT_010 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_010 CPU
+JOB FIT_011 condor/peak_selection_transfer.sub
+VARS FIT_011 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_011 CPU
+JOB FIT_012 condor/peak_selection_transfer.sub
+VARS FIT_012 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_012 CPU
+JOB FIT_013 condor/peak_selection_transfer.sub
+VARS FIT_013 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_013 CPU
+JOB FIT_014 condor/peak_selection_transfer.sub
+VARS FIT_014 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_014 CPU
+JOB FIT_015 condor/peak_selection_transfer.sub
+VARS FIT_015 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_015 GPU
+JOB FIT_016 condor/peak_selection_transfer.sub
+VARS FIT_016 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_016 GPU
+JOB FIT_017 condor/peak_selection_transfer.sub
+VARS FIT_017 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_017 GPU
+JOB FIT_018 condor/peak_selection_transfer.sub
+VARS FIT_018 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_018 GPU
+JOB FIT_019 condor/peak_selection_transfer.sub
+VARS FIT_019 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__wt_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_019 GPU
+JOB FIT_020 condor/peak_selection_transfer.sub
+VARS FIT_020 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_020 CPU
+JOB FIT_021 condor/peak_selection_transfer.sub
+VARS FIT_021 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_021 CPU
+JOB FIT_022 condor/peak_selection_transfer.sub
+VARS FIT_022 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_022 CPU
+JOB FIT_023 condor/peak_selection_transfer.sub
+VARS FIT_023 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_023 CPU
+JOB FIT_024 condor/peak_selection_transfer.sub
+VARS FIT_024 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_024 CPU
+JOB FIT_025 condor/peak_selection_transfer.sub
+VARS FIT_025 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_025 GPU
+JOB FIT_026 condor/peak_selection_transfer.sub
+VARS FIT_026 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_026 GPU
+JOB FIT_027 condor/peak_selection_transfer.sub
+VARS FIT_027 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_027 GPU
+JOB FIT_028 condor/peak_selection_transfer.sub
+VARS FIT_028 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_028 GPU
+JOB FIT_029 condor/peak_selection_transfer.sub
+VARS FIT_029 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_029 GPU
+JOB FIT_030 condor/peak_selection_transfer.sub
+VARS FIT_030 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_030 CPU
+JOB FIT_031 condor/peak_selection_transfer.sub
+VARS FIT_031 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_031 CPU
+JOB FIT_032 condor/peak_selection_transfer.sub
+VARS FIT_032 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_032 CPU
+JOB FIT_033 condor/peak_selection_transfer.sub
+VARS FIT_033 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_033 CPU
+JOB FIT_034 condor/peak_selection_transfer.sub
+VARS FIT_034 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_034 CPU
+JOB FIT_035 condor/peak_selection_transfer.sub
+VARS FIT_035 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_035 GPU
+JOB FIT_036 condor/peak_selection_transfer.sub
+VARS FIT_036 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_036 GPU
+JOB FIT_037 condor/peak_selection_transfer.sub
+VARS FIT_037 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_037 GPU
+JOB FIT_038 condor/peak_selection_transfer.sub
+VARS FIT_038 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_038 GPU
+JOB FIT_039 condor/peak_selection_transfer.sub
+VARS FIT_039 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_039 GPU
+JOB FIT_040 condor/peak_selection_transfer.sub
+VARS FIT_040 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_040 CPU
+JOB FIT_041 condor/peak_selection_transfer.sub
+VARS FIT_041 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_041 CPU
+JOB FIT_042 condor/peak_selection_transfer.sub
+VARS FIT_042 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_042 CPU
+JOB FIT_043 condor/peak_selection_transfer.sub
+VARS FIT_043 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_043 CPU
+JOB FIT_044 condor/peak_selection_transfer.sub
+VARS FIT_044 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_044 CPU
+JOB FIT_045 condor/peak_selection_transfer.sub
+VARS FIT_045 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_045 GPU
+JOB FIT_046 condor/peak_selection_transfer.sub
+VARS FIT_046 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_046 GPU
+JOB FIT_047 condor/peak_selection_transfer.sub
+VARS FIT_047 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_047 GPU
+JOB FIT_048 condor/peak_selection_transfer.sub
+VARS FIT_048 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_048 GPU
+JOB FIT_049 condor/peak_selection_transfer.sub
+VARS FIT_049 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__other_stratified" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_049 GPU
+JOB FIT_050 condor/peak_selection_transfer.sub
+VARS FIT_050 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_050 CPU
+JOB FIT_051 condor/peak_selection_transfer.sub
+VARS FIT_051 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_051 CPU
+JOB FIT_052 condor/peak_selection_transfer.sub
+VARS FIT_052 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_052 CPU
+JOB FIT_053 condor/peak_selection_transfer.sub
+VARS FIT_053 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_053 CPU
+JOB FIT_054 condor/peak_selection_transfer.sub
+VARS FIT_054 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_054 CPU
+JOB FIT_055 condor/peak_selection_transfer.sub
+VARS FIT_055 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_055 GPU
+JOB FIT_056 condor/peak_selection_transfer.sub
+VARS FIT_056 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_056 GPU
+JOB FIT_057 condor/peak_selection_transfer.sub
+VARS FIT_057 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_057 GPU
+JOB FIT_058 condor/peak_selection_transfer.sub
+VARS FIT_058 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_058 GPU
+JOB FIT_059 condor/peak_selection_transfer.sub
+VARS FIT_059 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre1338__self_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_059 GPU
+JOB FIT_060 condor/peak_selection_transfer.sub
+VARS FIT_060 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_060 CPU
+JOB FIT_061 condor/peak_selection_transfer.sub
+VARS FIT_061 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_061 CPU
+JOB FIT_062 condor/peak_selection_transfer.sub
+VARS FIT_062 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_062 CPU
+JOB FIT_063 condor/peak_selection_transfer.sub
+VARS FIT_063 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_063 CPU
+JOB FIT_064 condor/peak_selection_transfer.sub
+VARS FIT_064 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_064 CPU
+JOB FIT_065 condor/peak_selection_transfer.sub
+VARS FIT_065 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_065 GPU
+JOB FIT_066 condor/peak_selection_transfer.sub
+VARS FIT_066 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_066 GPU
+JOB FIT_067 condor/peak_selection_transfer.sub
+VARS FIT_067 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_067 GPU
+JOB FIT_068 condor/peak_selection_transfer.sub
+VARS FIT_068 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_068 GPU
+JOB FIT_069 condor/peak_selection_transfer.sub
+VARS FIT_069 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_069 GPU
+JOB FIT_070 condor/peak_selection_transfer.sub
+VARS FIT_070 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_070 CPU
+JOB FIT_071 condor/peak_selection_transfer.sub
+VARS FIT_071 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_071 CPU
+JOB FIT_072 condor/peak_selection_transfer.sub
+VARS FIT_072 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_072 CPU
+JOB FIT_073 condor/peak_selection_transfer.sub
+VARS FIT_073 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_073 CPU
+JOB FIT_074 condor/peak_selection_transfer.sub
+VARS FIT_074 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_074 CPU
+JOB FIT_075 condor/peak_selection_transfer.sub
+VARS FIT_075 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_075 GPU
+JOB FIT_076 condor/peak_selection_transfer.sub
+VARS FIT_076 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_076 GPU
+JOB FIT_077 condor/peak_selection_transfer.sub
+VARS FIT_077 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_077 GPU
+JOB FIT_078 condor/peak_selection_transfer.sub
+VARS FIT_078 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_078 GPU
+JOB FIT_079 condor/peak_selection_transfer.sub
+VARS FIT_079 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__wt_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_079 GPU
+JOB FIT_080 condor/peak_selection_transfer.sub
+VARS FIT_080 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_080 CPU
+JOB FIT_081 condor/peak_selection_transfer.sub
+VARS FIT_081 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_081 CPU
+JOB FIT_082 condor/peak_selection_transfer.sub
+VARS FIT_082 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_082 CPU
+JOB FIT_083 condor/peak_selection_transfer.sub
+VARS FIT_083 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_083 CPU
+JOB FIT_084 condor/peak_selection_transfer.sub
+VARS FIT_084 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_084 CPU
+JOB FIT_085 condor/peak_selection_transfer.sub
+VARS FIT_085 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_085 GPU
+JOB FIT_086 condor/peak_selection_transfer.sub
+VARS FIT_086 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_086 GPU
+JOB FIT_087 condor/peak_selection_transfer.sub
+VARS FIT_087 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_087 GPU
+JOB FIT_088 condor/peak_selection_transfer.sub
+VARS FIT_088 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_088 GPU
+JOB FIT_089 condor/peak_selection_transfer.sub
+VARS FIT_089 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_089 GPU
+JOB FIT_090 condor/peak_selection_transfer.sub
+VARS FIT_090 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_090 CPU
+JOB FIT_091 condor/peak_selection_transfer.sub
+VARS FIT_091 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_091 CPU
+JOB FIT_092 condor/peak_selection_transfer.sub
+VARS FIT_092 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_092 CPU
+JOB FIT_093 condor/peak_selection_transfer.sub
+VARS FIT_093 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_093 CPU
+JOB FIT_094 condor/peak_selection_transfer.sub
+VARS FIT_094 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_094 CPU
+JOB FIT_095 condor/peak_selection_transfer.sub
+VARS FIT_095 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_095 GPU
+JOB FIT_096 condor/peak_selection_transfer.sub
+VARS FIT_096 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_096 GPU
+JOB FIT_097 condor/peak_selection_transfer.sub
+VARS FIT_097 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_097 GPU
+JOB FIT_098 condor/peak_selection_transfer.sub
+VARS FIT_098 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_098 GPU
+JOB FIT_099 condor/peak_selection_transfer.sub
+VARS FIT_099 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_099 GPU
+JOB FIT_100 condor/peak_selection_transfer.sub
+VARS FIT_100 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_100 CPU
+JOB FIT_101 condor/peak_selection_transfer.sub
+VARS FIT_101 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_101 CPU
+JOB FIT_102 condor/peak_selection_transfer.sub
+VARS FIT_102 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_102 CPU
+JOB FIT_103 condor/peak_selection_transfer.sub
+VARS FIT_103 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_103 CPU
+JOB FIT_104 condor/peak_selection_transfer.sub
+VARS FIT_104 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_104 CPU
+JOB FIT_105 condor/peak_selection_transfer.sub
+VARS FIT_105 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_105 GPU
+JOB FIT_106 condor/peak_selection_transfer.sub
+VARS FIT_106 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_106 GPU
+JOB FIT_107 condor/peak_selection_transfer.sub
+VARS FIT_107 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_107 GPU
+JOB FIT_108 condor/peak_selection_transfer.sub
+VARS FIT_108 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_108 GPU
+JOB FIT_109 condor/peak_selection_transfer.sub
+VARS FIT_109 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__other_stratified" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_109 GPU
+JOB FIT_110 condor/peak_selection_transfer.sub
+VARS FIT_110 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_110 CPU
+JOB FIT_111 condor/peak_selection_transfer.sub
+VARS FIT_111 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_111 CPU
+JOB FIT_112 condor/peak_selection_transfer.sub
+VARS FIT_112 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_112 CPU
+JOB FIT_113 condor/peak_selection_transfer.sub
+VARS FIT_113 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_113 CPU
+JOB FIT_114 condor/peak_selection_transfer.sub
+VARS FIT_114 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_114 CPU
+JOB FIT_115 condor/peak_selection_transfer.sub
+VARS FIT_115 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_115 GPU
+JOB FIT_116 condor/peak_selection_transfer.sub
+VARS FIT_116 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_116 GPU
+JOB FIT_117 condor/peak_selection_transfer.sub
+VARS FIT_117 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_117 GPU
+JOB FIT_118 condor/peak_selection_transfer.sub
+VARS FIT_118 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_118 GPU
+JOB FIT_119 condor/peak_selection_transfer.sub
+VARS FIT_119 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre4111__self_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_119 GPU
+JOB FIT_120 condor/peak_selection_transfer.sub
+VARS FIT_120 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_120 CPU
+JOB FIT_121 condor/peak_selection_transfer.sub
+VARS FIT_121 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_121 CPU
+JOB FIT_122 condor/peak_selection_transfer.sub
+VARS FIT_122 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_122 CPU
+JOB FIT_123 condor/peak_selection_transfer.sub
+VARS FIT_123 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_123 CPU
+JOB FIT_124 condor/peak_selection_transfer.sub
+VARS FIT_124 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_124 CPU
+JOB FIT_125 condor/peak_selection_transfer.sub
+VARS FIT_125 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_125 GPU
+JOB FIT_126 condor/peak_selection_transfer.sub
+VARS FIT_126 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_126 GPU
+JOB FIT_127 condor/peak_selection_transfer.sub
+VARS FIT_127 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_127 GPU
+JOB FIT_128 condor/peak_selection_transfer.sub
+VARS FIT_128 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_128 GPU
+JOB FIT_129 condor/peak_selection_transfer.sub
+VARS FIT_129 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_129 GPU
+JOB FIT_130 condor/peak_selection_transfer.sub
+VARS FIT_130 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_130 CPU
+JOB FIT_131 condor/peak_selection_transfer.sub
+VARS FIT_131 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_131 CPU
+JOB FIT_132 condor/peak_selection_transfer.sub
+VARS FIT_132 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_132 CPU
+JOB FIT_133 condor/peak_selection_transfer.sub
+VARS FIT_133 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_133 CPU
+JOB FIT_134 condor/peak_selection_transfer.sub
+VARS FIT_134 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_134 CPU
+JOB FIT_135 condor/peak_selection_transfer.sub
+VARS FIT_135 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_135 GPU
+JOB FIT_136 condor/peak_selection_transfer.sub
+VARS FIT_136 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_136 GPU
+JOB FIT_137 condor/peak_selection_transfer.sub
+VARS FIT_137 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_137 GPU
+JOB FIT_138 condor/peak_selection_transfer.sub
+VARS FIT_138 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_138 GPU
+JOB FIT_139 condor/peak_selection_transfer.sub
+VARS FIT_139 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__wt_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_139 GPU
+JOB FIT_140 condor/peak_selection_transfer.sub
+VARS FIT_140 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_140 CPU
+JOB FIT_141 condor/peak_selection_transfer.sub
+VARS FIT_141 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_141 CPU
+JOB FIT_142 condor/peak_selection_transfer.sub
+VARS FIT_142 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_142 CPU
+JOB FIT_143 condor/peak_selection_transfer.sub
+VARS FIT_143 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_143 CPU
+JOB FIT_144 condor/peak_selection_transfer.sub
+VARS FIT_144 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_144 CPU
+JOB FIT_145 condor/peak_selection_transfer.sub
+VARS FIT_145 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_145 GPU
+JOB FIT_146 condor/peak_selection_transfer.sub
+VARS FIT_146 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_146 GPU
+JOB FIT_147 condor/peak_selection_transfer.sub
+VARS FIT_147 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_147 GPU
+JOB FIT_148 condor/peak_selection_transfer.sub
+VARS FIT_148 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_148 GPU
+JOB FIT_149 condor/peak_selection_transfer.sub
+VARS FIT_149 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_149 GPU
+JOB FIT_150 condor/peak_selection_transfer.sub
+VARS FIT_150 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_150 CPU
+JOB FIT_151 condor/peak_selection_transfer.sub
+VARS FIT_151 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_151 CPU
+JOB FIT_152 condor/peak_selection_transfer.sub
+VARS FIT_152 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_152 CPU
+JOB FIT_153 condor/peak_selection_transfer.sub
+VARS FIT_153 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_153 CPU
+JOB FIT_154 condor/peak_selection_transfer.sub
+VARS FIT_154 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_154 CPU
+JOB FIT_155 condor/peak_selection_transfer.sub
+VARS FIT_155 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_155 GPU
+JOB FIT_156 condor/peak_selection_transfer.sub
+VARS FIT_156 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_156 GPU
+JOB FIT_157 condor/peak_selection_transfer.sub
+VARS FIT_157 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_157 GPU
+JOB FIT_158 condor/peak_selection_transfer.sub
+VARS FIT_158 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_158 GPU
+JOB FIT_159 condor/peak_selection_transfer.sub
+VARS FIT_159 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_159 GPU
+JOB FIT_160 condor/peak_selection_transfer.sub
+VARS FIT_160 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_160 CPU
+JOB FIT_161 condor/peak_selection_transfer.sub
+VARS FIT_161 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_161 CPU
+JOB FIT_162 condor/peak_selection_transfer.sub
+VARS FIT_162 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_162 CPU
+JOB FIT_163 condor/peak_selection_transfer.sub
+VARS FIT_163 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_163 CPU
+JOB FIT_164 condor/peak_selection_transfer.sub
+VARS FIT_164 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_164 CPU
+JOB FIT_165 condor/peak_selection_transfer.sub
+VARS FIT_165 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_165 GPU
+JOB FIT_166 condor/peak_selection_transfer.sub
+VARS FIT_166 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_166 GPU
+JOB FIT_167 condor/peak_selection_transfer.sub
+VARS FIT_167 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_167 GPU
+JOB FIT_168 condor/peak_selection_transfer.sub
+VARS FIT_168 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_168 GPU
+JOB FIT_169 condor/peak_selection_transfer.sub
+VARS FIT_169 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__other_stratified" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_169 GPU
+JOB FIT_170 condor/peak_selection_transfer.sub
+VARS FIT_170 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_170 CPU
+JOB FIT_171 condor/peak_selection_transfer.sub
+VARS FIT_171 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_171 CPU
+JOB FIT_172 condor/peak_selection_transfer.sub
+VARS FIT_172 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_172 CPU
+JOB FIT_173 condor/peak_selection_transfer.sub
+VARS FIT_173 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_173 CPU
+JOB FIT_174 condor/peak_selection_transfer.sub
+VARS FIT_174 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_174 CPU
+JOB FIT_175 condor/peak_selection_transfer.sub
+VARS FIT_175 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_175 GPU
+JOB FIT_176 condor/peak_selection_transfer.sub
+VARS FIT_176 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_176 GPU
+JOB FIT_177 condor/peak_selection_transfer.sub
+VARS FIT_177 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_177 GPU
+JOB FIT_178 condor/peak_selection_transfer.sub
+VARS FIT_178 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_178 GPU
+JOB FIT_179 condor/peak_selection_transfer.sub
+VARS FIT_179 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre132__self_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_179 GPU
+JOB FIT_180 condor/peak_selection_transfer.sub
+VARS FIT_180 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_180 CPU
+JOB FIT_181 condor/peak_selection_transfer.sub
+VARS FIT_181 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_181 CPU
+JOB FIT_182 condor/peak_selection_transfer.sub
+VARS FIT_182 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_182 CPU
+JOB FIT_183 condor/peak_selection_transfer.sub
+VARS FIT_183 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_183 CPU
+JOB FIT_184 condor/peak_selection_transfer.sub
+VARS FIT_184 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_184 CPU
+JOB FIT_185 condor/peak_selection_transfer.sub
+VARS FIT_185 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_185 GPU
+JOB FIT_186 condor/peak_selection_transfer.sub
+VARS FIT_186 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_186 GPU
+JOB FIT_187 condor/peak_selection_transfer.sub
+VARS FIT_187 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_187 GPU
+JOB FIT_188 condor/peak_selection_transfer.sub
+VARS FIT_188 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_188 GPU
+JOB FIT_189 condor/peak_selection_transfer.sub
+VARS FIT_189 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_189 GPU
+JOB FIT_190 condor/peak_selection_transfer.sub
+VARS FIT_190 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_190 CPU
+JOB FIT_191 condor/peak_selection_transfer.sub
+VARS FIT_191 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_191 CPU
+JOB FIT_192 condor/peak_selection_transfer.sub
+VARS FIT_192 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_192 CPU
+JOB FIT_193 condor/peak_selection_transfer.sub
+VARS FIT_193 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_193 CPU
+JOB FIT_194 condor/peak_selection_transfer.sub
+VARS FIT_194 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_194 CPU
+JOB FIT_195 condor/peak_selection_transfer.sub
+VARS FIT_195 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_195 GPU
+JOB FIT_196 condor/peak_selection_transfer.sub
+VARS FIT_196 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_196 GPU
+JOB FIT_197 condor/peak_selection_transfer.sub
+VARS FIT_197 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_197 GPU
+JOB FIT_198 condor/peak_selection_transfer.sub
+VARS FIT_198 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_198 GPU
+JOB FIT_199 condor/peak_selection_transfer.sub
+VARS FIT_199 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__wt_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_199 GPU
+JOB FIT_200 condor/peak_selection_transfer.sub
+VARS FIT_200 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_200 CPU
+JOB FIT_201 condor/peak_selection_transfer.sub
+VARS FIT_201 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_201 CPU
+JOB FIT_202 condor/peak_selection_transfer.sub
+VARS FIT_202 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_202 CPU
+JOB FIT_203 condor/peak_selection_transfer.sub
+VARS FIT_203 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_203 CPU
+JOB FIT_204 condor/peak_selection_transfer.sub
+VARS FIT_204 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_204 CPU
+JOB FIT_205 condor/peak_selection_transfer.sub
+VARS FIT_205 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_205 GPU
+JOB FIT_206 condor/peak_selection_transfer.sub
+VARS FIT_206 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_206 GPU
+JOB FIT_207 condor/peak_selection_transfer.sub
+VARS FIT_207 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_207 GPU
+JOB FIT_208 condor/peak_selection_transfer.sub
+VARS FIT_208 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_208 GPU
+JOB FIT_209 condor/peak_selection_transfer.sub
+VARS FIT_209 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_209 GPU
+JOB FIT_210 condor/peak_selection_transfer.sub
+VARS FIT_210 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_210 CPU
+JOB FIT_211 condor/peak_selection_transfer.sub
+VARS FIT_211 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_211 CPU
+JOB FIT_212 condor/peak_selection_transfer.sub
+VARS FIT_212 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_212 CPU
+JOB FIT_213 condor/peak_selection_transfer.sub
+VARS FIT_213 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_213 CPU
+JOB FIT_214 condor/peak_selection_transfer.sub
+VARS FIT_214 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_214 CPU
+JOB FIT_215 condor/peak_selection_transfer.sub
+VARS FIT_215 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_215 GPU
+JOB FIT_216 condor/peak_selection_transfer.sub
+VARS FIT_216 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_216 GPU
+JOB FIT_217 condor/peak_selection_transfer.sub
+VARS FIT_217 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_217 GPU
+JOB FIT_218 condor/peak_selection_transfer.sub
+VARS FIT_218 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_218 GPU
+JOB FIT_219 condor/peak_selection_transfer.sub
+VARS FIT_219 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_nearest" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_219 GPU
+JOB FIT_220 condor/peak_selection_transfer.sub
+VARS FIT_220 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_220 CPU
+JOB FIT_221 condor/peak_selection_transfer.sub
+VARS FIT_221 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_221 CPU
+JOB FIT_222 condor/peak_selection_transfer.sub
+VARS FIT_222 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_222 CPU
+JOB FIT_223 condor/peak_selection_transfer.sub
+VARS FIT_223 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_223 CPU
+JOB FIT_224 condor/peak_selection_transfer.sub
+VARS FIT_224 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_224 CPU
+JOB FIT_225 condor/peak_selection_transfer.sub
+VARS FIT_225 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_225 GPU
+JOB FIT_226 condor/peak_selection_transfer.sub
+VARS FIT_226 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_226 GPU
+JOB FIT_227 condor/peak_selection_transfer.sub
+VARS FIT_227 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_227 GPU
+JOB FIT_228 condor/peak_selection_transfer.sub
+VARS FIT_228 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_228 GPU
+JOB FIT_229 condor/peak_selection_transfer.sub
+VARS FIT_229 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__other_stratified" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_229 GPU
+JOB FIT_230 condor/peak_selection_transfer.sub
+VARS FIT_230 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="mlp_small" seed="42" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_230 CPU
+JOB FIT_231 condor/peak_selection_transfer.sub
+VARS FIT_231 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="mlp_small" seed="43" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_231 CPU
+JOB FIT_232 condor/peak_selection_transfer.sub
+VARS FIT_232 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="mlp_small" seed="44" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_232 CPU
+JOB FIT_233 condor/peak_selection_transfer.sub
+VARS FIT_233 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="mlp_small" seed="45" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_233 CPU
+JOB FIT_234 condor/peak_selection_transfer.sub
+VARS FIT_234 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="mlp_small" seed="46" gpu="0" memory="6GB" device="cpu"
+CATEGORY FIT_234 CPU
+JOB FIT_235 condor/peak_selection_transfer.sub
+VARS FIT_235 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="CNN_Jannis_OHE" seed="42" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_235 GPU
+JOB FIT_236 condor/peak_selection_transfer.sub
+VARS FIT_236 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="CNN_Jannis_OHE" seed="43" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_236 GPU
+JOB FIT_237 condor/peak_selection_transfer.sub
+VARS FIT_237 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="CNN_Jannis_OHE" seed="44" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_237 GPU
+JOB FIT_238 condor/peak_selection_transfer.sub
+VARS FIT_238 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="CNN_Jannis_OHE" seed="45" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_238 GPU
+JOB FIT_239 condor/peak_selection_transfer.sub
+VARS FIT_239 directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46" source="cgre9708__self_random" model="CNN_Jannis_OHE" seed="46" gpu="1" memory="10GB" device="cuda"
+CATEGORY FIT_239 GPU
+JOB FINAL condor/peak_selection_finalize.sub
+VARS FINAL directory="/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46"
+PARENT FIT_000 FIT_001 FIT_002 FIT_003 FIT_004 FIT_005 FIT_006 FIT_007 FIT_008 FIT_009 FIT_010 FIT_011 FIT_012 FIT_013 FIT_014 FIT_015 FIT_016 FIT_017 FIT_018 FIT_019 FIT_020 FIT_021 FIT_022 FIT_023 FIT_024 FIT_025 FIT_026 FIT_027 FIT_028 FIT_029 FIT_030 FIT_031 FIT_032 FIT_033 FIT_034 FIT_035 FIT_036 FIT_037 FIT_038 FIT_039 FIT_040 FIT_041 FIT_042 FIT_043 FIT_044 FIT_045 FIT_046 FIT_047 FIT_048 FIT_049 FIT_050 FIT_051 FIT_052 FIT_053 FIT_054 FIT_055 FIT_056 FIT_057 FIT_058 FIT_059 FIT_060 FIT_061 FIT_062 FIT_063 FIT_064 FIT_065 FIT_066 FIT_067 FIT_068 FIT_069 FIT_070 FIT_071 FIT_072 FIT_073 FIT_074 FIT_075 FIT_076 FIT_077 FIT_078 FIT_079 FIT_080 FIT_081 FIT_082 FIT_083 FIT_084 FIT_085 FIT_086 FIT_087 FIT_088 FIT_089 FIT_090 FIT_091 FIT_092 FIT_093 FIT_094 FIT_095 FIT_096 FIT_097 FIT_098 FIT_099 FIT_100 FIT_101 FIT_102 FIT_103 FIT_104 FIT_105 FIT_106 FIT_107 FIT_108 FIT_109 FIT_110 FIT_111 FIT_112 FIT_113 FIT_114 FIT_115 FIT_116 FIT_117 FIT_118 FIT_119 FIT_120 FIT_121 FIT_122 FIT_123 FIT_124 FIT_125 FIT_126 FIT_127 FIT_128 FIT_129 FIT_130 FIT_131 FIT_132 FIT_133 FIT_134 FIT_135 FIT_136 FIT_137 FIT_138 FIT_139 FIT_140 FIT_141 FIT_142 FIT_143 FIT_144 FIT_145 FIT_146 FIT_147 FIT_148 FIT_149 FIT_150 FIT_151 FIT_152 FIT_153 FIT_154 FIT_155 FIT_156 FIT_157 FIT_158 FIT_159 FIT_160 FIT_161 FIT_162 FIT_163 FIT_164 FIT_165 FIT_166 FIT_167 FIT_168 FIT_169 FIT_170 FIT_171 FIT_172 FIT_173 FIT_174 FIT_175 FIT_176 FIT_177 FIT_178 FIT_179 FIT_180 FIT_181 FIT_182 FIT_183 FIT_184 FIT_185 FIT_186 FIT_187 FIT_188 FIT_189 FIT_190 FIT_191 FIT_192 FIT_193 FIT_194 FIT_195 FIT_196 FIT_197 FIT_198 FIT_199 FIT_200 FIT_201 FIT_202 FIT_203 FIT_204 FIT_205 FIT_206 FIT_207 FIT_208 FIT_209 FIT_210 FIT_211 FIT_212 FIT_213 FIT_214 FIT_215 FIT_216 FIT_217 FIT_218 FIT_219 FIT_220 FIT_221 FIT_222 FIT_223 FIT_224 FIT_225 FIT_226 FIT_227 FIT_228 FIT_229 FIT_230 FIT_231 FIT_232 FIT_233 FIT_234 FIT_235 FIT_236 FIT_237 FIT_238 FIT_239 CHILD FINAL
+MAXJOBS GPU 20
+MAXJOBS CPU 40

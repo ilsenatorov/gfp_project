@@ -1,0 +1,721 @@
+source,gene,seed,n_train,count,mean_distance,strata
+cgre1338__wt_random,cgreGFP,42,1000,1000,8.869,null
+cgre1338__wt_random,cgreGFP,42,2000,2000,8.9145,null
+cgre1338__wt_random,cgreGFP,42,2508,2508,8.906299840510366,null
+cgre1338__wt_random,cgreGFP,43,1000,1000,8.894,null
+cgre1338__wt_random,cgreGFP,43,2000,2000,8.9145,null
+cgre1338__wt_random,cgreGFP,43,2508,2508,8.921052631578947,null
+cgre1338__wt_random,cgreGFP,44,1000,1000,8.854,null
+cgre1338__wt_random,cgreGFP,44,2000,2000,8.872,null
+cgre1338__wt_random,cgreGFP,44,2508,2508,8.876395534290271,null
+cgre1338__wt_random,cgreGFP,45,1000,1000,8.818,null
+cgre1338__wt_random,cgreGFP,45,2000,2000,8.86,null
+cgre1338__wt_random,cgreGFP,45,2508,2508,8.891148325358852,null
+cgre1338__wt_random,cgreGFP,46,1000,1000,8.96,null
+cgre1338__wt_random,cgreGFP,46,2000,2000,8.9055,null
+cgre1338__wt_random,cgreGFP,46,2508,2508,8.89952153110048,null
+cgre1338__wt_nearest,cgreGFP,42,1000,1000,6.856,null
+cgre1338__wt_nearest,cgreGFP,42,2000,2000,7.3075,null
+cgre1338__wt_nearest,cgreGFP,42,2508,2508,7.4477671451355665,null
+cgre1338__wt_nearest,cgreGFP,43,1000,1000,6.856,null
+cgre1338__wt_nearest,cgreGFP,43,2000,2000,7.3075,null
+cgre1338__wt_nearest,cgreGFP,43,2508,2508,7.4477671451355665,null
+cgre1338__wt_nearest,cgreGFP,44,1000,1000,6.856,null
+cgre1338__wt_nearest,cgreGFP,44,2000,2000,7.3075,null
+cgre1338__wt_nearest,cgreGFP,44,2508,2508,7.4477671451355665,null
+cgre1338__wt_nearest,cgreGFP,45,1000,1000,6.856,null
+cgre1338__wt_nearest,cgreGFP,45,2000,2000,7.3075,null
+cgre1338__wt_nearest,cgreGFP,45,2508,2508,7.4477671451355665,null
+cgre1338__wt_nearest,cgreGFP,46,1000,1000,6.856,null
+cgre1338__wt_nearest,cgreGFP,46,2000,2000,7.3075,null
+cgre1338__wt_nearest,cgreGFP,46,2508,2508,7.4477671451355665,null
+cgre1338__other_random,cgre4111,42,1000,334,20.57185628742515,null
+cgre1338__other_random,cgre132,42,1000,333,14.258258258258259,null
+cgre1338__other_random,cgre9708,42,1000,333,19.885885885885887,null
+cgre1338__other_random,cgre4111,42,2000,667,20.535232383808097,null
+cgre1338__other_random,cgre132,42,2000,667,14.2023988005997,null
+cgre1338__other_random,cgre9708,42,2000,666,19.942942942942942,null
+cgre1338__other_random,cgre4111,42,2508,836,20.5311004784689,null
+cgre1338__other_random,cgre132,42,2508,836,14.203349282296651,null
+cgre1338__other_random,cgre9708,42,2508,836,19.931818181818183,null
+cgre1338__other_random,cgre4111,43,1000,334,20.5748502994012,null
+cgre1338__other_random,cgre132,43,1000,333,14.132132132132131,null
+cgre1338__other_random,cgre9708,43,1000,333,19.855855855855857,null
+cgre1338__other_random,cgre4111,43,2000,667,20.547226386806596,null
+cgre1338__other_random,cgre132,43,2000,667,14.152923538230885,null
+cgre1338__other_random,cgre9708,43,2000,666,19.894894894894893,null
+cgre1338__other_random,cgre4111,43,2508,836,20.54066985645933,null
+cgre1338__other_random,cgre132,43,2508,836,14.159090909090908,null
+cgre1338__other_random,cgre9708,43,2508,836,19.863636363636363,null
+cgre1338__other_random,cgre4111,44,1000,334,20.404191616766468,null
+cgre1338__other_random,cgre132,44,1000,333,14.204204204204204,null
+cgre1338__other_random,cgre9708,44,1000,333,19.933933933933933,null
+cgre1338__other_random,cgre4111,44,2000,667,20.412293853073464,null
+cgre1338__other_random,cgre132,44,2000,667,14.23688155922039,null
+cgre1338__other_random,cgre9708,44,2000,666,19.92792792792793,null
+cgre1338__other_random,cgre4111,44,2508,836,20.413875598086126,null
+cgre1338__other_random,cgre132,44,2508,836,14.202153110047847,null
+cgre1338__other_random,cgre9708,44,2508,836,19.9377990430622,null
+cgre1338__other_random,cgre4111,45,1000,334,20.476047904191617,null
+cgre1338__other_random,cgre132,45,1000,333,14.225225225225225,null
+cgre1338__other_random,cgre9708,45,1000,333,19.91891891891892,null
+cgre1338__other_random,cgre4111,45,2000,667,20.452773613193404,null
+cgre1338__other_random,cgre132,45,2000,667,14.21889055472264,null
+cgre1338__other_random,cgre9708,45,2000,666,19.91141141141141,null
+cgre1338__other_random,cgre4111,45,2508,836,20.449760765550238,null
+cgre1338__other_random,cgre132,45,2508,836,14.210526315789474,null
+cgre1338__other_random,cgre9708,45,2508,836,19.91507177033493,null
+cgre1338__other_random,cgre4111,46,1000,334,20.476047904191617,null
+cgre1338__other_random,cgre132,46,1000,333,14.246246246246246,null
+cgre1338__other_random,cgre9708,46,1000,333,19.954954954954953,null
+cgre1338__other_random,cgre4111,46,2000,667,20.524737631184408,null
+cgre1338__other_random,cgre132,46,2000,667,14.227886056971514,null
+cgre1338__other_random,cgre9708,46,2000,666,19.93243243243243,null
+cgre1338__other_random,cgre4111,46,2508,836,20.523923444976077,null
+cgre1338__other_random,cgre132,46,2508,836,14.22846889952153,null
+cgre1338__other_random,cgre9708,46,2508,836,19.935406698564595,null
+cgre1338__other_nearest,cgre4111,42,1000,334,18.54491017964072,null
+cgre1338__other_nearest,cgre132,42,1000,333,12.801801801801801,null
+cgre1338__other_nearest,cgre9708,42,1000,333,18.69069069069069,null
+cgre1338__other_nearest,cgre4111,42,2000,667,18.772113943028486,null
+cgre1338__other_nearest,cgre132,42,2000,667,12.901049475262369,null
+cgre1338__other_nearest,cgre9708,42,2000,666,18.845345345345347,null
+cgre1338__other_nearest,cgre4111,42,2508,836,18.818181818181817,null
+cgre1338__other_nearest,cgre132,42,2508,836,13.104066985645932,null
+cgre1338__other_nearest,cgre9708,42,2508,836,18.917464114832537,null
+cgre1338__other_nearest,cgre4111,43,1000,334,18.54491017964072,null
+cgre1338__other_nearest,cgre132,43,1000,333,12.801801801801801,null
+cgre1338__other_nearest,cgre9708,43,1000,333,18.69069069069069,null
+cgre1338__other_nearest,cgre4111,43,2000,667,18.772113943028486,null
+cgre1338__other_nearest,cgre132,43,2000,667,12.901049475262369,null
+cgre1338__other_nearest,cgre9708,43,2000,666,18.845345345345347,null
+cgre1338__other_nearest,cgre4111,43,2508,836,18.818181818181817,null
+cgre1338__other_nearest,cgre132,43,2508,836,13.104066985645932,null
+cgre1338__other_nearest,cgre9708,43,2508,836,18.917464114832537,null
+cgre1338__other_nearest,cgre4111,44,1000,334,18.54491017964072,null
+cgre1338__other_nearest,cgre132,44,1000,333,12.801801801801801,null
+cgre1338__other_nearest,cgre9708,44,1000,333,18.69069069069069,null
+cgre1338__other_nearest,cgre4111,44,2000,667,18.772113943028486,null
+cgre1338__other_nearest,cgre132,44,2000,667,12.901049475262369,null
+cgre1338__other_nearest,cgre9708,44,2000,666,18.845345345345347,null
+cgre1338__other_nearest,cgre4111,44,2508,836,18.818181818181817,null
+cgre1338__other_nearest,cgre132,44,2508,836,13.104066985645932,null
+cgre1338__other_nearest,cgre9708,44,2508,836,18.917464114832537,null
+cgre1338__other_nearest,cgre4111,45,1000,334,18.54491017964072,null
+cgre1338__other_nearest,cgre132,45,1000,333,12.801801801801801,null
+cgre1338__other_nearest,cgre9708,45,1000,333,18.69069069069069,null
+cgre1338__other_nearest,cgre4111,45,2000,667,18.772113943028486,null
+cgre1338__other_nearest,cgre132,45,2000,667,12.901049475262369,null
+cgre1338__other_nearest,cgre9708,45,2000,666,18.845345345345347,null
+cgre1338__other_nearest,cgre4111,45,2508,836,18.818181818181817,null
+cgre1338__other_nearest,cgre132,45,2508,836,13.104066985645932,null
+cgre1338__other_nearest,cgre9708,45,2508,836,18.917464114832537,null
+cgre1338__other_nearest,cgre4111,46,1000,334,18.54491017964072,null
+cgre1338__other_nearest,cgre132,46,1000,333,12.801801801801801,null
+cgre1338__other_nearest,cgre9708,46,1000,333,18.69069069069069,null
+cgre1338__other_nearest,cgre4111,46,2000,667,18.772113943028486,null
+cgre1338__other_nearest,cgre132,46,2000,667,12.901049475262369,null
+cgre1338__other_nearest,cgre9708,46,2000,666,18.845345345345347,null
+cgre1338__other_nearest,cgre4111,46,2508,836,18.818181818181817,null
+cgre1338__other_nearest,cgre132,46,2508,836,13.104066985645932,null
+cgre1338__other_nearest,cgre9708,46,2508,836,18.917464114832537,null
+cgre1338__other_stratified,cgre4111,42,1000,334,18.54491017964072,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,42,1000,333,12.804804804804805,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,42,1000,333,18.69069069069069,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,42,2000,667,19.00599700149925,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,42,2000,667,13.007496251874063,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,42,2000,666,18.9024024024024,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,42,2508,836,19.136363636363637,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,42,2508,836,13.104066985645932,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,42,2508,836,18.948564593301434,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,43,1000,334,18.54491017964072,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,43,1000,333,12.804804804804805,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,43,1000,333,18.69069069069069,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,43,2000,667,19.00599700149925,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,43,2000,667,13.007496251874063,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,43,2000,666,18.9024024024024,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,43,2508,836,19.136363636363637,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,43,2508,836,13.104066985645932,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,43,2508,836,18.948564593301434,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,44,1000,334,18.54491017964072,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,44,1000,333,12.804804804804805,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,44,1000,333,18.69069069069069,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,44,2000,667,19.00599700149925,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,44,2000,667,13.007496251874063,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,44,2000,666,18.9024024024024,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,44,2508,836,19.136363636363637,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,44,2508,836,13.104066985645932,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,44,2508,836,18.948564593301434,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,45,1000,334,18.54491017964072,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,45,1000,333,12.804804804804805,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,45,1000,333,18.69069069069069,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,45,2000,667,19.00599700149925,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,45,2000,667,13.007496251874063,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,45,2000,666,18.9024024024024,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,45,2508,836,19.136363636363637,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,45,2508,836,13.104066985645932,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,45,2508,836,18.948564593301434,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,46,1000,334,18.54491017964072,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,46,1000,333,12.804804804804805,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,46,1000,333,18.69069069069069,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,46,2000,667,19.00599700149925,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,46,2000,667,13.007496251874063,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,46,2000,666,18.9024024024024,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__other_stratified,cgre4111,46,2508,836,19.136363636363637,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre1338__other_stratified,cgre132,46,2508,836,13.104066985645932,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre1338__other_stratified,cgre9708,46,2508,836,18.948564593301434,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre1338__self_random,cgre1338,42,1000,1000,2.859,null
+cgre1338__self_random,cgre1338,42,2000,2000,2.871,null
+cgre1338__self_random,cgre1338,42,2508,2508,2.8544657097288675,null
+cgre1338__self_random,cgre1338,43,1000,1000,2.786,null
+cgre1338__self_random,cgre1338,43,2000,2000,2.83,null
+cgre1338__self_random,cgre1338,43,2508,2508,2.8544657097288675,null
+cgre1338__self_random,cgre1338,44,1000,1000,2.774,null
+cgre1338__self_random,cgre1338,44,2000,2000,2.784,null
+cgre1338__self_random,cgre1338,44,2508,2508,2.7834928229665072,null
+cgre1338__self_random,cgre1338,45,1000,1000,2.988,null
+cgre1338__self_random,cgre1338,45,2000,2000,2.8755,null
+cgre1338__self_random,cgre1338,45,2508,2508,2.8369218500797446,null
+cgre1338__self_random,cgre1338,46,1000,1000,2.83,null
+cgre1338__self_random,cgre1338,46,2000,2000,2.837,null
+cgre1338__self_random,cgre1338,46,2508,2508,2.8289473684210527,null
+cgre4111__wt_random,cgreGFP,42,1000,1000,14.773,null
+cgre4111__wt_random,cgreGFP,42,2000,2000,14.796,null
+cgre4111__wt_random,cgreGFP,42,2508,2508,14.797448165869218,null
+cgre4111__wt_random,cgreGFP,43,1000,1000,14.783,null
+cgre4111__wt_random,cgreGFP,43,2000,2000,14.813,null
+cgre4111__wt_random,cgreGFP,43,2508,2508,14.809011164274322,null
+cgre4111__wt_random,cgreGFP,44,1000,1000,14.732,null
+cgre4111__wt_random,cgreGFP,44,2000,2000,14.7655,null
+cgre4111__wt_random,cgreGFP,44,2508,2508,14.764752791068581,null
+cgre4111__wt_random,cgreGFP,45,1000,1000,14.714,null
+cgre4111__wt_random,cgreGFP,45,2000,2000,14.7675,null
+cgre4111__wt_random,cgreGFP,45,2508,2508,14.805023923444976,null
+cgre4111__wt_random,cgreGFP,46,1000,1000,14.84,null
+cgre4111__wt_random,cgreGFP,46,2000,2000,14.795,null
+cgre4111__wt_random,cgreGFP,46,2508,2508,14.785087719298245,null
+cgre4111__wt_nearest,cgreGFP,42,1000,1000,12.773,null
+cgre4111__wt_nearest,cgreGFP,42,2000,2000,13.0195,null
+cgre4111__wt_nearest,cgreGFP,42,2508,2508,13.218102073365232,null
+cgre4111__wt_nearest,cgreGFP,43,1000,1000,12.773,null
+cgre4111__wt_nearest,cgreGFP,43,2000,2000,13.0195,null
+cgre4111__wt_nearest,cgreGFP,43,2508,2508,13.218102073365232,null
+cgre4111__wt_nearest,cgreGFP,44,1000,1000,12.773,null
+cgre4111__wt_nearest,cgreGFP,44,2000,2000,13.0195,null
+cgre4111__wt_nearest,cgreGFP,44,2508,2508,13.218102073365232,null
+cgre4111__wt_nearest,cgreGFP,45,1000,1000,12.773,null
+cgre4111__wt_nearest,cgreGFP,45,2000,2000,13.0195,null
+cgre4111__wt_nearest,cgreGFP,45,2508,2508,13.218102073365232,null
+cgre4111__wt_nearest,cgreGFP,46,1000,1000,12.773,null
+cgre4111__wt_nearest,cgreGFP,46,2000,2000,13.0195,null
+cgre4111__wt_nearest,cgreGFP,46,2508,2508,13.218102073365232,null
+cgre4111__other_random,cgre1338,42,1000,334,20.664670658682635,null
+cgre4111__other_random,cgre132,42,1000,333,14.24024024024024,null
+cgre4111__other_random,cgre9708,42,1000,333,19.83783783783784,null
+cgre4111__other_random,cgre1338,42,2000,667,20.575712143928037,null
+cgre4111__other_random,cgre132,42,2000,667,14.191904047976012,null
+cgre4111__other_random,cgre9708,42,2000,666,19.896396396396398,null
+cgre4111__other_random,cgre1338,42,2508,836,20.577751196172247,null
+cgre4111__other_random,cgre132,42,2508,836,14.19976076555024,null
+cgre4111__other_random,cgre9708,42,2508,836,19.88995215311005,null
+cgre4111__other_random,cgre1338,43,1000,334,20.634730538922156,null
+cgre4111__other_random,cgre132,43,1000,333,14.15015015015015,null
+cgre4111__other_random,cgre9708,43,1000,333,19.81081081081081,null
+cgre4111__other_random,cgre1338,43,2000,667,20.60119940029985,null
+cgre4111__other_random,cgre132,43,2000,667,14.125937031484257,null
+cgre4111__other_random,cgre9708,43,2000,666,19.86786786786787,null
+cgre4111__other_random,cgre1338,43,2508,836,20.5622009569378,null
+cgre4111__other_random,cgre132,43,2508,836,14.120813397129186,null
+cgre4111__other_random,cgre9708,43,2508,836,19.836124401913874,null
+cgre4111__other_random,cgre1338,44,1000,334,20.568862275449103,null
+cgre4111__other_random,cgre132,44,1000,333,14.168168168168169,null
+cgre4111__other_random,cgre9708,44,1000,333,19.903903903903903,null
+cgre4111__other_random,cgre1338,44,2000,667,20.533733133433284,null
+cgre4111__other_random,cgre132,44,2000,667,14.203898050974512,null
+cgre4111__other_random,cgre9708,44,2000,666,19.87087087087087,null
+cgre4111__other_random,cgre1338,44,2508,836,20.539473684210527,null
+cgre4111__other_random,cgre132,44,2508,836,14.180622009569378,null
+cgre4111__other_random,cgre9708,44,2508,836,19.88397129186603,null
+cgre4111__other_random,cgre1338,45,1000,334,20.61676646706587,null
+cgre4111__other_random,cgre132,45,1000,333,14.198198198198199,null
+cgre4111__other_random,cgre9708,45,1000,333,19.864864864864863,null
+cgre4111__other_random,cgre1338,45,2000,667,20.736131934032983,null
+cgre4111__other_random,cgre132,45,2000,667,14.2023988005997,null
+cgre4111__other_random,cgre9708,45,2000,666,19.8978978978979,null
+cgre4111__other_random,cgre1338,45,2508,836,20.72248803827751,null
+cgre4111__other_random,cgre132,45,2508,836,14.19377990430622,null
+cgre4111__other_random,cgre9708,45,2508,836,19.901913875598087,null
+cgre4111__other_random,cgre1338,46,1000,334,20.491017964071855,null
+cgre4111__other_random,cgre132,46,1000,333,14.204204204204204,null
+cgre4111__other_random,cgre9708,46,1000,333,19.915915915915917,null
+cgre4111__other_random,cgre1338,46,2000,667,20.55322338830585,null
+cgre4111__other_random,cgre132,46,2000,667,14.187406296851574,null
+cgre4111__other_random,cgre9708,46,2000,666,19.90840840840841,null
+cgre4111__other_random,cgre1338,46,2508,836,20.533492822966508,null
+cgre4111__other_random,cgre132,46,2508,836,14.19377990430622,null
+cgre4111__other_random,cgre9708,46,2508,836,19.913875598086126,null
+cgre4111__other_nearest,cgre1338,42,1000,334,18.51497005988024,null
+cgre4111__other_nearest,cgre132,42,1000,333,12.837837837837839,null
+cgre4111__other_nearest,cgre9708,42,1000,333,18.65765765765766,null
+cgre4111__other_nearest,cgre1338,42,2000,667,18.75712143928036,null
+cgre4111__other_nearest,cgre132,42,2000,667,12.91904047976012,null
+cgre4111__other_nearest,cgre9708,42,2000,666,18.82882882882883,null
+cgre4111__other_nearest,cgre1338,42,2508,836,18.80622009569378,null
+cgre4111__other_nearest,cgre132,42,2508,836,13.119617224880383,null
+cgre4111__other_nearest,cgre9708,42,2508,836,18.863636363636363,null
+cgre4111__other_nearest,cgre1338,43,1000,334,18.51497005988024,null
+cgre4111__other_nearest,cgre132,43,1000,333,12.837837837837839,null
+cgre4111__other_nearest,cgre9708,43,1000,333,18.65765765765766,null
+cgre4111__other_nearest,cgre1338,43,2000,667,18.75712143928036,null
+cgre4111__other_nearest,cgre132,43,2000,667,12.91904047976012,null
+cgre4111__other_nearest,cgre9708,43,2000,666,18.82882882882883,null
+cgre4111__other_nearest,cgre1338,43,2508,836,18.80622009569378,null
+cgre4111__other_nearest,cgre132,43,2508,836,13.119617224880383,null
+cgre4111__other_nearest,cgre9708,43,2508,836,18.863636363636363,null
+cgre4111__other_nearest,cgre1338,44,1000,334,18.51497005988024,null
+cgre4111__other_nearest,cgre132,44,1000,333,12.837837837837839,null
+cgre4111__other_nearest,cgre9708,44,1000,333,18.65765765765766,null
+cgre4111__other_nearest,cgre1338,44,2000,667,18.75712143928036,null
+cgre4111__other_nearest,cgre132,44,2000,667,12.91904047976012,null
+cgre4111__other_nearest,cgre9708,44,2000,666,18.82882882882883,null
+cgre4111__other_nearest,cgre1338,44,2508,836,18.80622009569378,null
+cgre4111__other_nearest,cgre132,44,2508,836,13.119617224880383,null
+cgre4111__other_nearest,cgre9708,44,2508,836,18.863636363636363,null
+cgre4111__other_nearest,cgre1338,45,1000,334,18.51497005988024,null
+cgre4111__other_nearest,cgre132,45,1000,333,12.837837837837839,null
+cgre4111__other_nearest,cgre9708,45,1000,333,18.65765765765766,null
+cgre4111__other_nearest,cgre1338,45,2000,667,18.75712143928036,null
+cgre4111__other_nearest,cgre132,45,2000,667,12.91904047976012,null
+cgre4111__other_nearest,cgre9708,45,2000,666,18.82882882882883,null
+cgre4111__other_nearest,cgre1338,45,2508,836,18.80622009569378,null
+cgre4111__other_nearest,cgre132,45,2508,836,13.119617224880383,null
+cgre4111__other_nearest,cgre9708,45,2508,836,18.863636363636363,null
+cgre4111__other_nearest,cgre1338,46,1000,334,18.51497005988024,null
+cgre4111__other_nearest,cgre132,46,1000,333,12.837837837837839,null
+cgre4111__other_nearest,cgre9708,46,1000,333,18.65765765765766,null
+cgre4111__other_nearest,cgre1338,46,2000,667,18.75712143928036,null
+cgre4111__other_nearest,cgre132,46,2000,667,12.91904047976012,null
+cgre4111__other_nearest,cgre9708,46,2000,666,18.82882882882883,null
+cgre4111__other_nearest,cgre1338,46,2508,836,18.80622009569378,null
+cgre4111__other_nearest,cgre132,46,2508,836,13.119617224880383,null
+cgre4111__other_nearest,cgre9708,46,2508,836,18.863636363636363,null
+cgre4111__other_stratified,cgre1338,42,1000,334,18.520958083832337,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,42,1000,333,12.84084084084084,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,42,1000,333,18.65765765765766,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,42,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,42,2000,667,13.025487256371814,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,42,2000,666,18.882882882882882,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,42,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,42,2508,836,13.119617224880383,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,42,2508,836,18.933014354066987,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,43,1000,334,18.520958083832337,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,43,1000,333,12.84084084084084,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,43,1000,333,18.65765765765766,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,43,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,43,2000,667,13.025487256371814,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,43,2000,666,18.882882882882882,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,43,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,43,2508,836,13.119617224880383,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,43,2508,836,18.933014354066987,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,44,1000,334,18.520958083832337,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,44,1000,333,12.84084084084084,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,44,1000,333,18.65765765765766,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,44,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,44,2000,667,13.025487256371814,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,44,2000,666,18.882882882882882,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,44,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,44,2508,836,13.119617224880383,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,44,2508,836,18.933014354066987,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,45,1000,334,18.520958083832337,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,45,1000,333,12.84084084084084,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,45,1000,333,18.65765765765766,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,45,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,45,2000,667,13.025487256371814,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,45,2000,666,18.882882882882882,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,45,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,45,2508,836,13.119617224880383,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,45,2508,836,18.933014354066987,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,46,1000,334,18.520958083832337,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,46,1000,333,12.84084084084084,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,46,1000,333,18.65765765765766,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,46,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,46,2000,667,13.025487256371814,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,46,2000,666,18.882882882882882,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__other_stratified,cgre1338,46,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre4111__other_stratified,cgre132,46,2508,836,13.119617224880383,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre4111__other_stratified,cgre9708,46,2508,836,18.933014354066987,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre4111__self_random,cgre4111,42,1000,1000,2.756,null
+cgre4111__self_random,cgre4111,42,2000,2000,2.774,null
+cgre4111__self_random,cgre4111,42,2508,2508,2.7492025518341308,null
+cgre4111__self_random,cgre4111,43,1000,1000,2.825,null
+cgre4111__self_random,cgre4111,43,2000,2000,2.768,null
+cgre4111__self_random,cgre4111,43,2508,2508,2.759968102073365,null
+cgre4111__self_random,cgre4111,44,1000,1000,2.67,null
+cgre4111__self_random,cgre4111,44,2000,2000,2.715,null
+cgre4111__self_random,cgre4111,44,2508,2508,2.7360446570972887,null
+cgre4111__self_random,cgre4111,45,1000,1000,2.727,null
+cgre4111__self_random,cgre4111,45,2000,2000,2.7575,null
+cgre4111__self_random,cgre4111,45,2508,2508,2.7719298245614037,null
+cgre4111__self_random,cgre4111,46,1000,1000,2.76,null
+cgre4111__self_random,cgre4111,46,2000,2000,2.735,null
+cgre4111__self_random,cgre4111,46,2508,2508,2.7240829346092506,null
+cgre132__wt_random,cgreGFP,42,1000,1000,8.861,null
+cgre132__wt_random,cgreGFP,42,2000,2000,8.877,null
+cgre132__wt_random,cgreGFP,42,2508,2508,8.873604465709729,null
+cgre132__wt_random,cgreGFP,43,1000,1000,8.867,null
+cgre132__wt_random,cgreGFP,43,2000,2000,8.8895,null
+cgre132__wt_random,cgreGFP,43,2508,2508,8.897129186602871,null
+cgre132__wt_random,cgreGFP,44,1000,1000,8.788,null
+cgre132__wt_random,cgreGFP,44,2000,2000,8.831,null
+cgre132__wt_random,cgreGFP,44,2508,2508,8.840909090909092,null
+cgre132__wt_random,cgreGFP,45,1000,1000,8.792,null
+cgre132__wt_random,cgreGFP,45,2000,2000,8.8325,null
+cgre132__wt_random,cgreGFP,45,2508,2508,8.866028708133971,null
+cgre132__wt_random,cgreGFP,46,1000,1000,8.925,null
+cgre132__wt_random,cgreGFP,46,2000,2000,8.8575,null
+cgre132__wt_random,cgreGFP,46,2508,2508,8.84609250398724,null
+cgre132__wt_nearest,cgreGFP,42,1000,1000,6.813,null
+cgre132__wt_nearest,cgreGFP,42,2000,2000,7.2305,null
+cgre132__wt_nearest,cgreGFP,42,2508,2508,7.386363636363637,null
+cgre132__wt_nearest,cgreGFP,43,1000,1000,6.813,null
+cgre132__wt_nearest,cgreGFP,43,2000,2000,7.2305,null
+cgre132__wt_nearest,cgreGFP,43,2508,2508,7.386363636363637,null
+cgre132__wt_nearest,cgreGFP,44,1000,1000,6.813,null
+cgre132__wt_nearest,cgreGFP,44,2000,2000,7.2305,null
+cgre132__wt_nearest,cgreGFP,44,2508,2508,7.386363636363637,null
+cgre132__wt_nearest,cgreGFP,45,1000,1000,6.813,null
+cgre132__wt_nearest,cgreGFP,45,2000,2000,7.2305,null
+cgre132__wt_nearest,cgreGFP,45,2508,2508,7.386363636363637,null
+cgre132__wt_nearest,cgreGFP,46,1000,1000,6.813,null
+cgre132__wt_nearest,cgreGFP,46,2000,2000,7.2305,null
+cgre132__wt_nearest,cgreGFP,46,2508,2508,7.386363636363637,null
+cgre132__other_random,cgre1338,42,1000,334,14.745508982035927,null
+cgre132__other_random,cgre4111,42,1000,333,14.636636636636636,null
+cgre132__other_random,cgre9708,42,1000,333,7.984984984984985,null
+cgre132__other_random,cgre1338,42,2000,667,14.667166416791604,null
+cgre132__other_random,cgre4111,42,2000,667,14.619190404797601,null
+cgre132__other_random,cgre9708,42,2000,666,8.042042042042041,null
+cgre132__other_random,cgre1338,42,2508,836,14.674641148325358,null
+cgre132__other_random,cgre4111,42,2508,836,14.608851674641148,null
+cgre132__other_random,cgre9708,42,2508,836,8.041866028708133,null
+cgre132__other_random,cgre1338,43,1000,334,14.682634730538922,null
+cgre132__other_random,cgre4111,43,1000,333,14.681681681681681,null
+cgre132__other_random,cgre9708,43,1000,333,7.978978978978979,null
+cgre132__other_random,cgre1338,43,2000,667,14.661169415292354,null
+cgre132__other_random,cgre4111,43,2000,667,14.643178410794603,null
+cgre132__other_random,cgre9708,43,2000,666,8.027027027027026,null
+cgre132__other_random,cgre1338,43,2508,836,14.625598086124402,null
+cgre132__other_random,cgre4111,43,2508,836,14.636363636363637,null
+cgre132__other_random,cgre9708,43,2508,836,7.996411483253588,null
+cgre132__other_random,cgre1338,44,1000,334,14.68562874251497,null
+cgre132__other_random,cgre4111,44,1000,333,14.447447447447447,null
+cgre132__other_random,cgre9708,44,1000,333,8.05105105105105,null
+cgre132__other_random,cgre1338,44,2000,667,14.626686656671664,null
+cgre132__other_random,cgre4111,44,2000,667,14.458770614692654,null
+cgre132__other_random,cgre9708,44,2000,666,8.037537537537538,null
+cgre132__other_random,cgre1338,44,2508,836,14.62799043062201,null
+cgre132__other_random,cgre4111,44,2508,836,14.4688995215311,null
+cgre132__other_random,cgre9708,44,2508,836,8.049043062200957,null
+cgre132__other_random,cgre1338,45,1000,334,14.718562874251496,null
+cgre132__other_random,cgre4111,45,1000,333,14.573573573573574,null
+cgre132__other_random,cgre9708,45,1000,333,8.048048048048049,null
+cgre132__other_random,cgre1338,45,2000,667,14.818590704647676,null
+cgre132__other_random,cgre4111,45,2000,667,14.550224887556222,null
+cgre132__other_random,cgre9708,45,2000,666,8.042042042042041,null
+cgre132__other_random,cgre1338,45,2508,836,14.809808612440191,null
+cgre132__other_random,cgre4111,45,2508,836,14.541866028708133,null
+cgre132__other_random,cgre9708,45,2508,836,8.052631578947368,null
+cgre132__other_random,cgre1338,46,1000,334,14.598802395209582,null
+cgre132__other_random,cgre4111,46,1000,333,14.588588588588589,null
+cgre132__other_random,cgre9708,46,1000,333,8.066066066066066,null
+cgre132__other_random,cgre1338,46,2000,667,14.661169415292354,null
+cgre132__other_random,cgre4111,46,2000,667,14.640179910044978,null
+cgre132__other_random,cgre9708,46,2000,666,8.05105105105105,null
+cgre132__other_random,cgre1338,46,2508,836,14.647129186602871,null
+cgre132__other_random,cgre4111,46,2508,836,14.624401913875598,null
+cgre132__other_random,cgre9708,46,2508,836,8.062200956937799,null
+cgre132__other_nearest,cgre1338,42,1000,334,12.679640718562874,null
+cgre132__other_nearest,cgre4111,42,1000,333,12.747747747747749,null
+cgre132__other_nearest,cgre9708,42,1000,333,6.906906906906907,null
+cgre132__other_nearest,cgre1338,42,2000,667,12.839580209895052,null
+cgre132__other_nearest,cgre4111,42,2000,667,12.874062968515743,null
+cgre132__other_nearest,cgre9708,42,2000,666,6.953453453453453,null
+cgre132__other_nearest,cgre1338,42,2508,836,12.87200956937799,null
+cgre132__other_nearest,cgre4111,42,2508,836,12.89952153110048,null
+cgre132__other_nearest,cgre9708,42,2508,836,7.163875598086125,null
+cgre132__other_nearest,cgre1338,43,1000,334,12.679640718562874,null
+cgre132__other_nearest,cgre4111,43,1000,333,12.747747747747749,null
+cgre132__other_nearest,cgre9708,43,1000,333,6.906906906906907,null
+cgre132__other_nearest,cgre1338,43,2000,667,12.839580209895052,null
+cgre132__other_nearest,cgre4111,43,2000,667,12.874062968515743,null
+cgre132__other_nearest,cgre9708,43,2000,666,6.953453453453453,null
+cgre132__other_nearest,cgre1338,43,2508,836,12.87200956937799,null
+cgre132__other_nearest,cgre4111,43,2508,836,12.89952153110048,null
+cgre132__other_nearest,cgre9708,43,2508,836,7.163875598086125,null
+cgre132__other_nearest,cgre1338,44,1000,334,12.679640718562874,null
+cgre132__other_nearest,cgre4111,44,1000,333,12.747747747747749,null
+cgre132__other_nearest,cgre9708,44,1000,333,6.906906906906907,null
+cgre132__other_nearest,cgre1338,44,2000,667,12.839580209895052,null
+cgre132__other_nearest,cgre4111,44,2000,667,12.874062968515743,null
+cgre132__other_nearest,cgre9708,44,2000,666,6.953453453453453,null
+cgre132__other_nearest,cgre1338,44,2508,836,12.87200956937799,null
+cgre132__other_nearest,cgre4111,44,2508,836,12.89952153110048,null
+cgre132__other_nearest,cgre9708,44,2508,836,7.163875598086125,null
+cgre132__other_nearest,cgre1338,45,1000,334,12.679640718562874,null
+cgre132__other_nearest,cgre4111,45,1000,333,12.747747747747749,null
+cgre132__other_nearest,cgre9708,45,1000,333,6.906906906906907,null
+cgre132__other_nearest,cgre1338,45,2000,667,12.839580209895052,null
+cgre132__other_nearest,cgre4111,45,2000,667,12.874062968515743,null
+cgre132__other_nearest,cgre9708,45,2000,666,6.953453453453453,null
+cgre132__other_nearest,cgre1338,45,2508,836,12.87200956937799,null
+cgre132__other_nearest,cgre4111,45,2508,836,12.89952153110048,null
+cgre132__other_nearest,cgre9708,45,2508,836,7.163875598086125,null
+cgre132__other_nearest,cgre1338,46,1000,334,12.679640718562874,null
+cgre132__other_nearest,cgre4111,46,1000,333,12.747747747747749,null
+cgre132__other_nearest,cgre9708,46,1000,333,6.906906906906907,null
+cgre132__other_nearest,cgre1338,46,2000,667,12.839580209895052,null
+cgre132__other_nearest,cgre4111,46,2000,667,12.874062968515743,null
+cgre132__other_nearest,cgre9708,46,2000,666,6.953453453453453,null
+cgre132__other_nearest,cgre1338,46,2508,836,12.87200956937799,null
+cgre132__other_nearest,cgre4111,46,2508,836,12.89952153110048,null
+cgre132__other_nearest,cgre9708,46,2508,836,7.163875598086125,null
+cgre132__other_stratified,cgre1338,42,1000,334,12.679640718562874,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,42,1000,333,12.747747747747749,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,42,1000,333,6.927927927927928,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,42,2000,667,13.029985007496252,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,42,2000,667,13.157421289355323,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,42,2000,666,7.03003003003003,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,42,2508,836,13.15311004784689,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,42,2508,836,13.257177033492823,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,42,2508,836,7.163875598086125,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,43,1000,334,12.679640718562874,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,43,1000,333,12.747747747747749,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,43,1000,333,6.927927927927928,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,43,2000,667,13.029985007496252,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,43,2000,667,13.157421289355323,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,43,2000,666,7.03003003003003,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,43,2508,836,13.15311004784689,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,43,2508,836,13.257177033492823,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,43,2508,836,7.163875598086125,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,44,1000,334,12.679640718562874,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,44,1000,333,12.747747747747749,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,44,1000,333,6.927927927927928,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,44,2000,667,13.029985007496252,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,44,2000,667,13.157421289355323,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,44,2000,666,7.03003003003003,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,44,2508,836,13.15311004784689,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,44,2508,836,13.257177033492823,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,44,2508,836,7.163875598086125,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,45,1000,334,12.679640718562874,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,45,1000,333,12.747747747747749,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,45,1000,333,6.927927927927928,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,45,2000,667,13.029985007496252,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,45,2000,667,13.157421289355323,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,45,2000,666,7.03003003003003,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,45,2508,836,13.15311004784689,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,45,2508,836,13.257177033492823,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,45,2508,836,7.163875598086125,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,46,1000,334,12.679640718562874,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,46,1000,333,12.747747747747749,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,46,1000,333,6.927927927927928,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,46,2000,667,13.029985007496252,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,46,2000,667,13.157421289355323,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,46,2000,666,7.03003003003003,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__other_stratified,cgre1338,46,2508,836,13.15311004784689,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre132__other_stratified,cgre4111,46,2508,836,13.257177033492823,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre132__other_stratified,cgre9708,46,2508,836,7.163875598086125,"{""threshold"": 2.5582278144795128, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.8680223285486444}"
+cgre132__self_random,cgre132,42,1000,1000,2.356,null
+cgre132__self_random,cgre132,42,2000,2000,2.3425,null
+cgre132__self_random,cgre132,42,2508,2508,2.3413078149920254,null
+cgre132__self_random,cgre132,43,1000,1000,2.313,null
+cgre132__self_random,cgre132,43,2000,2000,2.345,null
+cgre132__self_random,cgre132,43,2508,2508,2.3433014354066986,null
+cgre132__self_random,cgre132,44,1000,1000,2.35,null
+cgre132__self_random,cgre132,44,2000,2000,2.353,null
+cgre132__self_random,cgre132,44,2508,2508,2.3456937799043063,null
+cgre132__self_random,cgre132,45,1000,1000,2.359,null
+cgre132__self_random,cgre132,45,2000,2000,2.3505,null
+cgre132__self_random,cgre132,45,2508,2508,2.33652312599681,null
+cgre132__self_random,cgre132,46,1000,1000,2.341,null
+cgre132__self_random,cgre132,46,2000,2000,2.3385,null
+cgre132__self_random,cgre132,46,2508,2508,2.3393141945773523,null
+cgre9708__wt_random,cgreGFP,42,1000,1000,14.726,null
+cgre9708__wt_random,cgreGFP,42,2000,2000,14.746,null
+cgre9708__wt_random,cgreGFP,42,2508,2508,14.7396331738437,null
+cgre9708__wt_random,cgreGFP,43,1000,1000,14.746,null
+cgre9708__wt_random,cgreGFP,43,2000,2000,14.7555,null
+cgre9708__wt_random,cgreGFP,43,2508,2508,14.766746411483254,null
+cgre9708__wt_random,cgreGFP,44,1000,1000,14.668,null
+cgre9708__wt_random,cgreGFP,44,2000,2000,14.709,null
+cgre9708__wt_random,cgreGFP,44,2508,2508,14.720095693779903,null
+cgre9708__wt_random,cgreGFP,45,1000,1000,14.652,null
+cgre9708__wt_random,cgreGFP,45,2000,2000,14.708,null
+cgre9708__wt_random,cgreGFP,45,2508,2508,14.736443381180223,null
+cgre9708__wt_random,cgreGFP,46,1000,1000,14.795,null
+cgre9708__wt_random,cgreGFP,46,2000,2000,14.7355,null
+cgre9708__wt_random,cgreGFP,46,2508,2508,14.724481658692184,null
+cgre9708__wt_nearest,cgreGFP,42,1000,1000,12.595,null
+cgre9708__wt_nearest,cgreGFP,42,2000,2000,12.819,null
+cgre9708__wt_nearest,cgreGFP,42,2508,2508,13.058213716108453,null
+cgre9708__wt_nearest,cgreGFP,43,1000,1000,12.595,null
+cgre9708__wt_nearest,cgreGFP,43,2000,2000,12.819,null
+cgre9708__wt_nearest,cgreGFP,43,2508,2508,13.058213716108453,null
+cgre9708__wt_nearest,cgreGFP,44,1000,1000,12.595,null
+cgre9708__wt_nearest,cgreGFP,44,2000,2000,12.819,null
+cgre9708__wt_nearest,cgreGFP,44,2508,2508,13.058213716108453,null
+cgre9708__wt_nearest,cgreGFP,45,1000,1000,12.595,null
+cgre9708__wt_nearest,cgreGFP,45,2000,2000,12.819,null
+cgre9708__wt_nearest,cgreGFP,45,2508,2508,13.058213716108453,null
+cgre9708__wt_nearest,cgreGFP,46,1000,1000,12.595,null
+cgre9708__wt_nearest,cgreGFP,46,2000,2000,12.819,null
+cgre9708__wt_nearest,cgreGFP,46,2508,2508,13.058213716108453,null
+cgre9708__other_random,cgre1338,42,1000,334,20.667664670658684,null
+cgre9708__other_random,cgre4111,42,1000,333,20.543543543543542,null
+cgre9708__other_random,cgre132,42,1000,333,8.30930930930931,null
+cgre9708__other_random,cgre1338,42,2000,667,20.568215892053974,null
+cgre9708__other_random,cgre4111,42,2000,667,20.517241379310345,null
+cgre9708__other_random,cgre132,42,2000,666,8.276276276276276,null
+cgre9708__other_random,cgre1338,42,2508,836,20.56937799043062,null
+cgre9708__other_random,cgre4111,42,2508,836,20.51555023923445,null
+cgre9708__other_random,cgre132,42,2508,836,8.270334928229666,null
+cgre9708__other_random,cgre1338,43,1000,334,20.62874251497006,null
+cgre9708__other_random,cgre4111,43,1000,333,20.5975975975976,null
+cgre9708__other_random,cgre132,43,1000,333,8.237237237237236,null
+cgre9708__other_random,cgre1338,43,2000,667,20.57871064467766,null
+cgre9708__other_random,cgre4111,43,2000,667,20.571214392803597,null
+cgre9708__other_random,cgre132,43,2000,666,8.22072072072072,null
+cgre9708__other_random,cgre1338,43,2508,836,20.545454545454547,null
+cgre9708__other_random,cgre4111,43,2508,836,20.5633971291866,null
+cgre9708__other_random,cgre132,43,2508,836,8.212918660287082,null
+cgre9708__other_random,cgre1338,44,1000,334,20.601796407185628,null
+cgre9708__other_random,cgre4111,44,1000,333,20.36936936936937,null
+cgre9708__other_random,cgre132,44,1000,333,8.285285285285285,null
+cgre9708__other_random,cgre1338,44,2000,667,20.527736131934034,null
+cgre9708__other_random,cgre4111,44,2000,667,20.38680659670165,null
+cgre9708__other_random,cgre132,44,2000,666,8.286786786786786,null
+cgre9708__other_random,cgre1338,44,2508,836,20.528708133971293,null
+cgre9708__other_random,cgre4111,44,2508,836,20.388755980861244,null
+cgre9708__other_random,cgre132,44,2508,836,8.248803827751196,null
+cgre9708__other_random,cgre1338,45,1000,334,20.62574850299401,null
+cgre9708__other_random,cgre4111,45,1000,333,20.48948948948949,null
+cgre9708__other_random,cgre132,45,1000,333,8.23123123123123,null
+cgre9708__other_random,cgre1338,45,2000,667,20.71064467766117,null
+cgre9708__other_random,cgre4111,45,2000,667,20.46176911544228,null
+cgre9708__other_random,cgre132,45,2000,666,8.25075075075075,null
+cgre9708__other_random,cgre1338,45,2508,836,20.69377990430622,null
+cgre9708__other_random,cgre4111,45,2508,836,20.449760765550238,null
+cgre9708__other_random,cgre132,45,2508,836,8.248803827751196,null
+cgre9708__other_random,cgre1338,46,1000,334,20.452095808383234,null
+cgre9708__other_random,cgre4111,46,1000,333,20.46846846846847,null
+cgre9708__other_random,cgre132,46,1000,333,8.264264264264265,null
+cgre9708__other_random,cgre1338,46,2000,667,20.547226386806596,null
+cgre9708__other_random,cgre4111,46,2000,667,20.527736131934034,null
+cgre9708__other_random,cgre132,46,2000,666,8.26126126126126,null
+cgre9708__other_random,cgre1338,46,2508,836,20.532296650717704,null
+cgre9708__other_random,cgre4111,46,2508,836,20.508373205741627,null
+cgre9708__other_random,cgre132,46,2508,836,8.247607655502392,null
+cgre9708__other_nearest,cgre1338,42,1000,334,18.479041916167663,null
+cgre9708__other_nearest,cgre4111,42,1000,333,18.585585585585587,null
+cgre9708__other_nearest,cgre132,42,1000,333,6.864864864864865,null
+cgre9708__other_nearest,cgre1338,42,2000,667,18.73913043478261,null
+cgre9708__other_nearest,cgre4111,42,2000,667,18.79310344827586,null
+cgre9708__other_nearest,cgre132,42,2000,666,7.0075075075075075,null
+cgre9708__other_nearest,cgre1338,42,2508,836,18.791866028708135,null
+cgre9708__other_nearest,cgre4111,42,2508,836,18.83492822966507,null
+cgre9708__other_nearest,cgre132,42,2508,836,7.20933014354067,null
+cgre9708__other_nearest,cgre1338,43,1000,334,18.479041916167663,null
+cgre9708__other_nearest,cgre4111,43,1000,333,18.585585585585587,null
+cgre9708__other_nearest,cgre132,43,1000,333,6.864864864864865,null
+cgre9708__other_nearest,cgre1338,43,2000,667,18.73913043478261,null
+cgre9708__other_nearest,cgre4111,43,2000,667,18.79310344827586,null
+cgre9708__other_nearest,cgre132,43,2000,666,7.0075075075075075,null
+cgre9708__other_nearest,cgre1338,43,2508,836,18.791866028708135,null
+cgre9708__other_nearest,cgre4111,43,2508,836,18.83492822966507,null
+cgre9708__other_nearest,cgre132,43,2508,836,7.20933014354067,null
+cgre9708__other_nearest,cgre1338,44,1000,334,18.479041916167663,null
+cgre9708__other_nearest,cgre4111,44,1000,333,18.585585585585587,null
+cgre9708__other_nearest,cgre132,44,1000,333,6.864864864864865,null
+cgre9708__other_nearest,cgre1338,44,2000,667,18.73913043478261,null
+cgre9708__other_nearest,cgre4111,44,2000,667,18.79310344827586,null
+cgre9708__other_nearest,cgre132,44,2000,666,7.0075075075075075,null
+cgre9708__other_nearest,cgre1338,44,2508,836,18.791866028708135,null
+cgre9708__other_nearest,cgre4111,44,2508,836,18.83492822966507,null
+cgre9708__other_nearest,cgre132,44,2508,836,7.20933014354067,null
+cgre9708__other_nearest,cgre1338,45,1000,334,18.479041916167663,null
+cgre9708__other_nearest,cgre4111,45,1000,333,18.585585585585587,null
+cgre9708__other_nearest,cgre132,45,1000,333,6.864864864864865,null
+cgre9708__other_nearest,cgre1338,45,2000,667,18.73913043478261,null
+cgre9708__other_nearest,cgre4111,45,2000,667,18.79310344827586,null
+cgre9708__other_nearest,cgre132,45,2000,666,7.0075075075075075,null
+cgre9708__other_nearest,cgre1338,45,2508,836,18.791866028708135,null
+cgre9708__other_nearest,cgre4111,45,2508,836,18.83492822966507,null
+cgre9708__other_nearest,cgre132,45,2508,836,7.20933014354067,null
+cgre9708__other_nearest,cgre1338,46,1000,334,18.479041916167663,null
+cgre9708__other_nearest,cgre4111,46,1000,333,18.585585585585587,null
+cgre9708__other_nearest,cgre132,46,1000,333,6.864864864864865,null
+cgre9708__other_nearest,cgre1338,46,2000,667,18.73913043478261,null
+cgre9708__other_nearest,cgre4111,46,2000,667,18.79310344827586,null
+cgre9708__other_nearest,cgre132,46,2000,666,7.0075075075075075,null
+cgre9708__other_nearest,cgre1338,46,2508,836,18.791866028708135,null
+cgre9708__other_nearest,cgre4111,46,2508,836,18.83492822966507,null
+cgre9708__other_nearest,cgre132,46,2508,836,7.20933014354067,null
+cgre9708__other_stratified,cgre1338,42,1000,334,18.494011976047904,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,42,1000,333,18.585585585585587,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,42,1000,333,6.873873873873874,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,42,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,42,2000,667,19.001499250374813,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,42,2000,666,7.042042042042042,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,42,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,42,2508,836,19.132775119617225,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,42,2508,836,7.20933014354067,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,43,1000,334,18.494011976047904,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,43,1000,333,18.585585585585587,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,43,1000,333,6.873873873873874,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,43,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,43,2000,667,19.001499250374813,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,43,2000,666,7.042042042042042,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,43,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,43,2508,836,19.132775119617225,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,43,2508,836,7.20933014354067,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,44,1000,334,18.494011976047904,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,44,1000,333,18.585585585585587,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,44,1000,333,6.873873873873874,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,44,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,44,2000,667,19.001499250374813,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,44,2000,666,7.042042042042042,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,44,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,44,2508,836,19.132775119617225,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,44,2508,836,7.20933014354067,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,45,1000,334,18.494011976047904,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,45,1000,333,18.585585585585587,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,45,1000,333,6.873873873873874,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,45,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,45,2000,667,19.001499250374813,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,45,2000,666,7.042042042042042,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,45,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,45,2508,836,19.132775119617225,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,45,2508,836,7.20933014354067,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,46,1000,334,18.494011976047904,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,46,1000,333,18.585585585585587,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,46,1000,333,6.873873873873874,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,46,2000,667,18.8335832083958,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,46,2000,667,19.001499250374813,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,46,2000,666,7.042042042042042,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__other_stratified,cgre1338,46,2508,836,18.99641148325359,"{""threshold"": 2.258033200070116, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.365234375}"
+cgre9708__other_stratified,cgre4111,46,2508,836,19.132775119617225,"{""threshold"": 2.5917389421069106, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.346387987012987}"
+cgre9708__other_stratified,cgre132,46,2508,836,7.20933014354067,"{""threshold"": 2.5402790856785975, ""method"": ""Otsu source-training split"", ""high_fraction"": 0.791796875}"
+cgre9708__self_random,cgre9708,42,1000,1000,2.12,null
+cgre9708__self_random,cgre9708,42,2000,2000,2.144,null
+cgre9708__self_random,cgre9708,42,2508,2508,2.1475279106858056,null
+cgre9708__self_random,cgre9708,43,1000,1000,2.111,null
+cgre9708__self_random,cgre9708,43,2000,2000,2.1395,null
+cgre9708__self_random,cgre9708,43,2508,2508,2.1475279106858056,null
+cgre9708__self_random,cgre9708,44,1000,1000,2.122,null
+cgre9708__self_random,cgre9708,44,2000,2000,2.129,null
+cgre9708__self_random,cgre9708,44,2508,2508,2.1475279106858056,null
+cgre9708__self_random,cgre9708,45,1000,1000,2.13,null
+cgre9708__self_random,cgre9708,45,2000,2000,2.1355,null
+cgre9708__self_random,cgre9708,45,2508,2508,2.1475279106858056,null
+cgre9708__self_random,cgre9708,46,1000,1000,2.132,null
+cgre9708__self_random,cgre9708,46,2000,2000,2.1355,null
+cgre9708__self_random,cgre9708,46,2508,2508,2.1475279106858056,null
