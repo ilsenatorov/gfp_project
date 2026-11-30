@@ -198,8 +198,8 @@ def finalize(directory):
                                color=['#CC79A7','#56B4E9'][j], label=['MLP','CNN on OHE'][j])
                         for i, value in enumerate(means):
                             if value < -1: ax.plot(i+(j-.5)*.34, -.97, marker='v', color='#333333', markersize=5)
-                    ax.set_title(f'Central: {peak}', fontsize=14)
-                    ax.set_xticks(range(3), ['WT → central','Central → central','Other → central'] if row==0 else ['Central → WT','Central → central','Central → other'], rotation=18, ha='right', fontsize=11)
+                    ax.set_title(peak, fontsize=14)
+                    ax.set_xticks(range(3), [f'WT → {peak}',f'{peak} → {peak}',f'Other → {peak}'] if row==0 else [f'{peak} → WT',f'{peak} → {peak}',f'{peak} → other'], rotation=18, ha='right', fontsize=11)
                     ax.set_ylim(-1,1); ax.axhline(0, color='#777777', lw=.7)
                     ax.grid(axis='y', alpha=.2); ax.set_axisbelow(True)
                     ax.spines[['top','right']].set_visible(False)
