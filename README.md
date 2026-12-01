@@ -14,7 +14,7 @@ The repository is organized for two audiences:
 
 ## Latest results and data statistics
 
-- [Source selection for artificial-peak transfer — submitted](results/peak_selection_transfer_seed42_46/REPORT.md): nearest versus random WT/other-peak sequences, source brightness stratification, relaxed CNN early stopping; MLP/CNN, five seeds.
+- **[Source selection for artificial-peak transfer — complete](results/peak_selection_transfer_seed42_46/REPORT.md):** nearest versus random WT/other-peak sequences, source brightness stratification, relaxed CNN early stopping; 720 fits, MLP/CNN, five seeds.
 
 - **[Data statistics and presentation figures](docs/DATA_STATISTICS.md):** sequence counts, reference-sequence identity, fluorescence distributions, and exploratory WT-control rescaling.
 - [cgreGFP MLP classification + regression — results pending](results/valley_mlp_cgre_seed42_46/REPORT.md): separate low/high experts, hard versus soft routing, training-only valley threshold, five seeds, CPU only.

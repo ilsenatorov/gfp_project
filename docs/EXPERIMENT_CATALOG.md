@@ -19,7 +19,7 @@ for training or acquisition.
 
 - [Training-size saturation: species and artificial peaks together](TRAINING_SIZE_SATURATION.md): both complete, 500 fits, MLP/CNN and five seeds.
 
-- [Source selection for artificial-peak transfer](../results/peak_selection_transfer_seed42_46/REPORT.md): random versus nearest source sequences and brightness stratification; five seeds, MLP/CNN, submitted.
+- [Source selection for artificial-peak transfer](../results/peak_selection_transfer_seed42_46/REPORT.md): random versus nearest source sequences and brightness stratification; 720 fits complete, five seeds, MLP/CNN.
 
 - [cgreGFP MLP classification and regression](../results/valley_mlp_cgre_seed42_46/REPORT.md): hard/soft routing with separate MLPs, KDE valley boundary, direct comparator and true-class routing diagnostic; five seeds, results pending.
 - [Extended artificial-peak transferability](../results/extended_peak_transfer_seed42_46/REPORT.md): WT/peak/other directions, source-only validation, MLP/CNN, five seeds and three matched training budgets; all 270 fits complete.
