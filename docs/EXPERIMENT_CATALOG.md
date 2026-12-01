@@ -17,6 +17,8 @@ for training or acquisition.
 
 ### Results navigation
 
+- [Artificial-peak prediction from WT versus all other peaks + Minis](../results/peak_minis_transfer_seed42_46/REPORT.md): maximum available data and matched 14,709-record source budgets, MLP/CNN, five seeds; target absent from fitting and final CNN bars gated by collapse QC.
+
 - [Training-size saturation: species and artificial peaks together](TRAINING_SIZE_SATURATION.md): both complete, 500 fits, MLP/CNN and five seeds.
 
 - [Source selection for artificial-peak transfer](../results/peak_selection_transfer_seed42_46/REPORT.md): random versus nearest source sequences and brightness stratification; 720 fits complete, five seeds, MLP/CNN.

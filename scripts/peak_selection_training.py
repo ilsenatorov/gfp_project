@@ -1,4 +1,4 @@
-"""CNN trainer for the peak-selection study; minimum training period before stopping.
+"""CNN trainer with a true minimum training period before early stopping.
 
 Isolated from legacy trainers to preserve already frozen experiment hashes.
 """
@@ -37,7 +37,10 @@ def train_cnn(model, x, y, ids, seed, device, settings):
             best_loss, best_epoch, stale = validation_mse, epoch, 0
             best_state = {key: value.detach().cpu().clone() for key, value in model.state_dict().items()}
         else:
-            stale += 1
+            # Do not accumulate patience during the mandatory warm-up. Some
+            # CNN fits remain on an initial plateau for 30--45 epochs.
+            if epoch >= settings.get('min_epochs', 0):
+                stale += 1
             if epoch >= settings.get('min_epochs', 0) and stale >= settings['patience']:
                 break
     model.load_state_dict(best_state)

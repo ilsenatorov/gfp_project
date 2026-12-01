@@ -1,0 +1,335 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "mlp_small",
+    "CNN_Jannis_OHE"
+  ],
+  "tasks": {
+    "max_wt": {
+      "kind": "wt",
+      "budget": "maximum",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre1338",
+        "cgre4111",
+        "cgre132",
+        "cgre9708"
+      ],
+      "n_validation": 4903,
+      "n_train": 19613
+    },
+    "matched_wt": {
+      "kind": "wt",
+      "budget": "matched",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre1338",
+        "cgre4111",
+        "cgre132",
+        "cgre9708"
+      ],
+      "n_train": 14709,
+      "n_validation": 4277
+    },
+    "max_diverse__cgre1338": {
+      "kind": "diverse",
+      "budget": "maximum",
+      "sources": [
+        "cgre4111",
+        "cgre132",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre1338"
+      ],
+      "n_train": 17109,
+      "n_validation": 4277
+    },
+    "matched_diverse__cgre1338": {
+      "kind": "diverse",
+      "budget": "matched",
+      "sources": [
+        "cgre4111",
+        "cgre132",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre1338"
+      ],
+      "n_train": 14709,
+      "n_validation": 4277
+    },
+    "max_diverse__cgre4111": {
+      "kind": "diverse",
+      "budget": "maximum",
+      "sources": [
+        "cgre1338",
+        "cgre132",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre4111"
+      ],
+      "n_train": 18731,
+      "n_validation": 4682
+    },
+    "matched_diverse__cgre4111": {
+      "kind": "diverse",
+      "budget": "matched",
+      "sources": [
+        "cgre1338",
+        "cgre132",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre4111"
+      ],
+      "n_train": 14709,
+      "n_validation": 4277
+    },
+    "max_diverse__cgre132": {
+      "kind": "diverse",
+      "budget": "maximum",
+      "sources": [
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre132"
+      ],
+      "n_train": 21888,
+      "n_validation": 5472
+    },
+    "matched_diverse__cgre132": {
+      "kind": "diverse",
+      "budget": "matched",
+      "sources": [
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre132"
+      ],
+      "n_train": 14709,
+      "n_validation": 4277
+    },
+    "max_diverse__cgre9708": {
+      "kind": "diverse",
+      "budget": "maximum",
+      "sources": [
+        "cgre1338",
+        "cgre4111",
+        "cgre132",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre9708"
+      ],
+      "n_train": 21958,
+      "n_validation": 5489
+    },
+    "matched_diverse__cgre9708": {
+      "kind": "diverse",
+      "budget": "matched",
+      "sources": [
+        "cgre1338",
+        "cgre4111",
+        "cgre132",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre9708"
+      ],
+      "n_train": 14709,
+      "n_validation": 4277
+    }
+  },
+  "matched_train": 14709,
+  "matched_validation": 4277,
+  "cnn_settings": {
+    "epochs": 120,
+    "min_epochs": 60,
+    "patience": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "mlp_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "dataset_sha256": "1add5e456287d39909954b2af9bbda3e2cd83ff9476e1b5c9a7804cd60cd980a",
+  "mini_raw_sha256": "1f7fd3384ef3a056738b851f80cc85cc840f914cf868d75e04750c17e441bd0f",
+  "fasta_sha256": "8094450b43962086d8c5ac63c844a3dc6b8ddc560d54b54fb37fda1507e10e6a",
+  "mini_records_sha256": "36a2c50bdb2914ac7a9602d068ab325c0f4d5f8829372bebadcb0fa6a0329d75",
+  "tests_sha256": "a1e43a3aa72eec7182e6e13619f84d75251daea097715f6e2719f68d4ecf58df",
+  "manifests": {
+    "subsets/max_wt/42.csv": "be9d108118f600efcfb5240e408e09a6ae769bb0ffad7288abd42327c5a06e49",
+    "subsets/max_wt/43.csv": "be9d108118f600efcfb5240e408e09a6ae769bb0ffad7288abd42327c5a06e49",
+    "subsets/max_wt/44.csv": "be9d108118f600efcfb5240e408e09a6ae769bb0ffad7288abd42327c5a06e49",
+    "subsets/max_wt/45.csv": "be9d108118f600efcfb5240e408e09a6ae769bb0ffad7288abd42327c5a06e49",
+    "subsets/max_wt/46.csv": "be9d108118f600efcfb5240e408e09a6ae769bb0ffad7288abd42327c5a06e49",
+    "subsets/matched_wt/42.csv": "7ba26e81de0361503d3ec7012803c650058c4eeef535da42f1cd71e08f19eb49",
+    "subsets/matched_wt/43.csv": "9ef0f72b3243a1768ec73f3fcdbe95723b3940cb3dc83af8827e77b6c507951f",
+    "subsets/matched_wt/44.csv": "1cc6497723b1227424a76e3ebb93344cbc3226bc728490d6dd05aff49112556c",
+    "subsets/matched_wt/45.csv": "7e960b22072561c647c8e2f0d652d3d2dcd6f7d8be058ca371205a76683a8cf3",
+    "subsets/matched_wt/46.csv": "570e616d97f0f92610cad970789c32dbbb52430f391aa575458b8a9d891e6276",
+    "subsets/max_diverse__cgre1338/42.csv": "46d554d60dec2967ab41b7875e83474c8ad07ed08609268588f73d1d65e8659b",
+    "subsets/max_diverse__cgre1338/43.csv": "46d554d60dec2967ab41b7875e83474c8ad07ed08609268588f73d1d65e8659b",
+    "subsets/max_diverse__cgre1338/44.csv": "46d554d60dec2967ab41b7875e83474c8ad07ed08609268588f73d1d65e8659b",
+    "subsets/max_diverse__cgre1338/45.csv": "46d554d60dec2967ab41b7875e83474c8ad07ed08609268588f73d1d65e8659b",
+    "subsets/max_diverse__cgre1338/46.csv": "46d554d60dec2967ab41b7875e83474c8ad07ed08609268588f73d1d65e8659b",
+    "subsets/matched_diverse__cgre1338/42.csv": "9b58b79c2ea93e771f2e2ea8931e7b50a06b6cbd3f920cc216a09270defc0b50",
+    "subsets/matched_diverse__cgre1338/43.csv": "bb63ba80dc0e1414fb50af870754806e27edc8b05d428e7ed61a3325e3e2061b",
+    "subsets/matched_diverse__cgre1338/44.csv": "8094e783d4a7ef0e7e5f5e2de7a0bac6176064b38e9c97b976d625bab8a57b7d",
+    "subsets/matched_diverse__cgre1338/45.csv": "4190aca67485ead98997622321e853b50326f421c2033224b4a7bcd488d852a5",
+    "subsets/matched_diverse__cgre1338/46.csv": "47e2107106ce0e0b35186ba17008d9f4e5a000739e2adef4f2c7c0270fc0bfca",
+    "subsets/max_diverse__cgre4111/42.csv": "3e36e1571c899ecf08853a98a8a342ec02b4aecab320a80fea8a9ef451a2b02d",
+    "subsets/max_diverse__cgre4111/43.csv": "3e36e1571c899ecf08853a98a8a342ec02b4aecab320a80fea8a9ef451a2b02d",
+    "subsets/max_diverse__cgre4111/44.csv": "3e36e1571c899ecf08853a98a8a342ec02b4aecab320a80fea8a9ef451a2b02d",
+    "subsets/max_diverse__cgre4111/45.csv": "3e36e1571c899ecf08853a98a8a342ec02b4aecab320a80fea8a9ef451a2b02d",
+    "subsets/max_diverse__cgre4111/46.csv": "3e36e1571c899ecf08853a98a8a342ec02b4aecab320a80fea8a9ef451a2b02d",
+    "subsets/matched_diverse__cgre4111/42.csv": "9dd684f7fd1169d249653f90eba8245317b385251c0cde0e76a0cf817ea0f293",
+    "subsets/matched_diverse__cgre4111/43.csv": "a8bf2f2105408619fcc5130d203b1cb3e326738886f532a1215d014909e80a7b",
+    "subsets/matched_diverse__cgre4111/44.csv": "3ea7a890dfc6682ca2cef57e1a70bef86addb9460482ad734a0cbe9fe69c3de6",
+    "subsets/matched_diverse__cgre4111/45.csv": "121ee26e13f7d87b020f7ce73be818c648084ad50db2dda9455af5ead09e44f1",
+    "subsets/matched_diverse__cgre4111/46.csv": "0bceab52ad401ea35369bea1a4b36bd6a68cb6db6f9bf83b486b01b3a21ac3e2",
+    "subsets/max_diverse__cgre132/42.csv": "97a1f72402d730ad646ae936391a6134c6185bff63347f895ad4f2ea5ff2c3fd",
+    "subsets/max_diverse__cgre132/43.csv": "97a1f72402d730ad646ae936391a6134c6185bff63347f895ad4f2ea5ff2c3fd",
+    "subsets/max_diverse__cgre132/44.csv": "97a1f72402d730ad646ae936391a6134c6185bff63347f895ad4f2ea5ff2c3fd",
+    "subsets/max_diverse__cgre132/45.csv": "97a1f72402d730ad646ae936391a6134c6185bff63347f895ad4f2ea5ff2c3fd",
+    "subsets/max_diverse__cgre132/46.csv": "97a1f72402d730ad646ae936391a6134c6185bff63347f895ad4f2ea5ff2c3fd",
+    "subsets/matched_diverse__cgre132/42.csv": "96c9d0797cb47193600fc0deeae7eed948071fa7222406ab41d6a59313922373",
+    "subsets/matched_diverse__cgre132/43.csv": "fb0dae8a7ee59607bfae4aa59463b1a31ee6798b17ada440fbe9a5395f647abe",
+    "subsets/matched_diverse__cgre132/44.csv": "1b3b88f11b926763f559e3cf5673e5e082d9547c723663ed679f50fc7f34cc69",
+    "subsets/matched_diverse__cgre132/45.csv": "e4815047768fa82a110ced0833d2138e6be28fe8cf0c73c67b824a2a7b170188",
+    "subsets/matched_diverse__cgre132/46.csv": "8546e6817a6b5be60c4b5eb69ab9018f3a5a95bf175e15fd6db855a5def6620d",
+    "subsets/max_diverse__cgre9708/42.csv": "9f6c18075a289e8cf84aaf94eff8da4ddff4296b754f09da4e3b57f42048e89e",
+    "subsets/max_diverse__cgre9708/43.csv": "9f6c18075a289e8cf84aaf94eff8da4ddff4296b754f09da4e3b57f42048e89e",
+    "subsets/max_diverse__cgre9708/44.csv": "9f6c18075a289e8cf84aaf94eff8da4ddff4296b754f09da4e3b57f42048e89e",
+    "subsets/max_diverse__cgre9708/45.csv": "9f6c18075a289e8cf84aaf94eff8da4ddff4296b754f09da4e3b57f42048e89e",
+    "subsets/max_diverse__cgre9708/46.csv": "9f6c18075a289e8cf84aaf94eff8da4ddff4296b754f09da4e3b57f42048e89e",
+    "subsets/matched_diverse__cgre9708/42.csv": "70ef2459ca8f8fd0e34b1605c2c43ce578db86227ba2717314c797e7761e34cb",
+    "subsets/matched_diverse__cgre9708/43.csv": "211cf95dd355052a48156a4c0171d43566bf20f3735f426b4274cbc83d0f03fa",
+    "subsets/matched_diverse__cgre9708/44.csv": "bc831a8c9a8954f6e66ccfec62bd603d338ca05b0bc8329db69a637788b86d34",
+    "subsets/matched_diverse__cgre9708/45.csv": "0472c83b1260724b64a4c293eb5acb006bf0339ec04eab813650a54e710eeaef",
+    "subsets/matched_diverse__cgre9708/46.csv": "89a655d92e5f224ca4c503ade7eabb25425eb6b3e7427ceab463e8afd3857335"
+  },
+  "source_hashes": {
+    "peak_minis_transfer.py": "5583a2136ec664906eb7c6fa220c8f1fb5ef2d5a5ba5ff022b4666fdf62befe8",
+    "peak_selection_training.py": "157d5bd05e1f56dbed78cc15ec0314125ae4eb1288b94c65141c623f9b91456d",
+    "extended_peak_transfer.py": "bef53a7dccc74f6cc619adfa057741fd75835eadb93397f90ee1a61441626e93",
+    "peak_rotation/run.py": "b9ec9dc5c2506b0ea7808ca9eb78f0a941c6c55d09571a204c20d4345e319a5f",
+    "train_aubin.py": "b2dc80882e141e192ffe413b43c67562cbc31b5651d0822bb0d2b7729ac47419",
+    "transfer_benchmark/models.py": "3b56f505baa4b675ad365ec04d0c53eae7604a8e826fe682db3d0f808fb3512e",
+    "aubin_model.py": "0b7e22c90f8c54c85e70b92dd7f603499e54043c86e69b0e0ec93ac1b0c703a4",
+    "baseline_models.py": "daa1275494e0f726612f820864644a2e1fc69e53fa0578ed55b148023f2fdefe",
+    "esm_benchmark/models.py": "ca73a9d82558c30c83be9fdf58e99b1d4a06a2535c6fdaa58ac3e4151675da5f",
+    "regression_metrics.py": "01460f1e41cb8809ff44f08536832a3ac1cc94088f0365df8d3f41e29cf9893c",
+    "prepare_data.py": "f92a10f2a342b5fb61d8101d1c3c928877af33971b7978e1a3aab2ac98032795"
+  },
+  "target_policy": "Target absent from train and validation; original target test frozen.",
+  "maximum_policy": "Source train uses original train+test; original source validation remains validation.",
+  "matched_policy": "Capped equal water-filling across every source landscape; seeded sampling within landscape."
+}
