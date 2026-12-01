@@ -14,7 +14,19 @@ This conclusion comes from exact-floor and broader low/high definitions; linear,
 
 Blue cells mean classification–regression improved R² over its matched direct model. Pink cells mean it was worse. Panel B shows the separate KDE-valley MLP experiment seed by seed.
 
-[Machine-readable values](r2_evidence.csv)
+![Consolidated Spearman evidence](spearman_delta_overview.png)
+
+The Spearman panel asks the complementary ranking question: does classification–regression order sequences more correctly, even when its numerical fluorescence errors do not improve? The answer remains model-dependent. In particular, a better distributional split or R² does not guarantee better ranking within a mode.
+
+The main Spearman findings strengthen the decision:
+
+- The exact-floor ESM-2 Ridge hurdle improves Spearman slightly on four landscapes and is unchanged on cgre132, consistent with its R² improvement but with small ranking gains of at most +0.007.
+- The OHE CNN hurdle changes Spearman by only +0.001 on cgreGFP and cgre4111 and approximately zero on cgre1338, while decreasing it by 0.029 on cgre132 and 0.044 on cgre9708.
+- OHE XGBoost improves R² on all five landscapes, but improves Spearman only on cgre1338 (+0.005). Its R² gains mostly reflect better numerical calibration rather than better sequence ranking.
+- The GMM-gated Linear model improves cgre4111 R² by +0.092 while decreasing Spearman by 0.016. Conversely, its largest ranking gain is cgre9708 (+0.030), where R² decreases slightly. The two objectives can therefore move in opposite directions.
+- In the three non-collapsed KDE-valley MLP seeds, soft routing still decreases Spearman slightly (−0.002 to −0.004). Seeds 44 and 46 lose approximately 0.29–0.30 because their classifiers collapse.
+
+[Machine-readable R² and Spearman values](metric_evidence.csv) · [R²-only compatibility table](r2_evidence.csv)
 
 ## Why we tried it
 
@@ -134,7 +146,7 @@ The evidence supports five connected explanations:
 
 For the main predictor and active-learning pipeline, use direct CNN or direct MLP models and compare acquisition functions independently of a fragile gate. Retain OHE XGBoost hurdle as a useful secondary model, especially for cgre9708, and retain the linear gated models as interpretable baselines.
 
-The class+regression work is a valuable negative/conditional result: it demonstrates that bimodality alone is insufficient justification for a routed predictor. Any future claim that it improves prediction must be made per architecture and per landscape against a matched direct model on the same frozen test, with classifier diagnostics and multiple independent seeds.
+The class+regression work is a valuable negative/conditional result: it demonstrates that bimodality alone is insufficient justification for a routed predictor. Any future claim that it improves prediction must be made per architecture and per landscape against a matched direct model on the same frozen test, with both numerical-error metrics such as R² and ranking metrics such as Spearman, classifier diagnostics and multiple independent seeds.
 
 ## Reproducibility index
 
