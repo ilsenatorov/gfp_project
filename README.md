@@ -19,7 +19,7 @@ The repository is organized for two audiences:
 - **[Source selection for artificial-peak transfer — complete](results/peak_selection_transfer_seed42_46/REPORT.md):** nearest versus random WT/other-peak sequences, source brightness stratification, relaxed CNN early stopping; 720 fits, MLP/CNN, five seeds.
 
 - **[Data statistics and presentation figures](docs/DATA_STATISTICS.md):** sequence counts, reference-sequence identity, fluorescence distributions, and exploratory WT-control rescaling.
-- [cgreGFP MLP classification + regression — results pending](results/valley_mlp_cgre_seed42_46/REPORT.md): separate low/high experts, hard versus soft routing, training-only valley threshold, five seeds, CPU only.
+- **[cgreGFP MLP classification + regression — complete with failure analysis](results/valley_mlp_cgre_seed42_46/REPORT.md):** separate low/high experts, hard versus soft routing, training-only KDE-valley threshold, five seeds; classifier collapse identified in 2/5 runs.
 - [Extended artificial-peak transferability — complete](results/extended_peak_transfer_seed42_46/REPORT.md): WT/peak/other directions, source-only validation, MLP/CNN, five seeds, three matched training budgets; all 270 fits completed.
 - **[Prediction versus training-set size — both experiments complete](docs/TRAINING_SIZE_SATURATION.md):** natural GFP species and artificial peaks → natural cgreGFP, together on one page; MLP/CNN, five seeds, 500 completed fits.
 - **[cgreGFP acquisition benchmark — complete](results/cgre_active_learning_seed42_44/REPORT.md):** eight sampling strategies, CNN and MLP ensemble, three seeds; all 48 trajectories completed.
