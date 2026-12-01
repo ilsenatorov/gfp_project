@@ -34,11 +34,11 @@ Identity compares WT/reference sequences, not all measured mutants. It uses glob
 
 ## Fluorescence on the original source scales
 
-![Original counts](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_counts.png)
+![Original proportions](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_proportions.png)
 
-[Count PDF](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_counts.pdf) · [Normalized density](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_distributions.png) · [Smoothed counts](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_counts_smooth.png)
+[Proportion PDF](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_proportions.pdf) · [Exact bin proportions](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_proportions.csv) · [Original counts](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_counts.png) · [Normalized density](../results/cgre_peak_fluorescence_distributions/cgre_peak_fluorescence_distributions.png)
 
-Natural cgreGFP uses `log10(replicates_mean_brightness)` from the combined natural-protein amino-acid table. Artificial peaks and Minis use `log10(brightness)` from the `240228__ntdata_*__cgreWTgates.csv` files after pseudocell-count-weighted protein-sequence aggregation. The original count plot uses 50 common bins. Density curves normalize each landscape separately; smoothed counts use KDE × sample count × a 100-bin-equivalent width and are estimates, not exact bin counts.
+Natural cgreGFP uses `log10(replicates_mean_brightness)` from the combined natural-protein amino-acid table. Artificial peaks and Minis use `log10(brightness)` from the `240228__ntdata_*__cgreWTgates.csv` files after pseudocell-count-weighted protein-sequence aggregation. The proportion plot uses 50 common bins on the original, non-WT-aligned scale. Within each landscape, bin counts are divided by its total sequence count, so its bars sum to 100%. The archived count plot retains absolute sequence counts.
 
 The observed minimum for natural cgreGFP is 590 (2.77085 in log10 units), shared by 7,814 records. The original pooled minimum and maximum are approximately 1.69 and 4.60 log10 units. A density curve can extend beyond observed bounds because of smoothing. The different lower limits and control values warrant checking calibration before interpreting differences as biological.
 

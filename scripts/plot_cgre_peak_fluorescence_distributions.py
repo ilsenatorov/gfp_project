@@ -6,6 +6,7 @@ import math
 import sys
 
 import matplotlib.pyplot as plt
+from matplotlib.ticker import PercentFormatter
 import numpy as np
 from scipy.stats import gaussian_kde
 
@@ -238,6 +239,57 @@ def main():
                     facecolor="white")
     plt.close(fig)
 
+    # Proportion histogram on the original, unaligned fluorescence scale.
+    # Every landscape integrates to 100%, so unequal dataset sizes do not
+    # determine curve height. Common bins keep locations directly comparable.
+    fig, ax = plt.subplots(figsize=(12.5, 9))
+    proportion_rows = []
+    for name in order:
+        array = np.asarray(values[name])
+        weights = np.full(len(array), 1.0 / len(array))
+        fill_alpha = .27 if name == "cgreGFP" else .13
+        ax.hist(array, bins=bins, weights=weights, histtype="stepfilled",
+                color=COLORS[name], alpha=fill_alpha, linewidth=0)
+        ax.hist(array, bins=bins, weights=weights, histtype="step",
+                color=COLORS[name], linewidth=2.6,
+                label=f"{name}  (n={len(array):,})")
+        counts, _ = np.histogram(array, bins=bins)
+        for left, right, count in zip(bins[:-1], bins[1:], counts):
+            proportion_rows.append([name, left, right, count, count / len(array)])
+    for value, text in (
+        (overall_min, f"Overall min\n{overall_min:.2f}"),
+        (overall_max, f"Overall max\n{overall_max:.2f}"),
+    ):
+        ax.axvline(value, color="#30343B", linewidth=1.8,
+                   linestyle="--", alpha=.8, zorder=5)
+        ax.text(value, -.105, text, transform=ax.get_xaxis_transform(),
+                va="top", ha="center", fontsize=14, color="#30343B",
+                fontweight="bold", clip_on=False)
+    fig.suptitle("Fluorescence distributions across cgreGFP landscapes",
+                 fontsize=26, fontweight="bold", y=.97)
+    ax.set_xlabel("Original log₁₀ fluorescence", fontsize=23, labelpad=92)
+    ax.set_ylabel("Sequences per bin (%)", fontsize=23, labelpad=12)
+    ax.yaxis.set_major_formatter(PercentFormatter(xmax=1, decimals=0))
+    ax.tick_params(axis="both", labelsize=18, width=1.3, length=6)
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.spines[["left", "bottom"]].set_linewidth(1.3)
+    ax.grid(axis="y", color="#D8D8D8", linewidth=1, alpha=.65)
+    ax.set_axisbelow(True); ax.set_xlim(grid[0], grid[-1]); ax.set_ylim(bottom=0)
+    handles, labels = ax.get_legend_handles_labels()
+    fig.legend(handles, labels, frameon=False, fontsize=17, ncol=3,
+               loc="upper center", bbox_to_anchor=(.55, .90),
+               handlelength=2.6, columnspacing=1.7)
+    fig.subplots_adjust(left=.13, right=.98, bottom=.30, top=.76)
+    for suffix in ("png", "pdf", "svg"):
+        fig.savefig(OUT / f"cgre_peak_fluorescence_proportions.{suffix}", dpi=300,
+                    facecolor="white")
+    plt.close(fig)
+    with (OUT / "cgre_peak_fluorescence_proportions.csv").open("w", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["landscape", "bin_left_log10", "bin_right_log10",
+                         "sequence_count", "sequence_proportion"])
+        writer.writerows(proportion_rows)
+
     # Smooth count-equivalent curves: KDE density × sample count × bin width.
     fig, ax = plt.subplots(figsize=(16, 9))
     smooth_bin_width = (overall_max - overall_min) / 100
@@ -282,7 +334,10 @@ def main():
         "cgreGFP, each of the four large artificial peaks, and all smaller artificial landscapes "
         "pooled as `Minis`. Repeated Minis amino-acid sequences are aggregated with the same "
         "pseudocell-count-weighted arithmetic mean used for the large peaks before log10 transformation. "
-        "Curve area is normalized separately for each landscape, so shapes are comparable despite different sample counts.\n"
+        "Curve area is normalized separately for each landscape, so shapes are comparable despite different sample counts.\n\n"
+        "![Per-bin proportions](cgre_peak_fluorescence_proportions.png)\n\n"
+        "The histogram uses the original, non-WT-aligned log10 fluorescence values and 50 common bins. "
+        "Each bin is divided by the total number of sequences in that landscape, so each landscape sums to 100%.\n"
     )
     print({k: len(v) for k,v in values.items()})
 
