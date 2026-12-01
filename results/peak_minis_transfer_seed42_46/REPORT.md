@@ -7,7 +7,7 @@ For each of the four largest artificial cgreGFP peaks, this experiment compares 
 1. natural cgreGFP WT sequences;
 2. the other three large artificial peaks plus all 11 Mini landscapes.
 
-The predicted peak is completely absent from training and validation. Its original frozen 20% test partition is used only for evaluation. Models are MLP and CNN on OHE; seeds are 42–46.
+The predicted peak is completely absent from training and validation. Its original frozen 20% test partition is used only for evaluation. Models are **Aubin, Linear, MLP and CNN on OHE**; seeds are 42–46. Linear and Aubin are submitted as a companion CPU DAG that reuses the exact frozen manifests and tests of the MLP/CNN DAG.
 
 ## Two complementary comparisons
 
@@ -37,6 +37,6 @@ The CNN uses at least 60 epochs and at most 120 epochs. Early-stopping patience 
 
 Before submission, an automated audit verifies train/validation disjointness, target exclusion, frozen-test disjointness by both record ID and sequence, exact budgets, and representation of every eligible artificial/Mini landscape. The finalizer refuses to publish a collapsed CNN if its prediction standard deviation on source validation is below 5% of the true-label standard deviation. Therefore failed CNN runs cannot silently appear as final bars.
 
-Final outputs will include maximum-data and matched-budget Pearson, Spearman and R² panels, per-seed tables, training QC, exact source counts and the frozen protocol.
+Final outputs will include all four models together in maximum-data and matched-budget Pearson, Spearman and R² panels, per-seed tables, training QC, exact source counts and the frozen protocols.
 
-[Exact sample counts](sample_counts.csv) · [Split audit](split_audit.csv) · [Frozen protocol](protocol.json)
+[Exact sample counts](sample_counts.csv) · [Split audit](split_audit.csv) · [Frozen main protocol](protocol.json) · [Linear/Aubin companion protocol](cpu_models_protocol.json)

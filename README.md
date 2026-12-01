@@ -14,7 +14,7 @@ The repository is organized for two audiences:
 
 ## Latest results and data statistics
 
-- **[Artificial-peak prediction from WT versus all other peaks + Minis — running](results/peak_minis_transfer_seed42_46/REPORT.md):** maximum-data and matched-budget comparisons, frozen target tests, MLP/CNN, five seeds, and strict CNN collapse QC.
+- **[Artificial-peak prediction from WT versus all other peaks + Minis — running](results/peak_minis_transfer_seed42_46/REPORT.md):** maximum-data and matched-budget comparisons, frozen target tests, Aubin/Linear/MLP/CNN, five seeds, and strict CNN collapse QC.
 
 - **[Source selection for artificial-peak transfer — complete](results/peak_selection_transfer_seed42_46/REPORT.md):** nearest versus random WT/other-peak sequences, source brightness stratification, relaxed CNN early stopping; 720 fits, MLP/CNN, five seeds.
 

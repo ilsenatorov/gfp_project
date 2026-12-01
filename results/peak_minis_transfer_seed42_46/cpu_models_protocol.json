@@ -1,0 +1,34 @@
+{
+  "parent_protocol_sha256": "d20f251af321f578d13a267d2e40edbb9a5cac93f28f5cc9630f3484c76918ab",
+  "models": [
+    "aubin_1_10_1",
+    "aubin_linear"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "tasks": [
+    "max_wt",
+    "matched_wt",
+    "max_diverse__cgre1338",
+    "matched_diverse__cgre1338",
+    "max_diverse__cgre4111",
+    "matched_diverse__cgre4111",
+    "max_diverse__cgre132",
+    "matched_diverse__cgre132",
+    "max_diverse__cgre9708",
+    "matched_diverse__cgre9708"
+  ],
+  "training_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "implementation_sha256": "aea2956575dbd6ddefa1c4763cd37d00f8ba416e1a5a0a446ef2a4be7b56e352",
+  "policy": "Exact frozen parent manifests, validation sets and tests; CPU models use the parent non-CNN training settings."
+}
