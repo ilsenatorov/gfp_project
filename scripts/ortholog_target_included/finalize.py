@@ -95,6 +95,7 @@ def plot(summary, protocol, output, metric, label):
         axis = figure.add_subplot(cell[0])
         matrix = figure.add_subplot(cell[1], sharex=axis)
         conditions = protocol["conditions"][target]
+        gene_order = [target, *[gene for gene in GENES if gene != target]]
         for model, offset in zip(MODELS, offsets):
             lookup = {row["condition"]: row for row in summary
                       if row["target"] == target and row["model"] == model}
@@ -118,13 +119,13 @@ def plot(summary, protocol, output, metric, label):
             axis.set_ylabel("Frozen target test " + label)
         else:
             axis.tick_params(axis="y", labelleft=False)
-        for row_index, gene in enumerate(GENES):
+        for row_index, gene in enumerate(gene_order):
             for column, condition in enumerate(conditions):
                 included = gene in condition.split("+")
                 matrix.scatter(column, row_index, s=92,
                                facecolor="#344052" if included else "white",
                                edgecolor="#344052" if included else "#C4CDD9", linewidth=1.25)
-        matrix.set_yticks(range(len(GENES)), [SHORT[gene] for gene in GENES], fontsize=10)
+        matrix.set_yticks(range(len(gene_order)), [SHORT[gene] for gene in gene_order], fontsize=10)
         matrix.set_ylim(len(GENES) - .5, -.5)
         matrix.set_xlim(-.6, len(conditions) - .4)
         matrix.set_xticks([])

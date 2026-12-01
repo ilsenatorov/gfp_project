@@ -565,20 +565,20 @@
     "fits/avGFP/cgreGFP+amacGFP+ppluGFP+avGFP/seed46/CNN_Jannis_OHE/metrics.json": "5bfe549d5ea2c19e59f528232761c04294edba5e3be201af1210f2f39eb4ccad"
   },
   "outputs": {
-    "four_protein_target_included_spearman.svg": "7a71b58d23922f79072ffb29daa5d6f75d400639fdb0783cc5cf6ae78a35d8ba",
+    "four_protein_target_included_spearman.svg": "016dc1737dfa56ad4c22284a94f8c09c6d959feea70ccfa735d97af9b344af80",
     "sample_counts.csv": "eccb61aa3ff6ad5e91834be41fb4d0ede1315564e40b34ae5b5d5e7842aa680f",
     "test_records.csv": "c6d061e0cf43bee520c301a3c025ed3c1a81b9ea562eb23cd4af6171fff1cc0c",
-    "four_protein_target_included_r2.pdf": "1bb2124f1dbe2789ef3201bb75d48c3a40f60115594bdd3347282f4716006738",
+    "four_protein_target_included_r2.pdf": "630c59c6588f32471914f4854ec2f2c98da9a4ddd7ffe60ac610f2ca418f6094",
     "STATUS.md": "88f25b4745a6d1376f80d69ba6dcf7aa3fc3ff8ec1ee744d292588a59863e731",
     "summary.csv": "e396548d76e980b83cfe88e68cc3e1b374db17a2a76ae20d1f51751129da657e",
-    "four_protein_target_included_spearman.pdf": "0410302cf85d647782358f25455eb7b3c8e052b6e118969942a4e34e6b9ea5ff",
+    "four_protein_target_included_spearman.pdf": "2f92958da3886b35034a634f709be3a93b03471f9fbf7c304e2e9e675fd3f59a",
     "RESULTS.md": "f611834d6156f646e8d0e910d35150c94cdd34ff8bb36bbcfa47c66b191d674c",
-    "four_protein_target_included_r2.svg": "dd02cea22c3ff9eb6af6f6c3abeabc333db14f30c0798eb8d03d592587e9df0b",
-    "four_protein_target_included_r2.png": "b3673e2a9b12229dfec800401230d884a37c36e5aaaf62ae9be3cfc1de54b21f",
-    "four_protein_target_included_pearson.png": "3f9abc09021e2e6f72057402c355cede800e8fa45e2d674817c6c3dbc8f843cb",
+    "four_protein_target_included_r2.svg": "98b336fffdd5d5236690dc83ca948afaaabd9887d95b35022139f18aa53c22d4",
+    "four_protein_target_included_r2.png": "961f4b18b092a493fb18e9a025a03e2e708bc61037d8b7224e915dd865697c81",
+    "four_protein_target_included_pearson.png": "4bc24afe5d4a1c80c26c8b1ea119dd80426968e2756a30c92c0b54722b2203e7",
     "per_run_scores.csv": "da4e1855e993541544a3c055951cab24e07cf008d0e49120858025b27a88b3db",
-    "four_protein_target_included_spearman.png": "99b5fc0c8d5e2a1802af804b2121712535297055c1b4e312fb3210ed7d088201",
-    "four_protein_target_included_pearson.pdf": "a47dc9e655642b896a0a13d3d1f99ab68a5b1feb784ddf5ef8872d039c41c286",
-    "four_protein_target_included_pearson.svg": "cb3e9718b1d6ee3d31ca2260abb2a1edc9c70916a4b1275d7e8c7c1ccc79fa28"
+    "four_protein_target_included_spearman.png": "6dafc020bc6c900ca17f3e434dc9d2ac27778c60707a0869b3e47a5d5d0b59cb",
+    "four_protein_target_included_pearson.pdf": "262a2256dffc94dc881cce8a9f3694e45046a12fa20670a55f9987e1666421cb",
+    "four_protein_target_included_pearson.svg": "2a34548d86c30cd66c0e5a20f628fd15ebe5a745a84d7118f583a8cdd354316f"
   }
 }
