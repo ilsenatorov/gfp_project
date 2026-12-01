@@ -1,0 +1,141 @@
+{
+  "created_utc": "2026-11-27T06:04:20.004098+00:00",
+  "question": "How does prediction on natural cgreGFP change as training data from one artificial peak increase?",
+  "dataset_sha256": "1add5e456287d39909954b2af9bbda3e2cd83ff9476e1b5c9a7804cd60cd980a",
+  "peaks": [
+    "cgre1338",
+    "cgre4111",
+    "cgre132",
+    "cgre9708"
+  ],
+  "models": [
+    "mlp_small",
+    "CNN_Jannis_OHE"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "sizes": {
+    "cgre1338": [
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      10241
+    ],
+    "cgre4111": [
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      8214
+    ],
+    "cgre132": [
+      500,
+      1000,
+      2000,
+      4000,
+      4267
+    ],
+    "cgre9708": [
+      500,
+      1000,
+      2000,
+      4000,
+      4180
+    ]
+  },
+  "counts": {
+    "cgre1338": {
+      "source_total": 10241,
+      "train": 6144,
+      "validation": 2048,
+      "test": 2049
+    },
+    "cgre4111": {
+      "source_total": 8214,
+      "train": 4928,
+      "validation": 1643,
+      "test": 1643
+    },
+    "cgre132": {
+      "source_total": 4267,
+      "train": 2560,
+      "validation": 853,
+      "test": 854
+    },
+    "cgre9708": {
+      "source_total": 4180,
+      "train": 2508,
+      "validation": 836,
+      "test": 836
+    }
+  },
+  "nested_subsets": true,
+  "source_policy": "all sequences from each artificial peak form its nested source-training space",
+  "validation_policy": "complete original natural-cgreGFP validation split fixed at every training size and used for checkpoint selection",
+  "test_policy": "complete original natural-cgreGFP test split fixed and unavailable to fitting or checkpoint selection",
+  "target_counts": {
+    "validation": 4903,
+    "test": 4904
+  },
+  "onehot_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "cnn_settings": {
+    "epochs": 60,
+    "patience": 10,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "distribution_metrics": {
+    "bins": 50,
+    "pseudocount": 0.5,
+    "kl_units": "bits"
+  },
+  "alignment_sha256": "267a9e7b1e4347afbba8897e2c22d9745d8224e6c303e88883c43e685b1c5bc6",
+  "subset_hashes": {
+    "subsets/cgre1338/seed42.csv": "65831eced4c457ca0d427d388c0415520fca2b8feda45aa3e045ac5ab3088306",
+    "subsets/cgre1338/seed43.csv": "9a906fda2e0ac963546b96cfb67194d8e4aa4384f7e4e9ee11390f5ac43b93a3",
+    "subsets/cgre1338/seed44.csv": "1f0c0506aa6027e479f290ed196689d13ba3e434df7f7b320e12cf7d47ef9669",
+    "subsets/cgre1338/seed45.csv": "6e911bb6009a8ca1f3321ac0f71b20864bcd043e48f96b2fadcc92477bf9cc3d",
+    "subsets/cgre1338/seed46.csv": "7a9ba98f82b38c54cf0c7074f862d9e2fd4ee212c9dc7c0e5c0023503bcf110c",
+    "subsets/cgre4111/seed42.csv": "6fc5c8e5f8b148ed22cfedd4747e8fbada70c21bc037bc290b18db39471ff100",
+    "subsets/cgre4111/seed43.csv": "88c827ad629e781b11bcd1bfc98fad4e5244a24ec48e9170a73d4983e77d50de",
+    "subsets/cgre4111/seed44.csv": "cc7637cc7c8d48de80fbd4c17124069eae4072e5fb7cedf7725c86b78b8065f8",
+    "subsets/cgre4111/seed45.csv": "45683f44f359ddbe077ef8c5656edb8683f29be73cf2446ba75bd6a0e755d30c",
+    "subsets/cgre4111/seed46.csv": "3d041643ed469b4d117339cdcb68e2113f47180efbf71f4cc9386ae944fd91f6",
+    "subsets/cgre132/seed42.csv": "e6381aec887b7532f70df6085a2dc43884ef0cb35496e967b0cef45526540804",
+    "subsets/cgre132/seed43.csv": "f2ccca45ea153e058688065d371e356e745fbf2a66a4cb8c8e5ebb7fd1b78d88",
+    "subsets/cgre132/seed44.csv": "1766af3322ca4b2a38f3f13865e07fa1db4e83cdeee1d5e2fd1acb17ea1f4d44",
+    "subsets/cgre132/seed45.csv": "118ab95e24c385deeaf27be2a4f85a3483dac463b32b7575f96fd79a8ce2172f",
+    "subsets/cgre132/seed46.csv": "59188ac69788549c966fd0e2f80cb1704661ddc42eeb34947e3e6df597abc77f",
+    "subsets/cgre9708/seed42.csv": "efa996b59322b98aca9aabfbbf2d0ab253dddc3f4ccdce7cc2d4f8eb16a1d554",
+    "subsets/cgre9708/seed43.csv": "330a1d910ea467c98397e176b48e229ab484ce92c78ce69ac81805208354950c",
+    "subsets/cgre9708/seed44.csv": "7ed570cae70dc1dd9eafbb87c64ec341aa6a0572db3cb484933ee6e703bdbca9",
+    "subsets/cgre9708/seed45.csv": "b8d5c1c53623e628fa3be0a2ddc7bacfe325a9c4e5144c903a67cad1a150419b",
+    "subsets/cgre9708/seed46.csv": "8dd154378beefeff749473104ec655d9024621aa49e42c64a2cba6e91393aad5"
+  },
+  "source_hashes": {
+    "scripts/peak_saturation/common.py": "da377c09cef6025032a4e12b7a248bab5ed20f8ca17d856fe19dd5344c2c18a5",
+    "scripts/peak_saturation/prepare.py": "3c81e7d9e40c2ba5a8d0c0ad57cc4f3fb3292c80113e3d8165b8581b90f048e0",
+    "scripts/peak_saturation/run.py": "9aceedbbb810b6b4c81f4a730e28af2b490c995701f59fcb8284263c6c2f7a90",
+    "scripts/peak_holdout/run.py": "68d31a101aade016505f9583c5206b1709c296406057ad04711ba6ef0c85d6b9",
+    "scripts/transfer_benchmark/models.py": "3b56f505baa4b675ad365ec04d0c53eae7604a8e826fe682db3d0f808fb3512e",
+    "scripts/train_aubin.py": "b2dc80882e141e192ffe413b43c67562cbc31b5651d0822bb0d2b7729ac47419",
+    "scripts/regression_metrics.py": "01460f1e41cb8809ff44f08536832a3ac1cc94088f0365df8d3f41e29cf9893c",
+    "scripts/baseline_models.py": "daa1275494e0f726612f820864644a2e1fc69e53fa0578ed55b148023f2fdefe",
+    "scripts/esm_benchmark/models.py": "ca73a9d82558c30c83be9fdf58e99b1d4a06a2535c6fdaa58ac3e4151675da5f"
+  },
+  "published_directory": "/nethome/akolchina/gfp_project/results/artificial_peak_train_size_saturation_seed42_46"
+}

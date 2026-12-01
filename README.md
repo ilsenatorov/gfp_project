@@ -19,7 +19,7 @@ The repository is organized for two audiences:
 - **[Data statistics and presentation figures](docs/DATA_STATISTICS.md):** sequence counts, reference-sequence identity, fluorescence distributions, and exploratory WT-control rescaling.
 - [cgreGFP MLP classification + regression — results pending](results/valley_mlp_cgre_seed42_46/REPORT.md): separate low/high experts, hard versus soft routing, training-only valley threshold, five seeds, CPU only.
 - [Extended artificial-peak transferability — complete](results/extended_peak_transfer_seed42_46/REPORT.md): WT/peak/other directions, source-only validation, MLP/CNN, five seeds, three matched training budgets; all 270 fits completed.
-- **[Prediction versus training-set size — complete](results/protein_train_size_saturation_seed42_46/REPORT.md):** four proteins, MLP and CNN, five seeds; all 280 fits completed.
+- **[Prediction versus training-set size — both experiments complete](docs/TRAINING_SIZE_SATURATION.md):** natural GFP species and artificial peaks → natural cgreGFP, together on one page; MLP/CNN, five seeds, 500 completed fits.
 - **[cgreGFP acquisition benchmark — complete](results/cgre_active_learning_seed42_44/REPORT.md):** eight sampling strategies, CNN and MLP ensemble, three seeds; all 48 trajectories completed.
 - [Joint neural hurdle models](results/hurdle_neural_seed42_46/REPORT.md): existing shared-encoder classifier/regressor results, with matched direct regressors.
 - [Proposed library-level AL](docs/LIBRARY_LEVEL_ACTIVE_LEARNING.md): selecting parents and erPCR conditions; a research proposal, not a completed experiment.
@@ -46,7 +46,7 @@ missing rounds and incomplete seed averages are marked explicitly.
 | Simulate random or acquisition-selected laboratory plates | [Full cgreGFP pool-size report](results/cross_protein_pool_size_seed42_46/REPORT.md) ([acquisition status](results/cross_protein_pool_size_seed42_46/STATUS.md)) · [7,350-source report](results/cross_protein_pool_size_cgre7350_seed42_46/REPORT.md) ([acquisition status](results/cross_protein_pool_size_cgre7350_seed42_46/STATUS.md)) |
 | Compare acquisition strategies on amacGFP | [Preliminary amacGFP AL benchmark status and protocol](results/amac_active_learning_seed42_44/STATUS.md) |
 | Compare acquisition strategies on cgreGFP | [Completed cgreGFP AL benchmark](results/cgre_active_learning_seed42_44/REPORT.md) |
-| Test where same-protein training data saturate | [Completed four-protein MLP/CNN training-size benchmark](results/protein_train_size_saturation_seed42_46/REPORT.md) |
+| Compare prediction versus training-set size | [Species and artificial-peak saturation, with figures](docs/TRAINING_SIZE_SATURATION.md) |
 | Reuse the pool-size code | [Pool-size implementation guide](docs/POOL_SIZE_EXPERIMENT.md) |
 | Inspect fluorescence distributions and distribution-aware predictors | [cgreGFP predictor study](results/cgre_predictor_study/REPORT.md) |
 | Compare epistatic fractions by mutation count | [cgreGFP, ppluGFP and amacGFP epistasis plot](results/epistasis_by_mutation_count/REPORT.md) |

@@ -1,5 +1,7 @@
 # Within-protein training-size saturation
 
+[Both saturation experiments: species and artificial peaks](../../docs/TRAINING_SIZE_SATURATION.md)
+
 This experiment tests whether held-out prediction stops improving as additional labelled sequences from the same protein are added. It evaluates MLP and CNN on OHE separately on cgreGFP, amacGFP, ppluGFP and avGFP.
 
 Training subsets are nested at 500, 1,000, 2,000, 4,000, 8,000, 12,000 and the complete available training set. Five seeds change the nested order and model initialization. Each protein's original validation and test partitions remain fixed at every size.
