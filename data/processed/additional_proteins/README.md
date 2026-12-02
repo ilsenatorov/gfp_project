@@ -34,7 +34,18 @@ results must be rerun before being reported as results from the selected source.
 
 ## Designed validation panel
 
-`additional_prots.csv` is a separate 264-construct amac/cgre/pplu validation
-panel. Its `fiji_value` is an image-derived assay and is not directly
-interchangeable with `log_brightness`. See the
+`predictions.csv` is a separate 264-construct amac/cgre/pplu panel. It contains
+exactly the same sequences as `additional_prots.csv` and as the black-dot panel
+in `cgre_black_dots.csv`. Use **`rescaled` as experimental fitness**: it is the
+supplied `fiji_library_values` fitness after alignment to cgre WT controls.
+Do not use raw `fiji_value`, the black-dot 0–1 `labels`, `aubin_fitness`, or
+`katya_fitness` as the WT-aligned regression target.
+
+The panel has 60 amacGFP, 96 cgreGFP and 108 ppluGFP sequences. Twelve sequences
+overlap the current natural/peak/Minis tables, leaving 252 non-overlapping
+measurements. Recommended first use is as an external challenge set. If it is
+later added to training, preserve the frozen tests, keep assay/batch provenance,
+resolve the 12 duplicate measurements explicitly, and document the dark-end
+floor policy: old amac/pplu landscapes are clipped at 2.770852, while `rescaled`
+retains values down to 2.678 and 2.537. See the
 [complete audit](../../../results/additional_proteins_audit/REPORT.md).

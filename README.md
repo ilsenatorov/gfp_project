@@ -14,7 +14,7 @@ The repository is organized for two audiences:
 
 ## Latest results and data statistics
 
-- **[Audit of `additional_prots.csv`](results/additional_proteins_audit/REPORT.md):** composition and WT distances of the 264 designed amac/cgre/pplu variants, interpretation of `aubin_fitness`, measured-distribution comparison and retrospective experimental check.
+- **[Calibrated black-dot panel](results/additional_proteins_audit/REPORT.md):** 264 designed amac/cgre/pplu variants; `predictions.csv:rescaled` is the WT-control-aligned experimental fitness target, with 252 non-overlapping sequence measurements.
 
 - **[Complete classification + regression evidence report](results/classification_regression_overview/REPORT.md):** all floor-hurdle, GMM-gated and KDE-valley experiments in one report, with matched direct controls, component-level failure analysis and conclusions.
 

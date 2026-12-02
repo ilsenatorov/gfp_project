@@ -1,4 +1,4 @@
-"""Audit the designed variants in additional_proteins/additional_prots.csv."""
+"""Audit the designed variants and calibrated fitness in predictions.csv."""
 
 from pathlib import Path
 
@@ -9,9 +9,11 @@ import numpy as np
 import pandas as pd
 from scipy.stats import pearsonr, spearmanr
 
+from prepare_data import reconstruct
+
 
 ROOT = Path(__file__).resolve().parents[1]
-INPUT = ROOT / "data/processed/additional_proteins/additional_prots.csv"
+INPUT = ROOT / "data/processed/additional_proteins/predictions.csv"
 COMPANION = ROOT / "data/processed/additional_proteins/cgre_black_dots.csv"
 BASELINE = ROOT / "data/processed/baseline_v1/sequences.csv"
 PEAKS = ROOT / "data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv"
@@ -64,7 +66,7 @@ def main():
     exact_large_peaks = [name for name in exact_references if name in large_peaks]
     exact_minis = [name for name in exact_references if name not in large_peaks]
 
-    baseline = pd.read_csv(BASELINE, usecols=["gene", "target_log10"])
+    baseline = pd.read_csv(BASELINE, usecols=["gene", "sequence", "target_log10"])
     summary_rows = []
     correlations = []
     for gene, full_name in GENE_MAP.items():
@@ -224,6 +226,15 @@ def main():
         OUT / "fiji_label_normalization.csv", index=False)
 
     peaks = pd.read_csv(PEAKS)
+    peaks["sequence"] = [
+        reconstruct(row.aa_genotype_native, references[row.gene])[0].rstrip("*")
+        for row in peaks.itertuples()
+    ]
+    data_sequences = data["full_seq"].str.rstrip("*")
+    existing_sequences = set(baseline["sequence"].str.rstrip("*")).union(peaks["sequence"])
+    n_unique = data_sequences.nunique()
+    n_existing = data_sequences.isin(existing_sequences).sum()
+    n_new = n_unique - n_existing
     anchor_rows = []
     for name in exact_references:
         designed = data[data["full_seq"].str.rstrip("*").eq(references[name].rstrip("*"))]
@@ -259,6 +270,63 @@ def main():
         (anchors["clean_aa_log_brightness"] - loo_predictions) ** 2))
     anchor_spearman = spearmanr(
         anchors["log10_fiji"], anchors["clean_aa_log_brightness"]).statistic
+
+    calibrated_anchors = data.assign(sequence=data_sequences).merge(
+        peaks[["gene", "sequence", "log_brightness"]],
+        on="sequence", suffixes=("_panel", "_landscape"))
+    calibrated_anchor_error = (
+        calibrated_anchors["rescaled"] - calibrated_anchors["log_brightness"])
+    calibrated_anchor_rmse = np.sqrt(np.mean(calibrated_anchor_error ** 2))
+    calibrated_anchor_mae = np.mean(np.abs(calibrated_anchor_error))
+    calibrated_anchor_pearson = pearsonr(
+        calibrated_anchors["rescaled"], calibrated_anchors["log_brightness"]).statistic
+    calibrated_anchor_spearman = spearmanr(
+        calibrated_anchors["rescaled"], calibrated_anchors["log_brightness"]).statistic
+    calibrated_anchors[["gene_panel", "aa_genotype_native", "rescaled",
+                        "gene_landscape", "log_brightness"]].to_csv(
+        OUT / "rescaled_peak_anchor_comparison.csv", index=False)
+
+    scale_rows = []
+    for gene, full_name in GENE_MAP.items():
+        panel = data.loc[data["gene"] == gene, "rescaled"]
+        landscape = baseline.loc[baseline["gene"] == full_name, "target_log10"]
+        scale_rows.append({
+            "gene": gene, "n": len(panel), "rescaled_min": panel.min(),
+            "rescaled_median": panel.median(), "rescaled_max": panel.max(),
+            "landscape_min": landscape.min(), "landscape_max": landscape.max(),
+            "n_below_landscape_floor": int((panel < landscape.min()).sum()),
+            "n_above_landscape_max": int((panel > landscape.max()).sum()),
+        })
+    scale_table = pd.DataFrame(scale_rows)
+    scale_table.to_csv(OUT / "rescaled_scale_comparison.csv", index=False)
+
+    fig, axes = plt.subplots(1, 3, figsize=(15, 4.8), sharey=True)
+    bins = np.linspace(2.45, 4.65, 48)
+    for ax, gene in zip(axes, ["amac", "cgre", "pplu"]):
+        landscape = baseline.loc[baseline["gene"] == GENE_MAP[gene], "target_log10"]
+        panel = data.loc[data["gene"] == gene, "rescaled"]
+        ax.hist(landscape, bins=bins, density=True, histtype="stepfilled",
+                color="#B7C0CC", alpha=.35, label="Existing landscape")
+        ax.hist(landscape, bins=bins, density=True, histtype="step",
+                color="#687386", linewidth=1.6)
+        ax.hist(panel, bins=bins, density=True, histtype="step",
+                color=COLORS[gene], linewidth=2.5, label="Designed panel: rescaled")
+        ax.axvline(landscape.min(), color="#687386", linestyle="--", linewidth=1)
+        ax.set_title(gene, fontsize=15, fontweight="bold")
+        ax.set_xlabel("WT-aligned log₁₀ fluorescence", fontsize=12)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(axis="y", alpha=.2)
+    axes[0].set_ylabel("Density", fontsize=12)
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, frameon=False, loc="upper center", ncol=2,
+               bbox_to_anchor=(.5, .99))
+    fig.suptitle("Calibrated fitness of the 264 designed variants", fontsize=18,
+                 fontweight="bold", y=1.08)
+    fig.tight_layout()
+    for suffix in ["png", "pdf", "svg"]:
+        fig.savefig(OUT / f"rescaled_fitness_distributions.{suffix}", dpi=300,
+                    facecolor="white", bbox_inches="tight")
+    plt.close(fig)
 
     fig, axes = plt.subplots(1, 2, figsize=(13.5, 5.4))
     distribution_bins = np.linspace(.25, 4.8, 70)
@@ -341,6 +409,72 @@ def main():
             f"{rho('wt_distance', 'fiji_value'):+.3f} |"
         )
     report += ["", "The directions are consistently wrong for a fitness predictor: the Aubin prediction increases as variants move farther from WT, while the experimental Fiji readout decreases. This is strong evidence of extrapolation failure on this deliberately distant panel.", "", "![Distance trends](distance_prediction_and_measurement.png)", "", "The experimental readout is not calibrated to the canonical log10 fluorescence scale in the files provided. It can rank these assayed constructs, but it should not be overlaid numerically on the standard fluorescence distributions without the missing Fiji-to-fluorescence calibration.", "", "## Reproduce", "", "```bash", "python scripts/analyze_additional_proteins.py", "```", ""]
+    (OUT / "REPORT.md").write_text("\n".join(report))
+
+    # Replace the earlier raw-Fiji report now that predictions.csv supplies the
+    # collaborator's WT-control-rescaled fitness target.
+    report = [
+        "# Audit of the designed-protein panel and calibrated fitness", "",
+        "## What the upload adds", "",
+        "`predictions.csv` contains exactly the same 264 designed constructs, in "
+        "the same order, as `additional_prots.csv`. It adds "
+        "`fiji_library_values`, `rescaled`, and `fraction_nonextant`; every "
+        "pre-existing column is unchanged.", "",
+        "The same 264 sequences also form the black-dot panel in "
+        "`cgre_black_dots.csv`. Its 0–1 `labels` are a within-protein affine "
+        "normalization of `fiji_library_values`; rankings are identical. "
+        "`rescaled` is the final fitness after alignment to cgre WT controls and "
+        "is the target to use with the WT-aligned landscape datasets.", "",
+        f"All {n_unique} panel sequences are unique. {n_existing} already occur "
+        f"exactly in the current natural/peak/Minis tables, so **{n_new} are new "
+        "sequence measurements** relative to those tables.", "",
+        "| Protein | Sequences | WT-distance design |", "|---|---:|---|",
+        "| amacGFP | 60 | 12 each at 6, 12, 18, 24 and 30 mutations |",
+        "| cgreGFP | 96 | 12 each at 6, 12, 18, 24, 30, 36, 42 and 48 mutations |",
+        "| ppluGFP | 108 | 12 each at 6, 12, 18, 30, 36, 42 and 48; 24 at distance 24 |", "",
+        "![Composition and distance](composition_and_wt_distance.png)", "",
+        "## Is `rescaled` on the existing fitness scale?", "",
+        "Yes. It uses the same WT-aligned log10-fluorescence coordinate as the "
+        "current natural amacGFP, cgreGFP and ppluGFP targets.", "",
+        "| Protein | Rows | Rescaled range | Existing natural range | Below old floor | Above old maximum |",
+        "|---|---:|---:|---:|---:|---:|",
+    ]
+    for row in scale_table.itertuples():
+        report.append(
+            f"| {row.gene} | {row.n} | {row.rescaled_min:.3f}–{row.rescaled_max:.3f} | "
+            f"{row.landscape_min:.3f}–{row.landscape_max:.3f} | "
+            f"{row.n_below_landscape_floor} | {row.n_above_landscape_max} |")
+    report += [
+        "", "No value exceeds the existing protein-specific maximum. The 24 "
+        "amac and 65 pplu values below 2.771 are a dark-end processing difference: "
+        "the old landscape target is clipped at 2.770852, while this file retains "
+        "lower calibrated values (amac minimum 2.678; pplu minimum 2.537). Joint "
+        "training needs one documented floor/censoring policy.", "",
+        f"Twelve exact cgre sequences are independently measured in the expanded "
+        f"peak/Minis AA table. Across these anchors, `rescaled` versus the AA-table "
+        f"fitness has Pearson r = {calibrated_anchor_pearson:.3f}, Spearman ρ = "
+        f"{calibrated_anchor_spearman:.3f}, MAE = {calibrated_anchor_mae:.3f}, and "
+        f"RMSE = {calibrated_anchor_rmse:.3f} log10 units. This supports a shared "
+        "scale, with normal cross-assay/batch variation.", "",
+        "![Calibrated fitness distributions](rescaled_fitness_distributions.png)", "",
+        "## Recommended use", "",
+        "Use `rescaled` as experimental fitness. Do not use raw `fiji_value`, the "
+        "0–1 black-dot `labels`, or `aubin_fitness`/`katya_fitness` as the target "
+        "for the WT-aligned models.", "",
+        "First keep this deliberately selected, distant panel as an external "
+        "challenge set. For an augmented-training dataset, add the 252 "
+        "non-overlapping sequences to training, reconcile the 12 duplicate cgre "
+        "measurements with an explicit replicate policy, preserve every frozen "
+        "test, and retain assay/batch provenance. Do not randomly split this small "
+        "designed panel across train and test.", "",
+        "## Existing model scores", "",
+        "`aubin_fitness` and `katya_fitness` are old model predictions, not "
+        "observations. The Aubin score rises with distance from WT while the "
+        "experimental readout falls, showing extrapolation failure on this panel.", "",
+        "![Aubin score comparison](aubin_vs_measured_distribution.png)", "",
+        "![Distance trends](distance_prediction_and_measurement.png)", "",
+        "## Reproduce", "", "```bash", "python scripts/analyze_additional_proteins.py", "```", "",
+    ]
     (OUT / "REPORT.md").write_text("\n".join(report))
 
 
