@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 INPUT = ROOT / "data/processed/additional_proteins/additional_prots.csv"
 COMPANION = ROOT / "data/processed/additional_proteins/cgre_black_dots.csv"
 BASELINE = ROOT / "data/processed/baseline_v1/sequences.csv"
+PEAKS = ROOT / "data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv"
 FASTA = ROOT / "data/raw/fasta_sequences/protein_seqs.fa"
 OUT = ROOT / "results/additional_proteins_audit"
 GENE_MAP = {"amac": "amacGFP", "pplu": "ppluGFP", "cgre": "cgreGFP"}
@@ -204,6 +205,105 @@ def main():
                                "slope": slope, "max_absolute_residual": residual.abs().max()})
     pd.DataFrame(transforms).to_csv(OUT / "companion_score_transforms.csv", index=False)
 
+    # Assess whether the image-derived Fiji intensities can share the fluorescence scale.
+    floors = {"amac": 4, "cgre": 5, "pplu": 4}
+    normalization_rows = []
+    for gene, group in joined.groupby("gene_absolute"):
+        floor = floors[gene]
+        maximum = group["fiji_value"].max()
+        reconstructed = (
+            np.log(np.maximum(group["fiji_value"], floor) / floor)
+            / np.log(maximum / floor)
+        )
+        normalization_rows.append({
+            "gene": gene, "floor": floor, "maximum": maximum,
+            "max_absolute_label_reconstruction_error":
+                np.max(np.abs(reconstructed - group["labels"])),
+        })
+    pd.DataFrame(normalization_rows).to_csv(
+        OUT / "fiji_label_normalization.csv", index=False)
+
+    peaks = pd.read_csv(PEAKS)
+    anchor_rows = []
+    for name in exact_references:
+        designed = data[data["full_seq"].str.rstrip("*").eq(references[name].rstrip("*"))]
+        center = peaks[(peaks["gene"] == name) & (peaks["n_aamut"] == 0)]
+        if len(designed) == 1 and len(center) == 1:
+            anchor_rows.append({
+                "peak": name,
+                "fiji_value": designed["fiji_value"].iloc[0],
+                "log10_fiji": np.log10(designed["fiji_value"].iloc[0]),
+                "clean_aa_log_brightness": center["log_brightness"].iloc[0],
+            })
+    anchors = pd.DataFrame(anchor_rows)
+    anchors.to_csv(OUT / "fiji_peak_anchor_calibration.csv", index=False)
+    slope, intercept = np.polyfit(
+        anchors["log10_fiji"], anchors["clean_aa_log_brightness"], 1)
+    fitted = slope * anchors["log10_fiji"] + intercept
+    anchor_r2 = 1 - np.sum((anchors["clean_aa_log_brightness"] - fitted) ** 2) / np.sum(
+        (anchors["clean_aa_log_brightness"] - anchors["clean_aa_log_brightness"].mean()) ** 2)
+    loo_predictions = []
+    for held_out in range(len(anchors)):
+        train = anchors.index != held_out
+        loo_slope, loo_intercept = np.polyfit(
+            anchors.loc[train, "log10_fiji"],
+            anchors.loc[train, "clean_aa_log_brightness"], 1)
+        loo_predictions.append(
+            loo_slope * anchors.loc[held_out, "log10_fiji"] + loo_intercept)
+    loo_predictions = np.asarray(loo_predictions)
+    anchor_loo_r2 = 1 - np.sum(
+        (anchors["clean_aa_log_brightness"] - loo_predictions) ** 2
+    ) / np.sum(
+        (anchors["clean_aa_log_brightness"] - anchors["clean_aa_log_brightness"].mean()) ** 2)
+    anchor_loo_rmse = np.sqrt(np.mean(
+        (anchors["clean_aa_log_brightness"] - loo_predictions) ** 2))
+    anchor_spearman = spearmanr(
+        anchors["log10_fiji"], anchors["clean_aa_log_brightness"]).statistic
+
+    fig, axes = plt.subplots(1, 2, figsize=(13.5, 5.4))
+    distribution_bins = np.linspace(.25, 4.8, 70)
+    for gene in ["amac", "cgre", "pplu"]:
+        fiji_log = np.log10(data.loc[data["gene"] == gene, "fiji_value"])
+        measured = baseline.loc[
+            baseline["gene"] == GENE_MAP[gene], "target_log10"]
+        axes[0].hist(fiji_log, bins=distribution_bins, density=True,
+                     histtype="step", linewidth=2.2, color=COLORS[gene],
+                     label=f"{gene}: log₁₀(Fiji)")
+        axes[0].hist(measured, bins=distribution_bins, density=True,
+                     histtype="step", linewidth=1.5, linestyle="--",
+                     color=COLORS[gene], label=f"{gene}: measured fluorescence")
+    axes[0].set_xlabel("Numerical value", fontsize=12)
+    axes[0].set_ylabel("Density", fontsize=12)
+    axes[0].set_title("A base-10 log does not put Fiji on the fluorescence scale",
+                      fontsize=14)
+    axes[0].legend(frameon=False, fontsize=9, ncol=2)
+
+    axes[1].scatter(anchors["log10_fiji"], anchors["clean_aa_log_brightness"],
+                    s=65, color=COLORS["cgre"], edgecolor="white", linewidth=.8)
+    xx = np.linspace(anchors["log10_fiji"].min() - .03,
+                     anchors["log10_fiji"].max() + .03, 100)
+    axes[1].plot(xx, slope * xx + intercept, color="#CC79A7", linewidth=2,
+                 label=f"Fit R² = {anchor_r2:.2f}\nLOOCV R² = {anchor_loo_r2:.2f}")
+    for row in anchors.itertuples():
+        axes[1].annotate(row.peak.replace("cgre", ""),
+                         (row.log10_fiji, row.clean_aa_log_brightness),
+                         xytext=(3, 3), textcoords="offset points", fontsize=8)
+    axes[1].set_xlabel("log₁₀(Fiji image intensity)", fontsize=12)
+    axes[1].set_ylabel("Clean-AA log₁₀ brightness", fontsize=12)
+    axes[1].set_title("Shared peak centers give only a weak calibration",
+                      fontsize=14)
+    axes[1].legend(frameon=False, fontsize=10)
+    for ax in axes:
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(alpha=.2)
+    fig.suptitle("Can Fiji measurements be merged with the sequence landscapes?",
+                 fontsize=18, fontweight="bold")
+    fig.tight_layout(rect=(0, 0, 1, .93))
+    for suffix in ["png", "pdf", "svg"]:
+        fig.savefig(OUT / f"fiji_scale_assessment.{suffix}", dpi=300,
+                    facecolor="white", bbox_inches="tight")
+    plt.close(fig)
+
     report = [
         "# Audit of `additional_prots.csv`", "",
         "## What this file is", "",
@@ -227,7 +327,7 @@ def main():
     for gene in ["amac", "cgre", "pplu"]:
         row = summary[(summary.gene == gene) & (summary.score == "aubin_fitness")].iloc[0]
         report.append(f"| {gene} | {int(row.n_with_score)} | {row.score_min:.3f}–{row.score_max:.3f} | {row.measured_min:.3f}–{row.measured_max:.3f} | {row.fraction_above_measured_max:.1%} |")
-    report += ["", "For cgreGFP, 90/96 Aubin scores exceed the natural cgreGFP maximum; 83/96 also exceed the maximum across the current cleaned natural/peak/Minis descriptive data (4.749). These are extrapolated model outputs, not evidence that the proteins truly have fluorescence above the measured landscapes.", "", "![Aubin distribution comparison](aubin_vs_measured_distribution.png)", "", "## Does the experiment support the Aubin predictions?", "", "No. Aubin score rises strongly with mutational distance, whereas `fiji_value` generally declines. The retrospective correlations are:", "", "| Protein | Aubin vs Fiji Spearman | WT distance vs Aubin Spearman | WT distance vs Fiji Spearman |", "|---|---:|---:|---:|"]
+    report += ["", "For cgreGFP, 90/96 Aubin scores exceed the natural cgreGFP maximum; 83/96 also exceed the maximum across the current cleaned natural/peak/Minis descriptive data (4.749). These are extrapolated model outputs, not evidence that the proteins truly have fluorescence above the measured landscapes.", "", "![Aubin distribution comparison](aubin_vs_measured_distribution.png)", "", "## What is `fiji_value`, and can it be merged with the landscapes?", "", "`fiji_value` is an integer image-analysis intensity between 2 and 252. Its range is consistent with an 8-bit Fiji/ImageJ readout, but the repository does not document the image statistic, exposure, background subtraction or calibration controls. It is therefore an experimental readout, but not yet the same physical target as the flow-cytometry-derived log10 fluorescence in the landscape tables.", "", "The companion file proves exactly how this panel was normalized previously. Values at or below a protein-specific image floor were clipped, log-transformed and min-max normalized:", "", "`label = ln(max(Fiji, floor) / floor) / ln(maximum / floor)`", "", "The floor/maximum pairs are amac 4/106, cgre 5/252 and pplu 4/239. This reconstructs every stored `label` to machine precision. Because each protein has its own floor and maximum, these 0–1 labels are only relative within this panel; they cannot be appended as absolute fluorescence.", "", "A plain log10 transform also does not solve the scale mismatch: log10(Fiji) spans 0.301–2.401, while the existing measured targets begin near 2.771 and extend beyond 4.6. Twelve exact cgre peak centers provide cross-assay anchors. Their Spearman correlation across assays is only " + f"{anchor_spearman:.3f}. A linear conversion fitted to all 12 has R² {anchor_r2:.3f}, but leave-one-anchor-out validation falls to R² {anchor_loo_r2:.3f} (RMSE {anchor_loo_rmse:.3f} log10 units)." + " The calibration is therefore too unstable for defensible direct integration.", "", "![Fiji scale assessment](fiji_scale_assessment.png)", "", "**Recommended use now:** retain `fiji_value` and its normalized label as a separate assay/domain for ranking, external validation or a batch-aware auxiliary task. Do not concatenate it with `target_log10`. Direct integration needs shared WT/peak controls measured on both assays, preferably on every plate, followed by a held-out calibration test.", "", "## Does the experiment support the Aubin predictions?", "", "No. Aubin score rises strongly with mutational distance, whereas `fiji_value` generally declines. The retrospective correlations are:", "", "| Protein | Aubin vs Fiji Spearman | WT distance vs Aubin Spearman | WT distance vs Fiji Spearman |", "|---|---:|---:|---:|"]
     for gene in ["amac", "cgre", "pplu"]:
         def rho(left, right):
             return correlation_table.loc[

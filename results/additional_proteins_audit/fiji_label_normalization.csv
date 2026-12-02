@@ -1,0 +1,4 @@
+gene,floor,maximum,max_absolute_label_reconstruction_error
+amac,4,106,5.551115123125783e-16
+cgre,5,252,5.551115123125783e-16
+pplu,4,239,7.771561172376096e-16

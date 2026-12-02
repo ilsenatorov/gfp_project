@@ -32,6 +32,22 @@ For cgreGFP, 90/96 Aubin scores exceed the natural cgreGFP maximum; 83/96 also e
 
 ![Aubin distribution comparison](aubin_vs_measured_distribution.png)
 
+## What is `fiji_value`, and can it be merged with the landscapes?
+
+`fiji_value` is an integer image-analysis intensity between 2 and 252. Its range is consistent with an 8-bit Fiji/ImageJ readout, but the repository does not document the image statistic, exposure, background subtraction or calibration controls. It is therefore an experimental readout, but not yet the same physical target as the flow-cytometry-derived log10 fluorescence in the landscape tables.
+
+The companion file proves exactly how this panel was normalized previously. Values at or below a protein-specific image floor were clipped, log-transformed and min-max normalized:
+
+`label = ln(max(Fiji, floor) / floor) / ln(maximum / floor)`
+
+The floor/maximum pairs are amac 4/106, cgre 5/252 and pplu 4/239. This reconstructs every stored `label` to machine precision. Because each protein has its own floor and maximum, these 0–1 labels are only relative within this panel; they cannot be appended as absolute fluorescence.
+
+A plain log10 transform also does not solve the scale mismatch: log10(Fiji) spans 0.301–2.401, while the existing measured targets begin near 2.771 and extend beyond 4.6. Twelve exact cgre peak centers provide cross-assay anchors. Their Spearman correlation across assays is only 0.522. A linear conversion fitted to all 12 has R² 0.602, but leave-one-anchor-out validation falls to R² 0.116 (RMSE 0.135 log10 units). The calibration is therefore too unstable for defensible direct integration.
+
+![Fiji scale assessment](fiji_scale_assessment.png)
+
+**Recommended use now:** retain `fiji_value` and its normalized label as a separate assay/domain for ranking, external validation or a batch-aware auxiliary task. Do not concatenate it with `target_log10`. Direct integration needs shared WT/peak controls measured on both assays, preferably on every plate, followed by a held-out calibration test.
+
 ## Does the experiment support the Aubin predictions?
 
 No. Aubin score rises strongly with mutational distance, whereas `fiji_value` generally declines. The retrospective correlations are:
