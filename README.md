@@ -23,6 +23,7 @@ The repository is organized for two audiences:
 - **[Source selection for artificial-peak transfer — complete](results/peak_selection_transfer_seed42_46/REPORT.md):** nearest versus random WT/other-peak sequences, source brightness stratification, relaxed CNN early stopping; 720 fits, MLP/CNN, five seeds.
 
 - **[Data statistics and presentation figures](docs/DATA_STATISTICS.md):** sequence counts, reference-sequence identity, fluorescence distributions, and exploratory WT-control rescaling.
+- **[Selected expanded artificial-peak/Minis AA dataset](data/processed/additional_proteins/README.md):** 30,320 unique genotypes, scale definition, comparison with the older cleaned files and rules for future analyses.
 - **[cgreGFP MLP classification + regression — complete with failure analysis](results/valley_mlp_cgre_seed42_46/REPORT.md):** separate low/high experts, hard versus soft routing, training-only KDE-valley threshold, five seeds; classifier collapse identified in 2/5 runs.
 - [Extended artificial-peak transferability — complete](results/extended_peak_transfer_seed42_46/REPORT.md): WT/peak/other directions, source-only validation, MLP/CNN, five seeds, three matched training budgets; all 270 fits completed.
 - **[Prediction versus training-set size — both experiments complete](docs/TRAINING_SIZE_SATURATION.md):** natural GFP species and artificial peaks → natural cgreGFP, together on one page; MLP/CNN, five seeds, 500 completed fits.
@@ -101,6 +102,11 @@ The older tables already visible under `data/processed/` are retained for
 provenance and legacy analyses. They are not the canonical input for current
 models. See [Data and baselines](docs/DATA_AND_BASELINES.md) for column
 definitions, landscape counts, scaling and preprocessing validation.
+
+For new artificial-peak and Minis work, use the selected expanded
+[`240228_aadata_new-cgres-err1.csv`](data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv).
+Existing result folders remain tied to their recorded `baseline_v1` input and
+must be rerun before being described as results from this expanded source.
 
 ## Experimental design in one page
 

@@ -437,6 +437,14 @@ This audit does not require invoking DataSail or installing another package.
 
 ## Data sources and target definitions
 
+> **Dataset-version note (2 December 2026):** the expanded amino-acid table
+> [`240228_aadata_new-cgres-err1.csv`](../data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv)
+> is the selected source for new artificial-peak and Minis analyses. The table
+> below documents `baseline_v1`, which remains frozen so every existing model
+> report is reproducible. Existing numerical results have not been relabelled;
+> they require rerunning before they can be reported as using the expanded file.
+> [Counts, scale and comparison with the older cleaned-AA files](../data/processed/additional_proteins/README.md).
+
 | Landscape | Source | Target before any model fitting |
 |---|---|---|
 | amacGFP, ppluGFP | `data/processed/amac_pplu__aadata_rescaled_by_WTctrls.csv` | `log10(scaled_WTctrl_fit)` |

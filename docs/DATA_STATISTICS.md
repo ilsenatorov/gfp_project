@@ -15,14 +15,17 @@ This page collects the descriptive figures made alongside the latest experiments
 | amacGFP | 33,511 |
 | avGFP | 51,715 |
 | cgre132 | 4,267 |
-| cgre1338 | 10,241 |
+| cgre1338 | 8,934 |
 | cgre4111 | 8,214 |
 | cgre9708 | 4,180 |
 | Minis, pooled | 4,725 |
 
 [Slide PDF](../results/dataset_sequence_counts/sequence_counts_slide.pdf) · [Count table and methods](../results/dataset_sequence_counts/README.md)
 
-The first eight counts come from canonical `baseline_v1`. Minis are a descriptive addition from the `cgre12minis` raw file, with repeated valid protein sequences pooled; they are **not part of the existing canonical model benchmarks**.
+Natural-protein counts come from frozen `baseline_v1`. Counts for the four
+large artificial peaks and pooled Minis come from the selected expanded 240228
+AA table. Existing model reports still use their recorded `baseline_v1` input
+and have not been silently relabelled.
 
 ## Reference-sequence identity
 
@@ -32,23 +35,22 @@ Identity compares WT/reference sequences, not all measured mutants. It uses glob
 
 [Full matrix with 11 Minis landscapes expanded](../results/sequence_identity_all_gfps/sequence_identity_all_landscapes.png) · [Matrices, CSV values and methods](../results/sequence_identity_all_gfps/README.md)
 
-## Current fluorescence distributions: cleaned AA data
+## Current fluorescence distributions: expanded 240228 AA data
 
-![Cleaned-AA proportions](../results/cgre_peak_fluorescence_distributions_cleaned_aa/cgre_peak_fluorescence_proportions_cleaned_aa.png)
+![Expanded-AA proportions](../results/cgre_peak_fluorescence_distributions_240228_aa/cgre_peak_fluorescence_proportions_240228_aa.png)
 
-[Count plot](../results/cgre_peak_fluorescence_distributions_cleaned_aa/cgre_peak_fluorescence_counts_cleaned_aa.png) · [Count PDF](../results/cgre_peak_fluorescence_distributions_cleaned_aa/cgre_peak_fluorescence_counts_cleaned_aa.pdf) · [Density plot](../results/cgre_peak_fluorescence_distributions_cleaned_aa/cgre_peak_fluorescence_density_cleaned_aa.png) · [Exact bin proportions](../results/cgre_peak_fluorescence_distributions_cleaned_aa/cgre_peak_fluorescence_proportions_cleaned_aa.csv) · [Sources and method](../results/cgre_peak_fluorescence_distributions_cleaned_aa/README.md)
+[Count plot](../results/cgre_peak_fluorescence_distributions_240228_aa/cgre_peak_fluorescence_counts_240228_aa.png) · [Count PDF](../results/cgre_peak_fluorescence_distributions_240228_aa/cgre_peak_fluorescence_counts_240228_aa.pdf) · [Density plot](../results/cgre_peak_fluorescence_distributions_240228_aa/cgre_peak_fluorescence_density_240228_aa.png) · [Exact bin proportions](../results/cgre_peak_fluorescence_distributions_240228_aa/cgre_peak_fluorescence_proportions_240228_aa.csv) · [Sources and method](../results/cgre_peak_fluorescence_distributions_240228_aa/README.md)
 
 Natural cgreGFP contains 24,516 retained amino-acid sequences. The four large
-artificial peaks use the supplied amino-acid-level `log_brightness` values
-directly: cgre132 3,519; cgre1338 6,091; cgre4111 6,511; and cgre9708 3,743.
-The pooled 11 Minis landscapes contain 3,822 records. No nucleotide-level
-aggregation, additional logarithm or post-hoc shift is applied.
+artificial peaks and Minis use `log_brightness` directly from the selected
+`data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv`: cgre132
+4,267; cgre1338 8,934; cgre4111 8,214; cgre9708 4,180; pooled Minis 4,725.
+One duplicated cgre83 genotype with an identical target is counted once. Every
+row satisfies `log_brightness = log10(brightness)`. No additional aggregation,
+logarithm or post-hoc shift is applied.
 
-The cleaned Minis table reports `wt_ctrl_cgre_wt = 4.49691401841976`, exactly
-matching `log10` of natural cgreGFP WT. The plotted values are therefore already
-on the shared cgreGFP-WT-aligned scale. These cleaned AA files are the current
-provisional source for artificial-peak and Minis descriptive plots while their
-provenance is being confirmed with the data producer.
+[Dataset provenance and comparison with the older cleaned-AA files](../data/processed/additional_proteins/README.md). The previous cleaned-AA plots remain
+[archived here](../results/cgre_peak_fluorescence_distributions_cleaned_aa/README.md).
 
 ## Archived nucleotide-derived fluorescence distributions
 
@@ -77,7 +79,8 @@ From the repository root, after preparing `baseline_v1` and installing the proje
 ```bash
 python scripts/plot_dataset_sequence_counts.py
 python scripts/plot_all_gfp_sequence_identity.py
-python scripts/plot_cgre_cleaned_aa_distributions.py
+python scripts/plot_cgre_cleaned_aa_distributions.py  # expanded 240228 AA source
+python scripts/plot_cgre_cleaned_aa_distributions.py --source legacy  # archived figures
 python scripts/plot_cgre_peak_fluorescence_distributions.py
 ```
 

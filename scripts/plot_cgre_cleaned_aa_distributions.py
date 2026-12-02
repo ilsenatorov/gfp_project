@@ -1,12 +1,12 @@
-"""Plot cgreGFP landscape distributions from the supplied cleaned AA tables.
+"""Plot cgreGFP landscape distributions from amino-acid-level tables.
 
-The four large artificial peaks and the pooled mini landscapes are read from
-their amino-acid-level ``log_brightness`` columns without further aggregation,
-log transformation, or WT shifting.  The cleaned mini table contains a
-``wt_ctrl_cgre_wt`` record that is checked against natural cgreGFP WT before
-plotting.
+The expanded 240228 table is the current default. The older two-table cleaned-AA
+snapshot remains available with ``--source legacy`` so archived figures remain
+reproducible. Values are read from ``log_brightness`` without another logarithm
+or post-hoc WT shift.
 """
 
+import argparse
 from collections import defaultdict
 from pathlib import Path
 import csv
@@ -21,11 +21,11 @@ from scipy.stats import gaussian_kde
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "results/cgre_peak_fluorescence_distributions_cleaned_aa"
 NATURAL = ROOT / "data/processed/baseline_v1/sequences.csv"
 NATURAL_RAW = ROOT / "data/raw/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv"
-PEAKS = ROOT / "data/raw/231118_aadata__cgre132-1338-9708-4111_clean.csv"
-MINIS = ROOT / "data/raw/231118_aadata__cgre12minis_clean.csv"
+EXPANDED = ROOT / "data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv"
+LEGACY_PEAKS = ROOT / "data/raw/231118_aadata__cgre132-1338-9708-4111_clean.csv"
+LEGACY_MINIS = ROOT / "data/raw/231118_aadata__cgre12minis_clean.csv"
 
 ORDER = ["cgreGFP", "cgre132", "cgre1338", "cgre4111", "cgre9708", "Minis"]
 PEAK_NAMES = {"cgre132", "cgre1338", "cgre4111", "cgre9708"}
@@ -43,31 +43,49 @@ COLORS = {
 }
 
 
-def load_values():
-    """Return direct log10 values and verify the shared cgreGFP WT scale."""
+def load_values(source):
+    """Return direct log10 values and verify each source's internal scale."""
     values = defaultdict(list)
     with NATURAL.open(newline="") as handle:
         for row in csv.DictReader(handle):
             if row["gene"] == "cgreGFP":
                 values["cgreGFP"].append(float(row["target_log10"]))
 
-    with PEAKS.open(newline="") as handle:
-        for row in csv.DictReader(handle):
-            gene = row["gene"].removesuffix("_clean")
-            if gene in PEAK_NAMES:
+    if source == "expanded":
+        seen = set()
+        with EXPANDED.open(newline="") as handle:
+            for row in csv.DictReader(handle):
+                gene = row["gene"]
+                key = (gene, row["aa_genotype_native"])
+                if key in seen:
+                    continue
+                seen.add(key)
                 value = float(row["log_brightness"])
-                if math.isfinite(value):
+                brightness = float(row["brightness"])
+                if not math.isclose(value, math.log10(brightness), abs_tol=1e-10):
+                    raise ValueError(f"brightness/log_brightness mismatch for {key}")
+                if gene in PEAK_NAMES and math.isfinite(value):
                     values[gene].append(value)
+                elif gene in MINI_NAMES and math.isfinite(value):
+                    values["Minis"].append(value)
+    else:
+        with LEGACY_PEAKS.open(newline="") as handle:
+            for row in csv.DictReader(handle):
+                gene = row["gene"].removesuffix("_clean")
+                if gene in PEAK_NAMES:
+                    value = float(row["log_brightness"])
+                    if math.isfinite(value):
+                        values[gene].append(value)
 
-    clean_control = None
-    with MINIS.open(newline="") as handle:
-        for row in csv.DictReader(handle):
-            gene = row["gene"]
-            value = float(row["log_brightness"])
-            if gene in MINI_NAMES and math.isfinite(value):
-                values["Minis"].append(value)
-            elif gene == "wt_ctrl_cgre_wt":
-                clean_control = value
+        clean_control = None
+        with LEGACY_MINIS.open(newline="") as handle:
+            for row in csv.DictReader(handle):
+                gene = row["gene"]
+                value = float(row["log_brightness"])
+                if gene in MINI_NAMES and math.isfinite(value):
+                    values["Minis"].append(value)
+                elif gene == "wt_ctrl_cgre_wt":
+                    clean_control = value
 
     with NATURAL_RAW.open(newline="") as handle:
         natural_wt = next(
@@ -76,11 +94,11 @@ def load_values():
             if row["gene"] == "cgreGFP" and row["aa_genotype_native"] == "wt"
         )
     natural_wt_log = math.log10(natural_wt)
-    if clean_control is None or not math.isclose(clean_control, natural_wt_log, abs_tol=1e-10):
-        raise ValueError(
-            f"Cleaned-AA cgreWT control ({clean_control}) does not match natural cgreGFP WT "
-            f"({natural_wt_log})"
-        )
+    if source == "legacy" and (
+        clean_control is None or
+        not math.isclose(clean_control, natural_wt_log, abs_tol=1e-10)
+    ):
+        raise ValueError(f"Legacy cgreWT control ({clean_control}) does not match natural WT")
     if any(not values[name] for name in ORDER):
         raise ValueError("At least one requested landscape has no values")
     return {name: np.asarray(values[name], dtype=float) for name in ORDER}, natural_wt_log
@@ -112,15 +130,17 @@ def decorate(ax, *, title, ylabel, xlabel, low, high, wt, legend=True):
                          handlelength=2.3, columnspacing=1.5)
 
 
-def save(fig, stem):
+def save(fig, output, stem):
     for suffix in ("png", "pdf", "svg"):
-        fig.savefig(OUT / f"{stem}.{suffix}", dpi=300, facecolor="white")
+        fig.savefig(output / f"{stem}.{suffix}", dpi=300, facecolor="white")
     plt.close(fig)
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    values, wt = load_values()
+def main(source="expanded"):
+    tag = "240228_aa" if source == "expanded" else "cleaned_aa"
+    output = ROOT / f"results/cgre_peak_fluorescence_distributions_{tag}"
+    output.mkdir(parents=True, exist_ok=True)
+    values, wt = load_values(source)
     pooled = np.concatenate([values[name] for name in ORDER])
     low, high = float(pooled.min()), float(pooled.max())
     bins = np.linspace(low, high, 51)
@@ -140,7 +160,7 @@ def main():
              xlabel="cgreGFP-WT-aligned log₁₀ fluorescence",
              low=low, high=high, wt=wt)
     fig.subplots_adjust(left=.12, right=.98, bottom=.28, top=.73)
-    save(fig, "cgre_peak_fluorescence_counts_cleaned_aa")
+    save(fig, output, f"cgre_peak_fluorescence_counts_{tag}")
 
     # Proportions make landscapes with different sample counts comparable.
     fig, ax = plt.subplots(figsize=(12.2, 8.2))
@@ -164,8 +184,8 @@ def main():
              xlabel="cgreGFP-WT-aligned log₁₀ fluorescence",
              low=low, high=high, wt=wt)
     fig.subplots_adjust(left=.13, right=.98, bottom=.28, top=.73)
-    save(fig, "cgre_peak_fluorescence_proportions_cleaned_aa")
-    with (OUT / "cgre_peak_fluorescence_proportions_cleaned_aa.csv").open("w", newline="") as handle:
+    save(fig, output, f"cgre_peak_fluorescence_proportions_{tag}")
+    with (output / f"cgre_peak_fluorescence_proportions_{tag}.csv").open("w", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["landscape", "bin_left_log10", "bin_right_log10",
                          "sequence_count", "sequence_proportion"])
@@ -185,23 +205,37 @@ def main():
              ylabel="Density", xlabel="cgreGFP-WT-aligned log₁₀ fluorescence",
              low=low, high=high, wt=wt)
     fig.subplots_adjust(left=.12, right=.98, bottom=.28, top=.73)
-    save(fig, "cgre_peak_fluorescence_density_cleaned_aa")
+    save(fig, output, f"cgre_peak_fluorescence_density_{tag}")
 
-    with (OUT / "README.md").open("w") as handle:
-        handle.write("""# cgreGFP fluorescence distributions from cleaned AA data
+    counts = {name: len(values[name]) for name in ORDER}
+    with (output / "README.md").open("w") as handle:
+        if source == "expanded":
+            source_text = f"""# cgreGFP fluorescence distributions from expanded 240228 AA data
 
-The four large artificial peaks use `log_brightness` directly from
-`data/raw/231118_aadata__cgre132-1338-9708-4111_clean.csv`. The pooled Minis use
-`log_brightness` directly from `data/raw/231118_aadata__cgre12minis_clean.csv`.
-Natural cgreGFP uses the canonical amino-acid-level `target_log10` records in
-`data/processed/baseline_v1/sequences.csv`.
+The artificial landscapes use `log_brightness` directly from
+`data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv`. After
+removing one exact duplicate genotype, the displayed counts are cgre132
+{counts['cgre132']:,}, cgre1338 {counts['cgre1338']:,}, cgre4111
+{counts['cgre4111']:,}, cgre9708 {counts['cgre9708']:,}, and pooled Minis
+{counts['Minis']:,}. Natural cgreGFP uses the canonical amino-acid-level
+`target_log10` records in `data/processed/baseline_v1/sequences.csv`.
 
-No nucleotide-level aggregation, additional logarithm, or post-hoc WT shift is
-applied. The cleaned Minis file reports `wt_ctrl_cgre_wt = 4.49691401841976`,
-which matches `log10` of natural cgreGFP WT exactly. Thus all displayed values
-are already on the common cgreGFP-WT-aligned scale.
-""")
+No additional aggregation, logarithm or post-hoc WT shift is applied. Every row
+was checked to satisfy `log_brightness = log10(brightness)`. This expanded file
+is the project source selected for future artificial-peak and Minis analyses.
+Existing model reports retain their recorded `baseline_v1` inputs and must be
+rerun before their numerical results can be described as using this source.
+"""
+        else:
+            source_text = """# Archived cgreGFP distributions from legacy cleaned AA data
+
+This reproduces the earlier figures from the two `231118_*_clean.csv` files.
+The expanded 240228 AA table is now the selected source for new analyses.
+"""
+        handle.write(source_text)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", choices=["expanded", "legacy"], default="expanded")
+    main(parser.parse_args().source)
