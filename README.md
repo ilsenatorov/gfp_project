@@ -14,6 +14,8 @@ The repository is organized for two audiences:
 
 ## Latest results and data statistics
 
+- **[Audit of `additional_prots.csv`](results/additional_proteins_audit/REPORT.md):** composition and WT distances of the 264 designed amac/cgre/pplu variants, interpretation of `aubin_fitness`, measured-distribution comparison and retrospective experimental check.
+
 - **[Complete classification + regression evidence report](results/classification_regression_overview/REPORT.md):** all floor-hurdle, GMM-gated and KDE-valley experiments in one report, with matched direct controls, component-level failure analysis and conclusions.
 
 - **[Artificial-peak prediction from WT versus all other peaks + Minis — running](results/peak_minis_transfer_seed42_46/REPORT.md):** maximum-data and matched-budget comparisons, frozen target tests, Aubin/Linear/MLP/CNN, five seeds, and strict CNN collapse QC.

@@ -17,6 +17,8 @@ for training or acquisition.
 
 ### Results navigation
 
+- **[Audit of the designed additional-protein panel](../results/additional_proteins_audit/REPORT.md):** what `additional_prots.csv` contains, protein and WT-distance composition, interpretation of `aubin_fitness`, comparison with measured fluorescence distributions and retrospective experimental validation.
+
 - **[Complete classification + regression evidence report](../results/classification_regression_overview/REPORT.md):** unified rationale, architectures, matched results, failure frequencies and final decision across floor hurdles, broader GMM gates and separate KDE-valley experts.
 
 - [Artificial-peak prediction from WT versus all other peaks + Minis](../results/peak_minis_transfer_seed42_46/REPORT.md): maximum available data and matched 14,709-record source budgets, Aubin/Linear/MLP/CNN, five seeds; target absent from fitting and final CNN bars gated by collapse QC.
