@@ -21,7 +21,7 @@ for training or acquisition.
 
 - **[Complete classification + regression evidence report](../results/classification_regression_overview/REPORT.md):** unified rationale, architectures, matched results, failure frequencies and final decision across floor hurdles, broader GMM gates and separate KDE-valley experts.
 
-- [Artificial-peak prediction from WT versus all other peaks + Minis](../results/peak_minis_transfer_seed42_46/REPORT.md): maximum available data and matched 14,709-record source budgets, Aubin/Linear/MLP/CNN, five seeds; target absent from fitting and final CNN bars gated by collapse QC.
+- [Corrected artificial-peak prediction from WT versus all other peaks + Minis](../results/peak_minis_transfer_selected_aa_seed42_46/REPORT.md): selected AA `log_brightness` source, maximum available data and matched 14,709-record source budgets, Aubin/Linear/MLP/CNN, five seeds; target absent from fitting and validation, with target-specific conclusions.
 
 - [Training-size saturation: species and artificial peaks together](TRAINING_SIZE_SATURATION.md): both complete, 500 fits, MLP/CNN and five seeds.
 

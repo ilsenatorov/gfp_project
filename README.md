@@ -18,7 +18,7 @@ The repository is organized for two audiences:
 
 - **[Complete classification + regression evidence report](results/classification_regression_overview/REPORT.md):** all floor-hurdle, GMM-gated and KDE-valley experiments in one report, with matched direct controls, component-level failure analysis and conclusions.
 
-- **[Artificial-peak prediction from WT versus all other peaks + Minis — running](results/peak_minis_transfer_seed42_46/REPORT.md):** maximum-data and matched-budget comparisons, frozen target tests, Aubin/Linear/MLP/CNN, five seeds, and strict CNN collapse QC.
+- **[Corrected artificial-peak transferability — complete](results/peak_minis_transfer_selected_aa_seed42_46/REPORT.md):** natural cgreGFP WT versus the other three artificial peaks + 11 Minis, using the selected AA `log_brightness` source; maximum-data and matched-budget comparisons, four models, five seeds, frozen target tests, and conclusions.
 
 - **[Source selection for artificial-peak transfer — complete](results/peak_selection_transfer_seed42_46/REPORT.md):** nearest versus random WT/other-peak sequences, source brightness stratification, relaxed CNN early stopping; 720 fits, MLP/CNN, five seeds.
 
@@ -62,6 +62,13 @@ missing rounds and incomplete seed averages are marked explicitly.
 
 ## Data
 
+**[Dataset guide: approved inputs, fitness columns, file inventory and provenance](data/README.md).**
+
+Original supplied files are organized into `data/raw/aa/` and `data/raw/nt/`.
+Cleaned and calibrated tables are in `data/processed/aa/`; `processed/nt/`
+is reserved for derived nucleotide tables. Original filenames are preserved;
+selected processed tables have descriptive names.
+
 ### Raw experimental inputs
 
 The versioned input files are in [`data/raw/`](data/raw/). They contain the
@@ -74,10 +81,11 @@ provenance.
 
 ### Model-ready dataset
 
-All current benchmarks use the deterministic processed table:
+Historical benchmarks used the deterministic processed table (the old path
+remains a local compatibility alias):
 
 ```text
-data/processed/baseline_v1/sequences.csv
+data/processed/aa/baseline_v1/sequences.csv
 ```
 
 Each row contains the protein background, canonical genotype, complete protein
@@ -86,7 +94,7 @@ frozen `train`, `validation` or `test` assignment. Duplicate measurements are
 aggregated and rejected source rows are recorded separately.
 
 `baseline_v1` is generated locally and is not committed because the main CSV is
-approximately 88 MB. Recreate it from the versioned raw inputs with:
+approximately 88 MB. The historical preprocessing entry point is:
 
 ```bash
 python scripts/prepare_data.py
@@ -98,13 +106,19 @@ The generated directory contains:
 - `exclusions.csv`: rejected rows and explicit reasons;
 - `manifest.json`: input/output hashes, software versions, counts and overlap checks.
 
-The older tables already visible under `data/processed/` are retained for
-provenance and legacy analyses. They are not the canonical input for current
-models. See [Data and baselines](docs/DATA_AND_BASELINES.md) for column
-definitions, landscape counts, scaling and preprocessing validation.
+This cache contains historical NT-derived artificial targets. Do not use it as
+the default source for new artificial-peak experiments or regenerate it over a
+running experiment's frozen data. See [Data and baselines](docs/DATA_AND_BASELINES.md)
+for the historical preparation method, and the [data guide](data/README.md) for
+the currently approved inputs.
 
 For new artificial-peak and Minis work, use the selected expanded
-[`240228_aadata_new-cgres-err1.csv`](data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv).
+[`cgre_peaks_and_minis_clean.csv`](data/processed/aa/cgre_peaks_and_minis_clean.csv)
+and its supplied `log_brightness`. For amac/pplu use
+[`amac_pplu_wt_control_rescaled.csv`](data/processed/aa/amac_pplu_wt_control_rescaled.csv):
+`scaled_WTctrl_fit__log10`; for black dots use
+[`black_dots_wt_control_rescaled.csv`](data/processed/aa/black_dots_wt_control_rescaled.csv):
+`rescaled`.
 Existing result folders remain tied to their recorded `baseline_v1` input and
 must be rerun before being described as results from this expanded source.
 
@@ -186,7 +200,7 @@ cluster and must be adjusted for another installation.
 | Path | Contents |
 |---|---|
 | `data/raw/` | Versioned experimental inputs and reference sequences |
-| `data/processed/baseline_v1/` | Generated canonical model table, exclusions and manifest |
+| `data/processed/aa/` | Selected cleaned/calibrated AA data and historical baseline cache |
 | `scripts/` | Preprocessing, models, training, evaluation and plotting |
 | `docs/` | Methods, reproduction instructions and the experiment catalog |
 | `results/` | Selected reports, summary tables and publication figures |

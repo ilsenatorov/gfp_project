@@ -1,0 +1,14 @@
+universe = vanilla
+initialdir = /nethome/akolchina/gfp_project
+executable = /nethome/akolchina/miniconda3/envs/combi/bin/python
+arguments = -m scripts.peak_minis_transfer_selected_aa run --directory $(directory) --task $(task) --model $(model) --seed $(seed) --device $(device)
+should_transfer_files = NO
+request_cpus = 1
+request_memory = $(memory)
+request_disk = 4GB
+request_gpus = $(gpu)
+requirements = (TARGET.UidDomain == "lsv.uni-saarland.de") && (($(gpu) == 0) || ((TARGET.GPUs_GlobalMemoryMb >= 30000) || (TARGET.GPUs_DeviceName == "NVIDIA GeForce RTX 2080 Ti")))
+output = $(directory)/condor/$(task)_$(model)_$(seed).$(ClusterId).out
+error = $(directory)/condor/$(task)_$(model)_$(seed).$(ClusterId).err
+log = $(directory)/condor/jobs.$(ClusterId).log
+queue
