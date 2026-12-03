@@ -50,3 +50,5 @@ Both source conditions contain 14,709 training sequences.
 [WT vs other peaks + Minis vs target peak itself](../peak_self_transfer_seed42_46/REPORT.md): equal training and validation budgets per target, four models, five seeds, no black dots.
 
 [Archived maximum-data comparison](archive/maximum_comparison.md) — superseded; source budgets were unequal.
+
+[Extended matched-budget comparison](../peak_extended_transfer_seed42_46/REPORT.md): up to 19,613 training sequences per arm, no black dots; unlike the archived maximum comparison, source sizes are equal within each target.

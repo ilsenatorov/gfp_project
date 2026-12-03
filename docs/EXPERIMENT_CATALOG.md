@@ -352,3 +352,5 @@ matches the test-mean predictor, and negative values indicate worse squared erro
 </details>
 
 - [WT vs mixture vs target-peak training, without black dots](../results/peak_self_transfer_seed42_46/REPORT.md): four models, five seeds; equal budgets within each target.
+
+- [Extended WT vs mixture transfer, without black dots](../results/peak_extended_transfer_seed42_46/REPORT.md): largest equal source budgets per target, up to 19,613 training sequences; four models, five seeds.

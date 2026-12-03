@@ -1,0 +1,249 @@
+{
+  "tasks": {
+    "max_matched__cgre132__wt": {
+      "kind": "wt",
+      "experiment": "max_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre132"
+      ],
+      "n_train": 19613,
+      "n_validation": 4903
+    },
+    "max_matched__cgre132__mixture": {
+      "kind": "diverse",
+      "experiment": "max_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre132"
+      ],
+      "n_train": 19613,
+      "n_validation": 4903
+    },
+    "max_matched__cgre1338__wt": {
+      "kind": "wt",
+      "experiment": "max_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre1338"
+      ],
+      "n_train": 17109,
+      "n_validation": 4277
+    },
+    "max_matched__cgre1338__mixture": {
+      "kind": "diverse",
+      "experiment": "max_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre132",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre1338"
+      ],
+      "n_train": 17109,
+      "n_validation": 4277
+    },
+    "max_matched__cgre4111__wt": {
+      "kind": "wt",
+      "experiment": "max_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre4111"
+      ],
+      "n_train": 17685,
+      "n_validation": 4421
+    },
+    "max_matched__cgre4111__mixture": {
+      "kind": "diverse",
+      "experiment": "max_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre132",
+        "cgre1338",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre4111"
+      ],
+      "n_train": 17685,
+      "n_validation": 4421
+    },
+    "max_matched__cgre9708__wt": {
+      "kind": "wt",
+      "experiment": "max_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre9708"
+      ],
+      "n_train": 19613,
+      "n_validation": 4903
+    },
+    "max_matched__cgre9708__mixture": {
+      "kind": "diverse",
+      "experiment": "max_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre9708"
+      ],
+      "n_train": 19613,
+      "n_validation": 4903
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "aubin_1_10_1",
+    "aubin_linear",
+    "mlp_small",
+    "CNN_Jannis_OHE"
+  ],
+  "cnn_settings": {
+    "epochs": 120,
+    "min_epochs": 60,
+    "patience": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "mlp_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "dataset_sha256": "1132970f78f90336ed21cc9dfb77c1aab388dec563c6eff42b0cf1a856325212",
+  "source_hashes": {
+    "scripts/peak_minis_transfer_selected_aa.py": "d5b9222bec510af2414da7ab23536aff46a345ff6aab093a53080f8e6b0f3525",
+    "scripts/peak_minis_transfer.py": "258f3853fa9d189be4faef85829251d3688eeea538e3fbfd4df8a5f338b547e2",
+    "scripts/peak_minis_transfer_cpu_models.py": "aea2956575dbd6ddefa1c4763cd37d00f8ba416e1a5a0a446ef2a4be7b56e352",
+    "scripts/peak_selection_training.py": "157d5bd05e1f56dbed78cc15ec0314125ae4eb1288b94c65141c623f9b91456d",
+    "scripts/train_aubin.py": "f0bceb13df70d1bb6e5c075bc38039a552dc15f8d5ad2abbba9364f203b9c6c5",
+    "scripts/transfer_benchmark/models.py": "3b56f505baa4b675ad365ec04d0c53eae7604a8e826fe682db3d0f808fb3512e",
+    "scripts/aubin_model.py": "0b7e22c90f8c54c85e70b92dd7f603499e54043c86e69b0e0ec93ac1b0c703a4",
+    "scripts/baseline_models.py": "daa1275494e0f726612f820864644a2e1fc69e53fa0578ed55b148023f2fdefe",
+    "scripts/regression_metrics.py": "01460f1e41cb8809ff44f08536832a3ac1cc94088f0365df8d3f41e29cf9893c",
+    "scripts/peak_extended_transfer.py": "31c02df32b05496dc3e262b4c2550e814fe485c89df31e37cc2a70966a631f8a"
+  },
+  "manifests": {
+    "subsets/max_matched__cgre132__wt/42.csv": "25d0c8b64d6dc5377cd76554b35403ead6554ed08d1b7a9407eb9269641aaf96",
+    "subsets/max_matched__cgre132__wt/43.csv": "19eab9fa4fb87916e1a9c84ccc2b1c1929b285f505a4759562102733644acd69",
+    "subsets/max_matched__cgre132__wt/44.csv": "3574c06b8f212b1140e35e8d2cf4b5d36a5167fc597d2c6833bf42eafcb6d3b3",
+    "subsets/max_matched__cgre132__wt/45.csv": "ea9f21ca514b33446a02e829077bdee784c2c3b6f71356e461acbce0c2e638f7",
+    "subsets/max_matched__cgre132__wt/46.csv": "8413b26d7ed0179e7bec52e8ee49d108248093e29b6e1c70332d5d6b3711bb46",
+    "subsets/max_matched__cgre132__mixture/42.csv": "ffee93bc379180b4e9d68b48bebae8af6ab7330f43a0577cde2cf579e15d3823",
+    "subsets/max_matched__cgre132__mixture/43.csv": "ab57dccf6050da7effa59c4888e71691b341cc2f4f737c5a141bf3ea03db7d19",
+    "subsets/max_matched__cgre132__mixture/44.csv": "16a980c672f068d81069f9ed91979e2f78f6a5e1c2b7cf99314ec54f94e290d4",
+    "subsets/max_matched__cgre132__mixture/45.csv": "32fabd2498c2db0dfd369ec80da884b3f69bc09dad3e921ecac9a3b23d7d7ba7",
+    "subsets/max_matched__cgre132__mixture/46.csv": "f95dee5ad10aebb414f0ee5892f34840de916dace68856be77ddbf5cf4d5972c",
+    "subsets/max_matched__cgre1338__wt/42.csv": "fbb7347f90d162cb1173e44a5123acdc7435f9f0c02c37996264aeb45bbfaaec",
+    "subsets/max_matched__cgre1338__wt/43.csv": "745b1c602e162099467827c6c42b64dd2371ff9101b28eec964e027643dae25f",
+    "subsets/max_matched__cgre1338__wt/44.csv": "2e0500df5914dc970ece6ffa8c13e3e8cd15c5bca021e46c962de01fee53b656",
+    "subsets/max_matched__cgre1338__wt/45.csv": "93ff93e18cabe57ecc31af900b2c81ede43dd73dd27b985fb11c0311a7177645",
+    "subsets/max_matched__cgre1338__wt/46.csv": "51d5a8f82dc393218871b0545960f454c43e410eb32bac7ae753e902f51899ad",
+    "subsets/max_matched__cgre1338__mixture/42.csv": "4e8130c202e4a20c251a2c6fad5fdd7e2c0abc8da12dac884a0182936c807db0",
+    "subsets/max_matched__cgre1338__mixture/43.csv": "01c658fa9f54a5e16d1889f79df928305498d9219de447aa9fab08d81f1fe1cd",
+    "subsets/max_matched__cgre1338__mixture/44.csv": "2ab26951a7a57e056424578ef8f4adcfbfd69ec8c7eb240d5bf8e54ab4b57fbd",
+    "subsets/max_matched__cgre1338__mixture/45.csv": "48b2d36f99c298a9c88cc4d05b89c44014636d35b215021ca60ddca2a64274a4",
+    "subsets/max_matched__cgre1338__mixture/46.csv": "b0d21b53b87e6b2c029ce4091c12472a8de691220cf4710bb845f5eac6e3ec7d",
+    "subsets/max_matched__cgre4111__wt/42.csv": "3fd799730c168459e63728c8e1f05e05df697b7616004989f06ab3f4db0b0156",
+    "subsets/max_matched__cgre4111__wt/43.csv": "996b19b2572df546ddee6fe177709248a4dfbbe2062fd067054c1decaba3309a",
+    "subsets/max_matched__cgre4111__wt/44.csv": "64e9fca2b61bdb0cb7b17a70f9cfe69e11acb534889512c303afe596f1978c2a",
+    "subsets/max_matched__cgre4111__wt/45.csv": "7898e74ddae3f4c625d4d8eaff7963223f33a5022b9bc6113c758c0787c726f8",
+    "subsets/max_matched__cgre4111__wt/46.csv": "cdab8caf8b9444e137f0671cbba5c8774ec98d6bfd0ecde192c90a2e176c025a",
+    "subsets/max_matched__cgre4111__mixture/42.csv": "e188ccd8e2cff04e67745b10aadf2f95e20ae8522e6c8def6ec9b679ba6fcf7f",
+    "subsets/max_matched__cgre4111__mixture/43.csv": "8d01235536fa9c86f5b5ac4d4ee3e4a1517ebe2f0b1a7b0f4e1010665c040e52",
+    "subsets/max_matched__cgre4111__mixture/44.csv": "105de6fae486d8663a0b2cad98c2a36c2bbd66924700c778e31077486cf15345",
+    "subsets/max_matched__cgre4111__mixture/45.csv": "ffdb5ee984f68888d0efd0c65cc1612a3816fdbd2fde1168098c962ea37810ad",
+    "subsets/max_matched__cgre4111__mixture/46.csv": "65da7afeb49629f6f8c55828298cbcc43231664dd572901ba78b944a1eacb9fc",
+    "subsets/max_matched__cgre9708__wt/42.csv": "25d0c8b64d6dc5377cd76554b35403ead6554ed08d1b7a9407eb9269641aaf96",
+    "subsets/max_matched__cgre9708__wt/43.csv": "19eab9fa4fb87916e1a9c84ccc2b1c1929b285f505a4759562102733644acd69",
+    "subsets/max_matched__cgre9708__wt/44.csv": "3574c06b8f212b1140e35e8d2cf4b5d36a5167fc597d2c6833bf42eafcb6d3b3",
+    "subsets/max_matched__cgre9708__wt/45.csv": "ea9f21ca514b33446a02e829077bdee784c2c3b6f71356e461acbce0c2e638f7",
+    "subsets/max_matched__cgre9708__wt/46.csv": "8413b26d7ed0179e7bec52e8ee49d108248093e29b6e1c70332d5d6b3711bb46",
+    "subsets/max_matched__cgre9708__mixture/42.csv": "34121608d2b256e15832127498660d9fee887f45204e614b069c2f2bf8b14ad2",
+    "subsets/max_matched__cgre9708__mixture/43.csv": "fc49d20b7fe760a6b3a6668be058bbb8f3a710ba30bba44e9113843faf1429e7",
+    "subsets/max_matched__cgre9708__mixture/44.csv": "19cca7453c3dab30a299a9aed4e77d471ac181ee8a88573df3b5512d130b0403",
+    "subsets/max_matched__cgre9708__mixture/45.csv": "4416046c0a31199fd0c46750c2a6d05d8ec9bfddfe2ed43d0b8217d657122941",
+    "subsets/max_matched__cgre9708__mixture/46.csv": "dfbe62de8e04d034d67f0c1f8191a7e0d731dde3cdf65f1a31c0dd798c9105fb"
+  },
+  "inputs": {
+    "data/processed/aa/baseline_v1/sequences.csv": "8274406cfdfe9d08c77555165ccce6c57dad970838dbd07556c0200443570ae3",
+    "data/processed/aa/240228_aadata_new-cgres-err1.csv": "5b55a4d0849fbbc7eeaaf92c6a9ac1d9c6a246ff4688a59690b28cb09b1678b2",
+    "data/raw/aa/references/protein_seqs.fa": "8094450b43962086d8c5ac63c844a3dc6b8ddc560d54b54fb37fda1507e10e6a"
+  },
+  "tests_sha256": "90f24534f3e730c01c18cab3dc630e0e9bc1f88b3fcae6bead23b22e49b380bf",
+  "policy": "Equal training and validation budgets within each target/comparison. No black dots. Mixture contains other three large peaks and all 11 Minis. Target test unchanged; no target data in WT/mixture training or validation. No active learning."
+}
