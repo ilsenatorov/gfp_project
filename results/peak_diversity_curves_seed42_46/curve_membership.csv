@@ -1,0 +1,153 @@
+family,line,n_train,task,sources
+without_wt,WT only,1000,n1000__cgreGFP,cgreGFP
+without_wt,WT only,2500,n2500__cgreGFP,cgreGFP
+without_wt,WT only,5000,n5000__cgreGFP,cgreGFP
+without_wt,WT only,7500,n7500__cgreGFP,cgreGFP
+without_wt,WT only,9000,n9000__cgreGFP,cgreGFP
+without_wt,2 peaks,1000,n1000__cgre132__cgre1338,cgre132;cgre1338
+without_wt,2 peaks,2500,n2500__cgre132__cgre1338,cgre132;cgre1338
+without_wt,2 peaks,5000,n5000__cgre132__cgre1338,cgre132;cgre1338
+without_wt,2 peaks,7500,n7500__cgre132__cgre1338,cgre132;cgre1338
+without_wt,2 peaks,1000,n1000__cgre132__cgre4111,cgre132;cgre4111
+without_wt,2 peaks,2500,n2500__cgre132__cgre4111,cgre132;cgre4111
+without_wt,2 peaks,5000,n5000__cgre132__cgre4111,cgre132;cgre4111
+without_wt,2 peaks,1000,n1000__cgre132__cgre9708,cgre132;cgre9708
+without_wt,2 peaks,2500,n2500__cgre132__cgre9708,cgre132;cgre9708
+without_wt,2 peaks,5000,n5000__cgre132__cgre9708,cgre132;cgre9708
+without_wt,2 peaks,1000,n1000__cgre1338__cgre4111,cgre1338;cgre4111
+without_wt,2 peaks,2500,n2500__cgre1338__cgre4111,cgre1338;cgre4111
+without_wt,2 peaks,5000,n5000__cgre1338__cgre4111,cgre1338;cgre4111
+without_wt,2 peaks,7500,n7500__cgre1338__cgre4111,cgre1338;cgre4111
+without_wt,2 peaks,9000,n9000__cgre1338__cgre4111,cgre1338;cgre4111
+without_wt,2 peaks,1000,n1000__cgre1338__cgre9708,cgre1338;cgre9708
+without_wt,2 peaks,2500,n2500__cgre1338__cgre9708,cgre1338;cgre9708
+without_wt,2 peaks,5000,n5000__cgre1338__cgre9708,cgre1338;cgre9708
+without_wt,2 peaks,7500,n7500__cgre1338__cgre9708,cgre1338;cgre9708
+without_wt,2 peaks,1000,n1000__cgre4111__cgre9708,cgre4111;cgre9708
+without_wt,2 peaks,2500,n2500__cgre4111__cgre9708,cgre4111;cgre9708
+without_wt,2 peaks,5000,n5000__cgre4111__cgre9708,cgre4111;cgre9708
+without_wt,3 peaks,1000,n1000__cgre132__cgre1338__cgre4111,cgre132;cgre1338;cgre4111
+without_wt,3 peaks,2500,n2500__cgre132__cgre1338__cgre4111,cgre132;cgre1338;cgre4111
+without_wt,3 peaks,5000,n5000__cgre132__cgre1338__cgre4111,cgre132;cgre1338;cgre4111
+without_wt,3 peaks,7500,n7500__cgre132__cgre1338__cgre4111,cgre132;cgre1338;cgre4111
+without_wt,3 peaks,9000,n9000__cgre132__cgre1338__cgre4111,cgre132;cgre1338;cgre4111
+without_wt,3 peaks,1000,n1000__cgre132__cgre1338__cgre9708,cgre132;cgre1338;cgre9708
+without_wt,3 peaks,2500,n2500__cgre132__cgre1338__cgre9708,cgre132;cgre1338;cgre9708
+without_wt,3 peaks,5000,n5000__cgre132__cgre1338__cgre9708,cgre132;cgre1338;cgre9708
+without_wt,3 peaks,7500,n7500__cgre132__cgre1338__cgre9708,cgre132;cgre1338;cgre9708
+without_wt,3 peaks,9000,n9000__cgre132__cgre1338__cgre9708,cgre132;cgre1338;cgre9708
+without_wt,3 peaks,1000,n1000__cgre132__cgre4111__cgre9708,cgre132;cgre4111;cgre9708
+without_wt,3 peaks,2500,n2500__cgre132__cgre4111__cgre9708,cgre132;cgre4111;cgre9708
+without_wt,3 peaks,5000,n5000__cgre132__cgre4111__cgre9708,cgre132;cgre4111;cgre9708
+without_wt,3 peaks,7500,n7500__cgre132__cgre4111__cgre9708,cgre132;cgre4111;cgre9708
+without_wt,3 peaks,9000,n9000__cgre132__cgre4111__cgre9708,cgre132;cgre4111;cgre9708
+without_wt,3 peaks,1000,n1000__cgre1338__cgre4111__cgre9708,cgre1338;cgre4111;cgre9708
+without_wt,3 peaks,2500,n2500__cgre1338__cgre4111__cgre9708,cgre1338;cgre4111;cgre9708
+without_wt,3 peaks,5000,n5000__cgre1338__cgre4111__cgre9708,cgre1338;cgre4111;cgre9708
+without_wt,3 peaks,7500,n7500__cgre1338__cgre4111__cgre9708,cgre1338;cgre4111;cgre9708
+without_wt,3 peaks,9000,n9000__cgre1338__cgre4111__cgre9708,cgre1338;cgre4111;cgre9708
+without_wt,4 peaks,1000,n1000__cgre132__cgre1338__cgre4111__cgre9708,cgre132;cgre1338;cgre4111;cgre9708
+without_wt,4 peaks,2500,n2500__cgre132__cgre1338__cgre4111__cgre9708,cgre132;cgre1338;cgre4111;cgre9708
+without_wt,4 peaks,5000,n5000__cgre132__cgre1338__cgre4111__cgre9708,cgre132;cgre1338;cgre4111;cgre9708
+without_wt,4 peaks,7500,n7500__cgre132__cgre1338__cgre4111__cgre9708,cgre132;cgre1338;cgre4111;cgre9708
+without_wt,4 peaks,9000,n9000__cgre132__cgre1338__cgre4111__cgre9708,cgre132;cgre1338;cgre4111;cgre9708
+without_wt,4 peaks + Minis,1000,n1000__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+without_wt,4 peaks + Minis,2500,n2500__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+without_wt,4 peaks + Minis,5000,n5000__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+without_wt,4 peaks + Minis,7500,n7500__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+without_wt,4 peaks + Minis,9000,n9000__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+without_wt,Megamix,1000,n1000__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+without_wt,Megamix,2500,n2500__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+without_wt,Megamix,5000,n5000__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+without_wt,Megamix,7500,n7500__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+without_wt,Megamix,9000,n9000__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+with_wt,WT only,1000,n1000__cgreGFP,cgreGFP
+with_wt,WT only,2500,n2500__cgreGFP,cgreGFP
+with_wt,WT only,5000,n5000__cgreGFP,cgreGFP
+with_wt,WT only,7500,n7500__cgreGFP,cgreGFP
+with_wt,WT only,9000,n9000__cgreGFP,cgreGFP
+with_wt,WT + 1 peak,1000,n1000__cgreGFP__cgre132,cgreGFP;cgre132
+with_wt,WT + 1 peak,2500,n2500__cgreGFP__cgre132,cgreGFP;cgre132
+with_wt,WT + 1 peak,5000,n5000__cgreGFP__cgre132,cgreGFP;cgre132
+with_wt,WT + 1 peak,7500,n7500__cgreGFP__cgre132,cgreGFP;cgre132
+with_wt,WT + 1 peak,9000,n9000__cgreGFP__cgre132,cgreGFP;cgre132
+with_wt,WT + 1 peak,1000,n1000__cgreGFP__cgre1338,cgreGFP;cgre1338
+with_wt,WT + 1 peak,2500,n2500__cgreGFP__cgre1338,cgreGFP;cgre1338
+with_wt,WT + 1 peak,5000,n5000__cgreGFP__cgre1338,cgreGFP;cgre1338
+with_wt,WT + 1 peak,7500,n7500__cgreGFP__cgre1338,cgreGFP;cgre1338
+with_wt,WT + 1 peak,9000,n9000__cgreGFP__cgre1338,cgreGFP;cgre1338
+with_wt,WT + 1 peak,1000,n1000__cgreGFP__cgre4111,cgreGFP;cgre4111
+with_wt,WT + 1 peak,2500,n2500__cgreGFP__cgre4111,cgreGFP;cgre4111
+with_wt,WT + 1 peak,5000,n5000__cgreGFP__cgre4111,cgreGFP;cgre4111
+with_wt,WT + 1 peak,7500,n7500__cgreGFP__cgre4111,cgreGFP;cgre4111
+with_wt,WT + 1 peak,9000,n9000__cgreGFP__cgre4111,cgreGFP;cgre4111
+with_wt,WT + 1 peak,1000,n1000__cgreGFP__cgre9708,cgreGFP;cgre9708
+with_wt,WT + 1 peak,2500,n2500__cgreGFP__cgre9708,cgreGFP;cgre9708
+with_wt,WT + 1 peak,5000,n5000__cgreGFP__cgre9708,cgreGFP;cgre9708
+with_wt,WT + 1 peak,7500,n7500__cgreGFP__cgre9708,cgreGFP;cgre9708
+with_wt,WT + 1 peak,9000,n9000__cgreGFP__cgre9708,cgreGFP;cgre9708
+with_wt,WT + 2 peaks,1000,n1000__cgreGFP__cgre132__cgre1338,cgreGFP;cgre132;cgre1338
+with_wt,WT + 2 peaks,2500,n2500__cgreGFP__cgre132__cgre1338,cgreGFP;cgre132;cgre1338
+with_wt,WT + 2 peaks,5000,n5000__cgreGFP__cgre132__cgre1338,cgreGFP;cgre132;cgre1338
+with_wt,WT + 2 peaks,7500,n7500__cgreGFP__cgre132__cgre1338,cgreGFP;cgre132;cgre1338
+with_wt,WT + 2 peaks,9000,n9000__cgreGFP__cgre132__cgre1338,cgreGFP;cgre132;cgre1338
+with_wt,WT + 2 peaks,1000,n1000__cgreGFP__cgre132__cgre4111,cgreGFP;cgre132;cgre4111
+with_wt,WT + 2 peaks,2500,n2500__cgreGFP__cgre132__cgre4111,cgreGFP;cgre132;cgre4111
+with_wt,WT + 2 peaks,5000,n5000__cgreGFP__cgre132__cgre4111,cgreGFP;cgre132;cgre4111
+with_wt,WT + 2 peaks,7500,n7500__cgreGFP__cgre132__cgre4111,cgreGFP;cgre132;cgre4111
+with_wt,WT + 2 peaks,9000,n9000__cgreGFP__cgre132__cgre4111,cgreGFP;cgre132;cgre4111
+with_wt,WT + 2 peaks,1000,n1000__cgreGFP__cgre132__cgre9708,cgreGFP;cgre132;cgre9708
+with_wt,WT + 2 peaks,2500,n2500__cgreGFP__cgre132__cgre9708,cgreGFP;cgre132;cgre9708
+with_wt,WT + 2 peaks,5000,n5000__cgreGFP__cgre132__cgre9708,cgreGFP;cgre132;cgre9708
+with_wt,WT + 2 peaks,7500,n7500__cgreGFP__cgre132__cgre9708,cgreGFP;cgre132;cgre9708
+with_wt,WT + 2 peaks,9000,n9000__cgreGFP__cgre132__cgre9708,cgreGFP;cgre132;cgre9708
+with_wt,WT + 2 peaks,1000,n1000__cgreGFP__cgre1338__cgre4111,cgreGFP;cgre1338;cgre4111
+with_wt,WT + 2 peaks,2500,n2500__cgreGFP__cgre1338__cgre4111,cgreGFP;cgre1338;cgre4111
+with_wt,WT + 2 peaks,5000,n5000__cgreGFP__cgre1338__cgre4111,cgreGFP;cgre1338;cgre4111
+with_wt,WT + 2 peaks,7500,n7500__cgreGFP__cgre1338__cgre4111,cgreGFP;cgre1338;cgre4111
+with_wt,WT + 2 peaks,9000,n9000__cgreGFP__cgre1338__cgre4111,cgreGFP;cgre1338;cgre4111
+with_wt,WT + 2 peaks,1000,n1000__cgreGFP__cgre1338__cgre9708,cgreGFP;cgre1338;cgre9708
+with_wt,WT + 2 peaks,2500,n2500__cgreGFP__cgre1338__cgre9708,cgreGFP;cgre1338;cgre9708
+with_wt,WT + 2 peaks,5000,n5000__cgreGFP__cgre1338__cgre9708,cgreGFP;cgre1338;cgre9708
+with_wt,WT + 2 peaks,7500,n7500__cgreGFP__cgre1338__cgre9708,cgreGFP;cgre1338;cgre9708
+with_wt,WT + 2 peaks,9000,n9000__cgreGFP__cgre1338__cgre9708,cgreGFP;cgre1338;cgre9708
+with_wt,WT + 2 peaks,1000,n1000__cgreGFP__cgre4111__cgre9708,cgreGFP;cgre4111;cgre9708
+with_wt,WT + 2 peaks,2500,n2500__cgreGFP__cgre4111__cgre9708,cgreGFP;cgre4111;cgre9708
+with_wt,WT + 2 peaks,5000,n5000__cgreGFP__cgre4111__cgre9708,cgreGFP;cgre4111;cgre9708
+with_wt,WT + 2 peaks,7500,n7500__cgreGFP__cgre4111__cgre9708,cgreGFP;cgre4111;cgre9708
+with_wt,WT + 2 peaks,9000,n9000__cgreGFP__cgre4111__cgre9708,cgreGFP;cgre4111;cgre9708
+with_wt,WT + 3 peaks,1000,n1000__cgreGFP__cgre132__cgre1338__cgre4111,cgreGFP;cgre132;cgre1338;cgre4111
+with_wt,WT + 3 peaks,2500,n2500__cgreGFP__cgre132__cgre1338__cgre4111,cgreGFP;cgre132;cgre1338;cgre4111
+with_wt,WT + 3 peaks,5000,n5000__cgreGFP__cgre132__cgre1338__cgre4111,cgreGFP;cgre132;cgre1338;cgre4111
+with_wt,WT + 3 peaks,7500,n7500__cgreGFP__cgre132__cgre1338__cgre4111,cgreGFP;cgre132;cgre1338;cgre4111
+with_wt,WT + 3 peaks,9000,n9000__cgreGFP__cgre132__cgre1338__cgre4111,cgreGFP;cgre132;cgre1338;cgre4111
+with_wt,WT + 3 peaks,1000,n1000__cgreGFP__cgre132__cgre1338__cgre9708,cgreGFP;cgre132;cgre1338;cgre9708
+with_wt,WT + 3 peaks,2500,n2500__cgreGFP__cgre132__cgre1338__cgre9708,cgreGFP;cgre132;cgre1338;cgre9708
+with_wt,WT + 3 peaks,5000,n5000__cgreGFP__cgre132__cgre1338__cgre9708,cgreGFP;cgre132;cgre1338;cgre9708
+with_wt,WT + 3 peaks,7500,n7500__cgreGFP__cgre132__cgre1338__cgre9708,cgreGFP;cgre132;cgre1338;cgre9708
+with_wt,WT + 3 peaks,9000,n9000__cgreGFP__cgre132__cgre1338__cgre9708,cgreGFP;cgre132;cgre1338;cgre9708
+with_wt,WT + 3 peaks,1000,n1000__cgreGFP__cgre132__cgre4111__cgre9708,cgreGFP;cgre132;cgre4111;cgre9708
+with_wt,WT + 3 peaks,2500,n2500__cgreGFP__cgre132__cgre4111__cgre9708,cgreGFP;cgre132;cgre4111;cgre9708
+with_wt,WT + 3 peaks,5000,n5000__cgreGFP__cgre132__cgre4111__cgre9708,cgreGFP;cgre132;cgre4111;cgre9708
+with_wt,WT + 3 peaks,7500,n7500__cgreGFP__cgre132__cgre4111__cgre9708,cgreGFP;cgre132;cgre4111;cgre9708
+with_wt,WT + 3 peaks,9000,n9000__cgreGFP__cgre132__cgre4111__cgre9708,cgreGFP;cgre132;cgre4111;cgre9708
+with_wt,WT + 3 peaks,1000,n1000__cgreGFP__cgre1338__cgre4111__cgre9708,cgreGFP;cgre1338;cgre4111;cgre9708
+with_wt,WT + 3 peaks,2500,n2500__cgreGFP__cgre1338__cgre4111__cgre9708,cgreGFP;cgre1338;cgre4111;cgre9708
+with_wt,WT + 3 peaks,5000,n5000__cgreGFP__cgre1338__cgre4111__cgre9708,cgreGFP;cgre1338;cgre4111;cgre9708
+with_wt,WT + 3 peaks,7500,n7500__cgreGFP__cgre1338__cgre4111__cgre9708,cgreGFP;cgre1338;cgre4111;cgre9708
+with_wt,WT + 3 peaks,9000,n9000__cgreGFP__cgre1338__cgre4111__cgre9708,cgreGFP;cgre1338;cgre4111;cgre9708
+with_wt,WT + 4 peaks,1000,n1000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708
+with_wt,WT + 4 peaks,2500,n2500__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708
+with_wt,WT + 4 peaks,5000,n5000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708
+with_wt,WT + 4 peaks,7500,n7500__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708
+with_wt,WT + 4 peaks,9000,n9000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708
+with_wt,WT + 4 peaks + Minis,1000,n1000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+with_wt,WT + 4 peaks + Minis,2500,n2500__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+with_wt,WT + 4 peaks + Minis,5000,n5000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+with_wt,WT + 4 peaks + Minis,7500,n7500__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+with_wt,WT + 4 peaks + Minis,9000,n9000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985
+with_wt,WT + Megamix,1000,n1000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+with_wt,WT + Megamix,2500,n2500__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+with_wt,WT + Megamix,5000,n5000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+with_wt,WT + Megamix,7500,n7500__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots
+with_wt,WT + Megamix,9000,n9000__cgreGFP__cgre132__cgre1338__cgre4111__cgre9708__cgre13__cgre567__cgre575__cgre3224__cgre1414__cgre626__cgre2880__cgre900x__cgre121__cgre83__cgre985__cgre_black_dots,cgreGFP;cgre132;cgre1338;cgre4111;cgre9708;cgre13;cgre567;cgre575;cgre3224;cgre1414;cgre626;cgre2880;cgre900x;cgre121;cgre83;cgre985;cgre_black_dots

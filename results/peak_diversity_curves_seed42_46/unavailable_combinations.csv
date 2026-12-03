@@ -1,0 +1,9 @@
+family,line,n_train,sources,available_train,reason
+without_wt,2 peaks,9000,cgre132;cgre1338,7920,insufficient_unique_training_records
+without_wt,2 peaks,7500,cgre132;cgre4111,7488,insufficient_unique_training_records
+without_wt,2 peaks,9000,cgre132;cgre4111,7488,insufficient_unique_training_records
+without_wt,2 peaks,7500,cgre132;cgre9708,5068,insufficient_unique_training_records
+without_wt,2 peaks,9000,cgre132;cgre9708,5068,insufficient_unique_training_records
+without_wt,2 peaks,9000,cgre1338;cgre9708,7868,insufficient_unique_training_records
+without_wt,2 peaks,7500,cgre4111;cgre9708,7436,insufficient_unique_training_records
+without_wt,2 peaks,9000,cgre4111;cgre9708,7436,insufficient_unique_training_records

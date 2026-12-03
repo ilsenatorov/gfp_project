@@ -1,0 +1,12 @@
+universe = vanilla
+initialdir = /nethome/akolchina/gfp_project
+executable = /nethome/akolchina/miniconda3/envs/combi/bin/python
+arguments = -m scripts.peak_diversity_curves finalize --directory $(directory)
+should_transfer_files = NO
+request_cpus = 1
+request_memory = 8GB
+request_disk = 2GB
+output = $(directory)/condor/finalize.$(ClusterId).out
+error = $(directory)/condor/finalize.$(ClusterId).err
+log = $(directory)/condor/finalize.$(ClusterId).log
+queue

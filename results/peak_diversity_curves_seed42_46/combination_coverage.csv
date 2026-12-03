@@ -1,0 +1,66 @@
+family,line,n_train,n_combinations,n_requested
+without_wt,WT only,1000,1,1
+without_wt,WT only,2500,1,1
+without_wt,WT only,5000,1,1
+without_wt,WT only,7500,1,1
+without_wt,WT only,9000,1,1
+without_wt,2 peaks,1000,6,6
+without_wt,2 peaks,2500,6,6
+without_wt,2 peaks,5000,6,6
+without_wt,2 peaks,7500,3,6
+without_wt,2 peaks,9000,1,6
+without_wt,3 peaks,1000,4,4
+without_wt,3 peaks,2500,4,4
+without_wt,3 peaks,5000,4,4
+without_wt,3 peaks,7500,4,4
+without_wt,3 peaks,9000,4,4
+without_wt,4 peaks,1000,1,1
+without_wt,4 peaks,2500,1,1
+without_wt,4 peaks,5000,1,1
+without_wt,4 peaks,7500,1,1
+without_wt,4 peaks,9000,1,1
+without_wt,4 peaks + Minis,1000,1,1
+without_wt,4 peaks + Minis,2500,1,1
+without_wt,4 peaks + Minis,5000,1,1
+without_wt,4 peaks + Minis,7500,1,1
+without_wt,4 peaks + Minis,9000,1,1
+without_wt,Megamix,1000,1,1
+without_wt,Megamix,2500,1,1
+without_wt,Megamix,5000,1,1
+without_wt,Megamix,7500,1,1
+without_wt,Megamix,9000,1,1
+with_wt,WT only,1000,1,1
+with_wt,WT only,2500,1,1
+with_wt,WT only,5000,1,1
+with_wt,WT only,7500,1,1
+with_wt,WT only,9000,1,1
+with_wt,WT + 1 peak,1000,4,4
+with_wt,WT + 1 peak,2500,4,4
+with_wt,WT + 1 peak,5000,4,4
+with_wt,WT + 1 peak,7500,4,4
+with_wt,WT + 1 peak,9000,4,4
+with_wt,WT + 2 peaks,1000,6,6
+with_wt,WT + 2 peaks,2500,6,6
+with_wt,WT + 2 peaks,5000,6,6
+with_wt,WT + 2 peaks,7500,6,6
+with_wt,WT + 2 peaks,9000,6,6
+with_wt,WT + 3 peaks,1000,4,4
+with_wt,WT + 3 peaks,2500,4,4
+with_wt,WT + 3 peaks,5000,4,4
+with_wt,WT + 3 peaks,7500,4,4
+with_wt,WT + 3 peaks,9000,4,4
+with_wt,WT + 4 peaks,1000,1,1
+with_wt,WT + 4 peaks,2500,1,1
+with_wt,WT + 4 peaks,5000,1,1
+with_wt,WT + 4 peaks,7500,1,1
+with_wt,WT + 4 peaks,9000,1,1
+with_wt,WT + 4 peaks + Minis,1000,1,1
+with_wt,WT + 4 peaks + Minis,2500,1,1
+with_wt,WT + 4 peaks + Minis,5000,1,1
+with_wt,WT + 4 peaks + Minis,7500,1,1
+with_wt,WT + 4 peaks + Minis,9000,1,1
+with_wt,WT + Megamix,1000,1,1
+with_wt,WT + Megamix,2500,1,1
+with_wt,WT + Megamix,5000,1,1
+with_wt,WT + Megamix,7500,1,1
+with_wt,WT + Megamix,9000,1,1

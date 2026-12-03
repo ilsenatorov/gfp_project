@@ -358,3 +358,5 @@ matches the test-mean predictor, and negative values indicate worse squared erro
 - [Smarter source sampling for artificial peaks](../results/peak_smart_sampling_seed42_46/REPORT.md): nearest target WT versus nearest known target sequence; with/without natural cgre, black dots included; 5k/10k/15k/maximum budgets.
 
 - [Equal-budget MLP combination matrices](../results/peak_combination_matrix_seed42_46/REPORT.md): all five landscape tests; singles+/pairs+/triples+ at 2,508/5,068/9,996 training records; Minis and black-dot mixture rows included.
+
+- [MLP training size versus source diversity](../results/peak_diversity_curves_seed42_46/REPORT.md): 1k/2.5k/5k/7.5k/9k; all artificial combinations with/without WT, Minis and black-dot mixtures; five seeds and all five tests.
