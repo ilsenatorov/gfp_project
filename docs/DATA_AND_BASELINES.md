@@ -438,7 +438,7 @@ This audit does not require invoking DataSail or installing another package.
 ## Data sources and target definitions
 
 > **Dataset-version note (2 December 2026):** the expanded amino-acid table
-> [`240228_aadata_new-cgres-err1.csv`](../data/processed/aa/cgre_peaks_and_minis_clean.csv)
+> [`240228_aadata_new-cgres-err1.csv`](../data/processed/aa/240228_aadata_new-cgres-err1.csv)
 > is the selected source for new artificial-peak and Minis analyses. The table
 > below documents `baseline_v1`, which remains frozen so every existing model
 > report is reproducible. Existing numerical results have not been relabelled;
@@ -447,7 +447,7 @@ This audit does not require invoking DataSail or installing another package.
 
 | Landscape | Source | Target before any model fitting |
 |---|---|---|
-| amacGFP, ppluGFP | `data/processed/aa/amac_pplu_wt_control_rescaled.csv` | `log10(scaled_WTctrl_fit)` |
+| amacGFP, ppluGFP | `data/processed/aa/amac_pplu__aadata_rescaled_by_WTctrls.csv` | `log10(scaled_WTctrl_fit)` |
 | cgreGFP | `data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv` | `log10(replicates_mean_brightness)` |
 | avGFP | `data/raw/aa/avGFP__rf_aminoacid_genotypes_to_brightness.csv` | `log_brightness`, already logged |
 | Artificial peaks: cgre132, cgre1338, cgre4111, cgre9708 | Corresponding `data/raw/nt/240228__ntdata_<gene>_c075-genotypes__err1__cgreWTgates.csv` | `log10(brightness)` after protein-genotype aggregation |

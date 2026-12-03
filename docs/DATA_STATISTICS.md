@@ -43,7 +43,7 @@ Identity compares WT/reference sequences, not all measured mutants. It uses glob
 
 Natural cgreGFP contains 24,516 retained amino-acid sequences. The four large
 artificial peaks and Minis use `log_brightness` directly from the selected
-`data/processed/aa/cgre_peaks_and_minis_clean.csv`: cgre132
+`data/processed/aa/240228_aadata_new-cgres-err1.csv`: cgre132
 4,267; cgre1338 8,934; cgre4111 8,214; cgre9708 4,180; pooled Minis 4,725.
 One duplicated cgre83 genotype with an identical target is counted once. Every
 row satisfies `log_brightness = log10(brightness)`. No additional aggregation,

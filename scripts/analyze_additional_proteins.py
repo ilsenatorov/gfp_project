@@ -13,10 +13,10 @@ from prepare_data import reconstruct
 
 
 ROOT = Path(__file__).resolve().parents[1]
-INPUT = ROOT / "data/processed/aa/black_dots_wt_control_rescaled.csv"
-COMPANION = ROOT / "data/processed/aa/black_dots_wt_control_rescaled.csv"
+INPUT = ROOT / "data/processed/aa/predictions.csv"
+COMPANION = ROOT / "data/processed/aa/predictions.csv"
 BASELINE = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
-PEAKS = ROOT / "data/processed/aa/cgre_peaks_and_minis_clean.csv"
+PEAKS = ROOT / "data/processed/aa/240228_aadata_new-cgres-err1.csv"
 FASTA = ROOT / "data/raw/aa/references/protein_seqs.fa"
 OUT = ROOT / "results/additional_proteins_audit"
 GENE_MAP = {"amac": "amacGFP", "pplu": "ppluGFP", "cgre": "cgreGFP"}

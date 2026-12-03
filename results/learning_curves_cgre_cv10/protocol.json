@@ -1,5 +1,5 @@
 {
-  "data_file": "/nethome/akolchina/gfp_project/data/processed/baseline_v1/sequences.csv",
+  "data_file": "/nethome/akolchina/gfp_project/data/processed/aa/baseline_v1/sequences.csv",
   "dataset_sha256": "1add5e456287d39909954b2af9bbda3e2cd83ff9476e1b5c9a7804cd60cd980a",
   "source_hashes": {
     "scripts/learning_curves/common.py": "738de2faef9573a4f6d356790b7beb9e1af8d1b94cf2eeda23398ee8764892c5",

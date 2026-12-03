@@ -17,7 +17,7 @@ from sklearn.model_selection import train_test_split
 
 ROOT = Path(__file__).resolve().parents[1]
 COMBINED = 'data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv'
-RESCALED = 'data/processed/aa/amac_pplu_wt_control_rescaled.csv'
+RESCALED = 'data/processed/aa/amac_pplu__aadata_rescaled_by_WTctrls.csv'
 AVGFP = 'data/raw/aa/avGFP__rf_aminoacid_genotypes_to_brightness.csv'
 FASTA = 'data/raw/aa/references/protein_seqs.fa'
 PEAKS = ('cgre132', 'cgre1338', 'cgre4111', 'cgre9708')

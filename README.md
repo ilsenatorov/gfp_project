@@ -104,11 +104,11 @@ for the historical preparation method, and the [data guide](data/README.md) for
 the currently approved inputs.
 
 For new artificial-peak and Minis work, use the selected expanded
-[`cgre_peaks_and_minis_clean.csv`](data/processed/aa/cgre_peaks_and_minis_clean.csv)
+[`240228_aadata_new-cgres-err1.csv`](data/processed/aa/240228_aadata_new-cgres-err1.csv)
 and its supplied `log_brightness`. For amac/pplu use
-[`amac_pplu_wt_control_rescaled.csv`](data/processed/aa/amac_pplu_wt_control_rescaled.csv):
+[`amac_pplu__aadata_rescaled_by_WTctrls.csv`](data/processed/aa/amac_pplu__aadata_rescaled_by_WTctrls.csv):
 `scaled_WTctrl_fit__log10`; for black dots use
-[`black_dots_wt_control_rescaled.csv`](data/processed/aa/black_dots_wt_control_rescaled.csv):
+[`predictions.csv`](data/processed/aa/predictions.csv):
 `rescaled`.
 Existing result folders remain tied to their recorded `baseline_v1` input and
 must be rerun before being described as results from this expanded source.

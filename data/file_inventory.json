@@ -224,7 +224,7 @@
     },
     {
       "old_path": "data/raw/amac_pplu__aadata_rescaled_by_WTctrls.csv",
-      "path": "data/processed/aa/amac_pplu_wt_control_rescaled.csv",
+      "path": "data/processed/aa/amac_pplu__aadata_rescaled_by_WTctrls.csv",
       "description": "Preferred amacGFP/ppluGFP measurements rescaled to cgreGFP WT controls.",
       "source": "Louisa Gonzalez Somermeyer, collaborator-provided WT-control calibration of published measurements.",
       "target": "scaled_WTctrl_fit__log10 (already log10); scaled_WTctrl_fit is linear.",
@@ -245,7 +245,7 @@
     },
     {
       "old_path": "data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv",
-      "path": "data/processed/aa/cgre_peaks_and_minis_clean.csv",
+      "path": "data/processed/aa/240228_aadata_new-cgres-err1.csv",
       "description": "Selected cleaned AA table: 4 large artificial peaks + 11 Minis; 30,321 rows, 30,320 unique genotypes.",
       "source": "Collaborator-supplied 240228 AA processing of corresponding peak/Minis NT data; exact processing notebook unconfirmed.",
       "target": "log_brightness, used as supplied; deduplicate the identical cgre83 P4T:E5G row. Do not mix with older tables.",
@@ -295,7 +295,7 @@
     },
     {
       "old_path": "data/processed/additional_proteins/predictions.csv",
-      "path": "data/processed/aa/black_dots_wt_control_rescaled.csv",
+      "path": "data/processed/aa/predictions.csv",
       "description": "264 designed variants: 60 amac, 96 cgre, 108 pplu; experimental calibration plus prediction columns.",
       "source": "Original eLife black dots \u2192 lgs12_predictions_testing notebook microscope-to-FACS calibration \u2192 Louisa WT-control rescaling (collaborator account).",
       "target": "rescaled is experimental fitness on the supplied log-fluorescence scale; do not log again or use model predictions as labels.",

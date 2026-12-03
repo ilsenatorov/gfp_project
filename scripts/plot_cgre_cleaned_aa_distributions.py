@@ -23,9 +23,7 @@ from scipy.stats import gaussian_kde
 ROOT = Path(__file__).resolve().parents[1]
 NATURAL = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
 NATURAL_RAW = ROOT / "data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv"
-EXPANDED = ROOT / "data/processed/aa/cgre_peaks_and_minis_clean.csv"
-LEGACY_PEAKS = ROOT / "data/raw/231118_aadata__cgre132-1338-9708-4111_clean.csv"
-LEGACY_MINIS = ROOT / "data/raw/231118_aadata__cgre12minis_clean.csv"
+EXPANDED = ROOT / "data/processed/aa/240228_aadata_new-cgres-err1.csv"
 
 ORDER = ["cgreGFP", "cgre132", "cgre1338", "cgre4111", "cgre9708", "Minis"]
 PEAK_NAMES = {"cgre132", "cgre1338", "cgre4111", "cgre9708"}
@@ -213,7 +211,7 @@ def main(source="expanded"):
             source_text = f"""# cgreGFP fluorescence distributions from expanded 240228 AA data
 
 The artificial landscapes use `log_brightness` directly from
-`data/processed/aa/cgre_peaks_and_minis_clean.csv`. After
+`data/processed/aa/240228_aadata_new-cgres-err1.csv`. After
 removing one exact duplicate genotype, the displayed counts are cgre132
 {counts['cgre132']:,}, cgre1338 {counts['cgre1338']:,}, cgre4111
 {counts['cgre4111']:,}, cgre9708 {counts['cgre9708']:,}, and pooled Minis
@@ -229,13 +227,12 @@ rerun before their numerical results can be described as using this source.
         else:
             source_text = """# Archived cgreGFP distributions from legacy cleaned AA data
 
-This reproduces the earlier figures from the two `231118_*_clean.csv` files.
-The expanded 240228 AA table is now the selected source for new analyses.
+The expanded 240228 AA table is the selected source for new analyses.
 """
         handle.write(source_text)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", choices=["expanded", "legacy"], default="expanded")
+    parser.add_argument("--source", choices=["expanded"], default="expanded")
     main(parser.parse_args().source)

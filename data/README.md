@@ -16,9 +16,9 @@
 | Dataset | Approved input | Fitness target |
 |---|---|---|
 | Natural cgreGFP | [Original AA table](raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv), filter `gene == cgreGFP` | `log10(replicates_mean_brightness)` |
-| amacGFP and ppluGFP | [WT-control-rescaled table](processed/aa/amac_pplu_wt_control_rescaled.csv) | `scaled_WTctrl_fit__log10` |
-| Four artificial cgre peaks + 11 Minis | [Cleaned AA table](processed/aa/cgre_peaks_and_minis_clean.csv) (original: `240228_aadata_new-cgres-err1.csv`) | `log_brightness` |
-| Designed black-dot panel | [WT-control-rescaled panel](processed/aa/black_dots_wt_control_rescaled.csv) | `rescaled` |
+| amacGFP and ppluGFP | [WT-control-rescaled table](processed/aa/amac_pplu__aadata_rescaled_by_WTctrls.csv) | `scaled_WTctrl_fit__log10` |
+| Four artificial cgre peaks + 11 Minis | [Cleaned AA table](processed/aa/240228_aadata_new-cgres-err1.csv) (original: `240228_aadata_new-cgres-err1.csv`) | `log_brightness` |
+| Designed black-dot panel | [WT-control-rescaled panel](processed/aa/predictions.csv) | `rescaled` |
 | avGFP (historical assay) | [Original AA table](raw/aa/avGFP__rf_aminoacid_genotypes_to_brightness.csv) | `log_brightness`; cross-protein calibration unresolved |
 
 The artificial peaks are `cgre132`, `cgre1338`, `cgre4111`, `cgre9708`. The 11 Minis are `cgre13`, `cgre83`, `cgre121`, `cgre567`, `cgre575`, `cgre626`, `cgre985`, `cgre1414`, `cgre2880`, `cgre3224`, `cgre900x`. The historical name “12minis” does not imply 12 usable Mini landscapes.
@@ -35,7 +35,6 @@ Use the 264-construct panel as a separate external challenge set initially. Exis
 
 **Artificial peaks and Minis:** use the supplied cleaned AA `log_brightness` directly. The corresponding NT files are retained for provenance; do not substitute a newly computed NT weighted mean for the selected AA labels. The exact AA processing/calibration notebook still needs confirmation.
 
-**Older 231118 tables:** legacy, more strictly filtered subsets of the same measurements. They are not WT-control-rescaled: they contain `log_brightness` only. They have 19,864 peak rows and 3,840 Minis rows, with the same practical value range as the selected table. They overlap the selected table by about 96% of peak rows and 81% of Minis rows (gene + AA genotype); current experiments use the 240228-derived table.
 
 ## File-by-file inventory
 
@@ -53,12 +52,10 @@ Every dataset/reference file currently present is listed below. SHA-256 checksum
 | [raw/nt/240228__ntdata_cgre9708_c075-genotypes__err1__cgreWTgates.csv](raw/nt/240228__ntdata_cgre9708_c075-genotypes__err1__cgreWTgates.csv) | Original supplied nucleotide-level table for cgre9708; includes measurement/gate information. | Project/collaborator supplied; exact producer and preprocessing notebook not yet recorded. |
 | [raw/nt/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv](raw/nt/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv) | Original supplied nucleotide-level table for cgre12minis; includes measurement/gate information. | Project/collaborator supplied; exact producer and preprocessing notebook not yet recorded. |
 | [raw/aa/references/protein_seqs.fa](raw/aa/references/protein_seqs.fa) | Protein reference sequences used to reconstruct native AA genotypes; reference data, not fitness measurements. | Existing project reference collection; exact compilation source not yet confirmed. |
-| [processed/aa/amac_pplu_wt_control_rescaled.csv](processed/aa/amac_pplu_wt_control_rescaled.csv) | Preferred amacGFP/ppluGFP measurements rescaled to cgreGFP WT controls. | Louisa Gonzalez Somermeyer, collaborator-provided WT-control calibration of published measurements. |
-| [processed/aa/cgre_peaks_and_minis_clean.csv](processed/aa/cgre_peaks_and_minis_clean.csv) | Selected cleaned AA table: 4 large artificial peaks + 11 Minis; 30,321 rows, 30,320 unique genotypes. | Collaborator-supplied 240228 AA processing of corresponding peak/Minis NT data; exact processing notebook unconfirmed. |
-| [processed/aa/231118_aadata__cgre132-1338-9708-4111_clean.csv](processed/aa/231118_aadata__cgre132-1338-9708-4111_clean.csv) | Legacy cleaned AA subset of four large peaks; 19,864 rows. | Supplied 231118 table; unchanged. |
-| [processed/aa/231118_aadata__cgre12minis_clean.csv](processed/aa/231118_aadata__cgre12minis_clean.csv) | Legacy cleaned AA subset of Minis; 3,840 rows including WT-control rows. | Supplied 231118 table; unchanged. |
+| [processed/aa/amac_pplu__aadata_rescaled_by_WTctrls.csv](processed/aa/amac_pplu__aadata_rescaled_by_WTctrls.csv) | Preferred amacGFP/ppluGFP measurements rescaled to cgreGFP WT controls. | Louisa Gonzalez Somermeyer, collaborator-provided WT-control calibration of published measurements. |
+| [processed/aa/240228_aadata_new-cgres-err1.csv](processed/aa/240228_aadata_new-cgres-err1.csv) | Selected cleaned AA table: 4 large artificial peaks + 11 Minis; 30,321 rows, 30,320 unique genotypes. | Collaborator-supplied 240228 AA processing of corresponding peak/Minis NT data; exact processing notebook unconfirmed. |
 | [raw/aa/elife-75842-data8-v3_black_dots.csv](raw/aa/elife-75842-data8-v3_black_dots.csv) | Original designed-variant microscopy panel (264 constructs); contains AA and ancillary coding-NT columns. | eLife 75842, source data 8 v3; provenance confirmed by Anastasia. |
-| [processed/aa/black_dots_wt_control_rescaled.csv](processed/aa/black_dots_wt_control_rescaled.csv) | 264 designed variants: 60 amac, 96 cgre, 108 pplu; experimental calibration plus prediction columns. | Original eLife black dots → lgs12_predictions_testing notebook microscope-to-FACS calibration → Louisa WT-control rescaling (collaborator account). |
+| [processed/aa/predictions.csv](processed/aa/predictions.csv) | 264 designed variants: 60 amac, 96 cgre, 108 pplu; experimental calibration plus prediction columns. | Original eLife black dots → lgs12_predictions_testing notebook microscope-to-FACS calibration → Louisa WT-control rescaling (collaborator account). |
 | [processed/aa/baseline_v1/sequences.csv](processed/aa/baseline_v1/sequences.csv) | Historical model-ready AA sequences, targets and frozen splits; old NT-derived artificial targets. | Generated by scripts/prepare_data.py; frozen historical cache, not regenerated during cleanup. |
 | [processed/aa/baseline_v1/exclusions.csv](processed/aa/baseline_v1/exclusions.csv) | Historical rejected records and exclusion reasons. | Generated by scripts/prepare_data.py; frozen historical cache, not regenerated during cleanup. |
 | [processed/aa/baseline_v1/manifest.json](processed/aa/baseline_v1/manifest.json) | Historical input/output hashes, software versions and split metadata. | Generated by scripts/prepare_data.py; frozen historical cache, not regenerated during cleanup. |
@@ -69,7 +66,6 @@ Every dataset/reference file currently present is listed below. SHA-256 checksum
 
 The former top-level aliases and compatibility folders have been removed. Every retained dataset now has one canonical path under `raw/aa`, `raw/nt`, or `processed/aa`; new code should use those paths directly. Historical result reports may mention the former names as migration provenance, but they do not represent additional datasets.
 
-The 17 epistasis tables were removed from the repository dataset collection at Anastasia’s request and preserved under `/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/`. Older `231118_*_clean.csv` tables were already absent by migration time and were not restored. These tables are not recommended inputs.
 
 Some files were already locally deleted before this cleanup; they were not recovered or silently substituted. Their names are recorded in the inventory. The only recreated missing paths are compatibility aliases for the approved amac/pplu rescaled table.
 
