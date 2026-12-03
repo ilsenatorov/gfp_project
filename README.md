@@ -11,6 +11,7 @@ live in the linked reports.
 - **[Classification + regression report](results/classification_regression_overview/REPORT.md)**
 
 - **[Artificial-peak transferability](results/peak_minis_transfer_selected_aa_seed42_46/REPORT.md)**
+- **[Smarter sampling for peak transfer](results/peak_smart_sampling_seed42_46/REPORT.md)** — sequence-distance selection, with/without natural cgre.
 
 - **[Source selection for artificial-peak transfer](results/peak_selection_transfer_seed42_46/REPORT.md)**
 
