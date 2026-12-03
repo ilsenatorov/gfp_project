@@ -23,7 +23,7 @@ def digest(path):
 def main():
     from transformers import AutoModel, AutoTokenizer
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--data', default='data/processed/baseline_v1/sequences.csv')
+    p.add_argument('--data', default='data/processed/aa/baseline_v1/sequences.csv')
     p.add_argument('--gene', default='cgreGFP')
     p.add_argument('--model', default='facebook/esm2_t30_150M_UR50D')
     p.add_argument('--revision', required=True, help='Immutable Hugging Face commit hash')

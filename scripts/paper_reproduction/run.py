@@ -163,7 +163,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--model',choices=MODELS,required=True)
     p.add_argument('--directory',type=Path,default=DEFAULT)
-    p.add_argument('--data',type=Path,default=Path('data/processed/baseline_v1/sequences.csv'))
+    p.add_argument('--data',type=Path,default=Path('data/processed/aa/baseline_v1/sequences.csv'))
     p.add_argument('--embeddings',type=Path,default=Path('esm_embeddings/cgreGFP_t30'))
     p.add_argument('--seed',type=int,default=42)
     p.add_argument('--epochs',type=int,default=50)

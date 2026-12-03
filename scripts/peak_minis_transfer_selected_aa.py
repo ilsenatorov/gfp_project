@@ -25,10 +25,10 @@ from scripts.prepare_data import read_fasta, reconstruct, split_indices
 RAW = Path('/data/users/akolchina/gfp_project/peak_minis_transfer_selected_aa_seed42_46')
 PUB = ROOT / 'results/peak_minis_transfer_selected_aa_seed42_46'
 RECORDS = RAW / 'records.csv'
-BASELINE = ROOT / 'data/processed/baseline_v1/sequences.csv'
-SELECTED_AA = ROOT / 'data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv'
-NATURAL_RAW = ROOT / 'data/raw/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv'
-FASTA = ROOT / 'data/raw/fasta_sequences/protein_seqs.fa'
+BASELINE = ROOT / 'data/processed/aa/baseline_v1/sequences.csv'
+SELECTED_AA = ROOT / 'data/processed/aa/cgre_peaks_and_minis_clean.csv'
+NATURAL_RAW = ROOT / 'data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv'
+FASTA = ROOT / 'data/raw/aa/references/protein_seqs.fa'
 PEAKS = ['cgre132', 'cgre1338', 'cgre4111', 'cgre9708']
 MINIS = ['cgre13', 'cgre567', 'cgre575', 'cgre3224', 'cgre1414', 'cgre626',
          'cgre2880', 'cgre900x', 'cgre121', 'cgre83', 'cgre985']

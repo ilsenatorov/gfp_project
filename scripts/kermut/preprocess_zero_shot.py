@@ -12,8 +12,8 @@ import torch
 
 from scripts.kermut.preprocess_embeddings import digest
 
-DATA = Path("data/processed/baseline_v1/sequences.csv")
-FASTA = Path("data/raw/fasta_sequences/protein_seqs.fa")
+DATA = Path("data/processed/aa/baseline_v1/sequences.csv")
+FASTA = Path("data/raw/aa/references/protein_seqs.fa")
 OUTPUT = Path("/data/users/akolchina/gfp_project_kermut/features/zero_shot")
 MODEL = "facebook/esm2_t33_650M_UR50D"
 REVISION = "08e4846e537177426273712802403f7ba8261b6c"

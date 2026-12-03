@@ -4,7 +4,7 @@ import itertools
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "data/processed/baseline_v1/sequences.csv"
+DATA = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
 DEFAULT = Path("/data/users/akolchina/gfp_project/ortholog_target_included_seed42_46_runs")
 PUBLISHED = ROOT / "results/ortholog_target_included_seed42_46"
 GENES = ["cgreGFP", "amacGFP", "ppluGFP", "avGFP"]

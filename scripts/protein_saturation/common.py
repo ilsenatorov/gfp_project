@@ -3,7 +3,7 @@ import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "data/processed/baseline_v1/sequences.csv"
+DATA = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
 RAW = Path("/data/users/akolchina/gfp_project/protein_train_size_saturation_seed42_46")
 PUBLISHED = ROOT / "results/protein_train_size_saturation_seed42_46"
 GENES = ("cgreGFP", "amacGFP", "ppluGFP", "avGFP")

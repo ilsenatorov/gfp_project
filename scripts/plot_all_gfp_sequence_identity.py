@@ -64,7 +64,7 @@ def heatmap(names, matrix, stem, title, figsize, annotation_size, tick_size):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    refs = {k: v.rstrip("*") for k, v in read_fasta(ROOT / "data/raw/fasta_sequences/protein_seqs.fa").items()}
+    refs = {k: v.rstrip("*") for k, v in read_fasta(ROOT / "data/raw/aa/references/protein_seqs.fa").items()}
     compact = NATURAL + LARGE
     full = compact + MINIS
     cm = calculate(compact, refs); fm = calculate(full, refs)

@@ -324,7 +324,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--model', choices=MODELS, required=True)
     parser.add_argument('--directory', type=Path, default=DEFAULT)
-    parser.add_argument('--data', type=Path, default=Path('data/processed/baseline_v1/sequences.csv'))
+    parser.add_argument('--data', type=Path, default=Path('data/processed/aa/baseline_v1/sequences.csv'))
     parser.add_argument('--embeddings', type=Path, default=Path('esm_embeddings/cgreGFP_t30'))
     parser.add_argument('--seed', type=int, default=42)
     parser.add_argument('--rounds', type=int, default=10)

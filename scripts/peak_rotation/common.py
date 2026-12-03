@@ -3,7 +3,7 @@ import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / 'data/processed/baseline_v1/sequences.csv'
+DATA = ROOT / 'data/processed/aa/baseline_v1/sequences.csv'
 DEFAULT = Path('/data/users/akolchina/gfp_project/artificial_peak_rotation_seed42_46_runs')
 PUBLISHED = ROOT / 'results/artificial_peak_holdout_seed42_46'
 PEAKS = ['cgre1338', 'cgre4111', 'cgre132', 'cgre9708']

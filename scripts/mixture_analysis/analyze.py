@@ -9,7 +9,7 @@ import numpy as np
 from scipy.stats import norm
 from sklearn.mixture import GaussianMixture
 
-DATA = Path("data/processed/baseline_v1/sequences.csv")
+DATA = Path("data/processed/aa/baseline_v1/sequences.csv")
 OUTPUT = Path("results/cgre_peak_mixture_analysis")
 GENES = ["cgreGFP", "cgre132", "cgre1338", "cgre4111", "cgre9708"]
 SEEDS = range(42, 47)

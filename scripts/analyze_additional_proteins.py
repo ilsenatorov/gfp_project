@@ -13,11 +13,11 @@ from prepare_data import reconstruct
 
 
 ROOT = Path(__file__).resolve().parents[1]
-INPUT = ROOT / "data/processed/additional_proteins/predictions.csv"
-COMPANION = ROOT / "data/processed/additional_proteins/cgre_black_dots.csv"
-BASELINE = ROOT / "data/processed/baseline_v1/sequences.csv"
-PEAKS = ROOT / "data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv"
-FASTA = ROOT / "data/raw/fasta_sequences/protein_seqs.fa"
+INPUT = ROOT / "data/processed/aa/black_dots_wt_control_rescaled.csv"
+COMPANION = ROOT / "data/processed/aa/black_dots_wt_control_rescaled.csv"
+BASELINE = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
+PEAKS = ROOT / "data/processed/aa/cgre_peaks_and_minis_clean.csv"
+FASTA = ROOT / "data/raw/aa/references/protein_seqs.fa"
 OUT = ROOT / "results/additional_proteins_audit"
 GENE_MAP = {"amac": "amacGFP", "pplu": "ppluGFP", "cgre": "cgreGFP"}
 COLORS = {"amac": "#CC79A7", "cgre": "#0072B2", "pplu": "#E69F00"}

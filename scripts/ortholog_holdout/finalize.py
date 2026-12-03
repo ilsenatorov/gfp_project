@@ -161,7 +161,7 @@ def main():
     protocol,per_run,summary,inputs=collect(args.directory); args.output.mkdir(parents=True,exist_ok=True)
     write_csv(args.output/'per_run_scores.csv',per_run); write_csv(args.output/'summary.csv',summary)
     references={name:sequence.rstrip('*') for name,sequence in
-                read_fasta(ROOT/'data/raw/fasta_sequences/protein_seqs.fa').items() if name in GENES}
+                read_fasta(ROOT/'data/raw/aa/references/protein_seqs.fa').items() if name in GENES}
     aligner=PairwiseAligner(mode='global',substitution_matrix=substitution_matrices.load('BLOSUM62'),
                             open_gap_score=-10.,extend_gap_score=-.5)
     def identity(first,second):

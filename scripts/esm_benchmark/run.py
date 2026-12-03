@@ -226,7 +226,7 @@ def run(a):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--data',default='data/processed/baseline_v1/sequences.csv')
+    p.add_argument('--data',default='data/processed/aa/baseline_v1/sequences.csv')
     p.add_argument('--embeddings',default='esm_embeddings/cgreGFP_t30')
     p.add_argument('--output',default='results/esm_cgreGFP')
     p.add_argument('--split',default='holdout',help='holdout or record_id,split CSV')

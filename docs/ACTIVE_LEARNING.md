@@ -31,7 +31,7 @@ Run commands from the repository root in the environment from
 [environment.yml](../environment.yml). Prepare the common sequence table once
 with `python scripts/prepare_data.py` if it does not already exist.
 
-1. `data/processed/baseline_v1/sequences.csv`: one row per variant. This runner uses
+1. `data/processed/aa/baseline_v1/sequences.csv`: one row per variant. This runner uses
    `record_id` (unique stable identifier), `gene` (`cgreGFP`), `sequence` (235 native
    amino-acid residues, canonical 20-letter alphabet, no stop token), and
    `target_log10` (already log10-transformed fluorescence). Do **not** log-transform

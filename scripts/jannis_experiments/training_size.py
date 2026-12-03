@@ -13,7 +13,7 @@ FRACTIONS = (.1, .2, .4, .6, .8)
 
 def main():
     p=argparse.ArgumentParser(); p.add_argument('--seed',type=int,required=True); p.add_argument('--device',default='cuda')
-    p.add_argument('--data',type=Path,default=Path('data/processed/baseline_v1/sequences.csv'))
+    p.add_argument('--data',type=Path,default=Path('data/processed/aa/baseline_v1/sequences.csv'))
     p.add_argument('--directory',type=Path,default=Path('results/experiment_2_training_size')); a=p.parse_args()
     rows=[r for r in read_csv(a.data) if r['gene']=='cgreGFP']; seq=[r['sequence'] for r in rows]
     tokens=encode_sequences(seq,len(seq[0])).numpy(); x=np.eye(20,dtype=np.float32)[tokens]

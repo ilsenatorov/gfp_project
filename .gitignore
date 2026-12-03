@@ -1,6 +1,6 @@
 esm_embeddings/
 __pycache__/
-data/processed/baseline_v1/
+data/processed/aa/baseline_v1/
 # Keep compact, publication-facing summaries and figures in Git. Model weights,
 # predictions, logs, split files, and per-run artifacts remain local.
 results/*
@@ -231,3 +231,6 @@ results/target_adaptation_complete_report/*
 
 !results/valley_mlp_cgre_seed42_46/
 !results/valley_mlp_cgre_seed42_46/**
+
+# Canonical data inputs are tracked under data/raw/{aa,nt} and data/processed/aa.
+# Large generated caches and scheduler logs remain ignored by their existing rules.

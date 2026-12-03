@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import rankdata
 
-DATA = Path("data/processed/baseline_v1/sequences.csv")
+DATA = Path("data/processed/aa/baseline_v1/sequences.csv")
 RESULTS = Path("results/amac_active_learning_seed42_44")
 RAW = Path("/data/users/akolchina/gfp_project/amac_active_learning_seed42_44")
 SEEDS = (42, 43, 44)

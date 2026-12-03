@@ -92,7 +92,7 @@ def run(a):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--data',default='data/processed/baseline_v1/sequences.csv')
+    p.add_argument('--data',default='data/processed/aa/baseline_v1/sequences.csv')
     p.add_argument('--output',default='results/jannis_ohe_cgreGFP')
     p.add_argument('--split',default='holdout')
     p.add_argument('--split-name',default='holdout')

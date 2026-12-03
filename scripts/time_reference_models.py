@@ -23,7 +23,7 @@ def main():
     destination=Path('results/esm_cgreGFP/reference_timing.json')
     if destination.exists():
         raise FileExistsError(destination)
-    data_path=Path('data/processed/baseline_v1/sequences.csv')
+    data_path=Path('data/processed/aa/baseline_v1/sequences.csv')
     data=load_data(data_path,'cgreGFP')
     x={s:sparse_one_hot(v[1].numpy()) for s,v in data.items()}
     y={s:np.array([float(r['target_log10']) for r in v[0]]) for s,v in data.items()}

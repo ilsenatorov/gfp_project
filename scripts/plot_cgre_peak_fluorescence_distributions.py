@@ -15,9 +15,9 @@ sys.path.insert(0, str(ROOT))
 from scripts.prepare_data import read_fasta, reconstruct, Excluded
 
 OUT = ROOT / "results/cgre_peak_fluorescence_distributions"
-DATA = ROOT / "data/processed/baseline_v1/sequences.csv"
-MINIS = ROOT / "data/raw/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv"
-NATURAL_RAW = ROOT / "data/raw/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv"
+DATA = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
+MINIS = ROOT / "data/raw/nt/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv"
+NATURAL_RAW = ROOT / "data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv"
 LANDSCAPES = ["cgreGFP", "cgre132", "cgre1338", "cgre4111", "cgre9708"]
 COLORS = {
     "cgreGFP": "#0072B2", "cgre132": "#E69F00", "cgre1338": "#CC79A7",
@@ -33,7 +33,7 @@ def canonical_values():
     return values
 
 def mini_values():
-    refs = read_fasta(ROOT / "data/raw/fasta_sequences/protein_seqs.fa")
+    refs = read_fasta(ROOT / "data/raw/aa/references/protein_seqs.fa")
     grouped = defaultdict(lambda: [[], []])
     with MINIS.open(newline="") as handle:
         for row in csv.DictReader(handle):
@@ -56,7 +56,7 @@ def wt_controls():
         natural_wt = next(float(r["replicates_mean_brightness"]) for r in csv.DictReader(handle)
                           if r["gene"] == "cgreGFP" and r["aa_genotype_native"] == "wt")
     sources = {
-        name: ROOT / f"data/raw/240228__ntdata_{name}_c075-genotypes__err1__cgreWTgates.csv"
+        name: ROOT / f"data/raw/nt/240228__ntdata_{name}_c075-genotypes__err1__cgreWTgates.csv"
         for name in LANDSCAPES if name != "cgreGFP"
     }
     sources["Minis"] = MINIS

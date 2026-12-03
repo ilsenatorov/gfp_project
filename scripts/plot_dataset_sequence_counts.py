@@ -9,9 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.prepare_data import read_fasta, reconstruct, Excluded
 
-DATA = ROOT / "data/processed/baseline_v1/sequences.csv"
-EXPANDED = ROOT / "data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv"
-FASTA = ROOT / "data/raw/fasta_sequences/protein_seqs.fa"
+DATA = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
+EXPANDED = ROOT / "data/processed/aa/cgre_peaks_and_minis_clean.csv"
+FASTA = ROOT / "data/raw/aa/references/protein_seqs.fa"
 OUT = ROOT / "results/dataset_sequence_counts"
 NATURAL = ["cgreGFP", "ppluGFP", "amacGFP", "avGFP"]
 PEAKS = ["cgre132", "cgre1338", "cgre4111", "cgre9708"]
@@ -117,7 +117,7 @@ def main():
         "![Sequence counts](sequence_counts.png)\n\n"
         "Natural-protein counts come from frozen `baseline_v1`. Artificial-peak and Minis "
         "counts come from the selected expanded AA table "
-        "`data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv`. "
+        "`data/processed/aa/cgre_peaks_and_minis_clean.csv`. "
         "The four large artificial peaks are shown separately; `Minis` pools the 11 smaller "
         "landscapes and deduplicates identical protein sequences. "
         f"The selected source contains {artificial_rows:,} valid source rows and "

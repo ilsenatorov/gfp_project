@@ -95,7 +95,7 @@ def main():
     assert len({r['sequence'] for r in all_rows})==len(all_rows), 'Cross-landscape sequence duplicate; group-split audit required'
     pools={(g,s):[r for r in all_rows if r['gene']==g and r['split']==s] for g in GENES for s in ['train','validation','test']}
     n_train=len(pools['cgreGFP','train']); n_val=len(pools['cgreGFP','validation'])
-    references={g:s.rstrip('*') for g,s in read_fasta(ROOT/'data/raw/fasta_sequences/protein_seqs.fa').items() if g in GENES}
+    references={g:s.rstrip('*') for g,s in read_fasta(ROOT/'data/raw/aa/references/protein_seqs.fa').items() if g in GENES}
     for r in all_rows:
         assert len(r['sequence'])==len(references[r['gene']])
     alignment=star_alignment(references)

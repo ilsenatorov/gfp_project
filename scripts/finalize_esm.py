@@ -56,7 +56,7 @@ def main():
     p.add_argument('--directory',type=Path,default=Path('results/esm_cgreGFP'))
     p.add_argument('--ohe-directory',type=Path,default=Path('results/jannis_ohe_cgreGFP'))
     a=p.parse_args(); root=a.directory
-    rows,holdout,manifest=load_data('data/processed/baseline_v1/sequences.csv',Path('esm_embeddings/cgreGFP_t30'),'holdout')
+    rows,holdout,manifest=load_data('data/processed/aa/baseline_v1/sequences.csv',Path('esm_embeddings/cgreGFP_t30'),'holdout')
     row_map={r['record_id']:r for r in rows}
     timing=json.loads((root/'reference_timing.json').read_text())['results']
     table=[]; input_reports={}
@@ -86,7 +86,7 @@ def main():
                 raise ValueError('Dataset mismatch')
             if name=='CNN_Jannis_OHE':
                 assert report['source_hashes']==ohe_source_hashes()
-                assert report['split_sha256']==digest('data/processed/baseline_v1/sequences.csv' if split_name=='holdout' else f'results/cv10_cgreGFP_seed42/splits/fold_{split_name}.csv')
+                assert report['split_sha256']==digest('data/processed/aa/baseline_v1/sequences.csv' if split_name=='holdout' else f'results/cv10_cgreGFP_seed42/splits/fold_{split_name}.csv')
                 assert report['predictions_sha256']==digest(out/'predictions.csv')
                 assert report['model_sha256']==digest(out/'model.pt')
                 assert report['epochs_override'] is None and report['seed']==42

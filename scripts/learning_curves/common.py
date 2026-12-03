@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT = ROOT/'results/learning_curves_cgre_cv10'
-DATA = ROOT/'data/processed/baseline_v1/sequences.csv'
+DATA = ROOT/'data/processed/aa/baseline_v1/sequences.csv'
 PEAKS = ['cgre132', 'cgre1338', 'cgre4111', 'cgre9708']
 SOURCES = ['natural', 'artificial']
 MODELS = ['aubin_1_10_1', 'mlp_small', 'mlp_deep', 'CNN_Jannis_OHE']

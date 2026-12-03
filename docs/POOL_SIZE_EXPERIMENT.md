@@ -45,7 +45,7 @@ python scripts/prepare_data.py
 ```
 
 The last command creates the ignored processed table
-`data/processed/baseline_v1/sequences.csv` from the versioned raw inputs.
+`data/processed/aa/baseline_v1/sequences.csv` from the versioned raw inputs.
 
 ## Recreate the 7,350-cgreGFP protocol
 

@@ -1,7 +1,7 @@
 {
   "created_utc": "2026-11-26T06:43:51.734704+00:00",
   "status": "preliminary exploratory benchmark",
-  "data": "/nethome/akolchina/gfp_project/data/processed/baseline_v1/sequences.csv",
+  "data": "/nethome/akolchina/gfp_project/data/processed/aa/baseline_v1/sequences.csv",
   "data_sha256": "1add5e456287d39909954b2af9bbda3e2cd83ff9476e1b5c9a7804cd60cd980a",
   "gene": "cgreGFP",
   "n_records": 24516,

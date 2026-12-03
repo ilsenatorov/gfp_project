@@ -23,7 +23,7 @@ versions and is the interpreter used by our Condor wrappers.
 
 ## 2. Use the prepared data and frozen splits
 
-The prepared table is `data/processed/baseline_v1/sequences.csv`.
+The prepared table is `data/processed/aa/baseline_v1/sequences.csv`.
 Each row contains the **record ID, full sequence, target_log10, and split**.
 Never shuffle the sequence column independently of the target column.
 

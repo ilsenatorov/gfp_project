@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 ROOT = Path("results/target_adaptation_seed42_46")
-DATA = Path("data/processed/baseline_v1/sequences.csv")
+DATA = Path("data/processed/aa/baseline_v1/sequences.csv")
 REFERENCE = Path("results/transfer_cgreGFP_seed42_51/subsets")
 
 

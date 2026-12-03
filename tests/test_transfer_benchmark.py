@@ -24,7 +24,7 @@ class TransferTests(unittest.TestCase):
         torch.set_num_threads(1);torch.manual_seed(42)
 
     def test_alignment_preserves_every_residue_and_mutation_position(self):
-        refs={g:s.rstrip('*') for g,s in read_fasta(ROOT/'data/raw/fasta_sequences/protein_seqs.fa').items() if g in GENES}
+        refs={g:s.rstrip('*') for g,s in read_fasta(ROOT/'data/raw/aa/references/protein_seqs.fa').items() if g in GENES}
         a=star_alignment(refs)
         for gene in GENES:
             self.assertEqual(a['aligned_wildtypes'][gene].replace('-',''),refs[gene])

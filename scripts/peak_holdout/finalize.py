@@ -209,7 +209,7 @@ def main():
     write_csv(args.output / 'summary.csv', summary)
     names=['cgreGFP','cgre132','cgre1338','cgre4111','cgre9708']
     references={name:sequence.rstrip('*') for name,sequence in
-                read_fasta(ROOT/'data/raw/fasta_sequences/protein_seqs.fa').items() if name in names}
+                read_fasta(ROOT/'data/raw/aa/references/protein_seqs.fa').items() if name in names}
     assert {len(sequence) for sequence in references.values()}=={235}
     write_csv(args.output/'sequence_identity_matrix.csv',[
         {'sequence':name,**{other:f'{100*sum(a==b for a,b in zip(references[name],references[other]))/235:.6f}'

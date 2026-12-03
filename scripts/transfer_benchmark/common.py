@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[2]
 DEFAULT=ROOT/'results/transfer_cgreGFP_seed42_46_runs'
-DATA=ROOT/'data/processed/baseline_v1/sequences.csv'
+DATA=ROOT/'data/processed/aa/baseline_v1/sequences.csv'
 PEAKS=['cgre132','cgre1338','cgre4111','cgre9708']
 NATURAL=['cgreGFP','amacGFP','ppluGFP']
 GENES=NATURAL+PEAKS

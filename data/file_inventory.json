@@ -1,0 +1,485 @@
+{
+  "files": [
+    {
+      "old_path": "data/raw/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv",
+      "path": "data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv",
+      "description": "Published amino-acid genotype/brightness table; unchanged source release.",
+      "source": "eLife 75842; Orthologous_GFP_Fitness_Peaks repository",
+      "target": "cgreGFP: log10(replicates_mean_brightness); amac/pplu: use processed WT-rescaled table instead.",
+      "status": "source",
+      "sha256": "41eb96cbaba255e64f4d229b20f6e53bf2e512ba0953bc032697e7b82c6f3ca8",
+      "bytes": 8069873,
+      "columns": [
+        "aa_genotype_pseudo",
+        "aa_genotype_native",
+        "gene",
+        "total_cell_count",
+        "n_replicates",
+        "replicates_mean_brightness"
+      ],
+      "rows": 93925
+    },
+    {
+      "old_path": "data/raw/avGFP__rf_aminoacid_genotypes_to_brightness.csv",
+      "path": "data/raw/aa/avGFP__rf_aminoacid_genotypes_to_brightness.csv",
+      "description": "Published amino-acid genotype/brightness table; unchanged source release.",
+      "source": "eLife 75842; Orthologous_GFP_Fitness_Peaks repository",
+      "target": "log_brightness; historical avGFP assay, not calibrated to cgre WT controls.",
+      "status": "source",
+      "sha256": "d1dff2f960eea251d3d21e4c04a7704622ae3ac7f77f8e7e04eaa09c597ef1e8",
+      "bytes": 3205125,
+      "columns": [
+        "aa_genotype_native",
+        "n_replicates",
+        "log_brightness",
+        "replicates_stdev",
+        "aa_genotype_pseudo"
+      ],
+      "rows": 54025
+    },
+    {
+      "old_path": "data/raw/amacGFP_cgreGFP_ppluGFP2__final_nucleotide_genotypes_to_brightness.csv",
+      "path": "data/raw/nt/amacGFP_cgreGFP_ppluGFP2__final_nucleotide_genotypes_to_brightness.csv",
+      "description": "Published nucleotide-genotype measurements; unchanged source release.",
+      "source": "eLife 75842; Orthologous_GFP_Fitness_Peaks repository",
+      "target": "",
+      "status": "source",
+      "sha256": "7adc0bd09e3fcbaeb9070e4012fdff4c8c6a6cbdfe723b961ff26e945956f55c",
+      "bytes": 16945855,
+      "columns": [
+        "nt_genotype",
+        "aa_genotype_pseudo",
+        "gene",
+        "total_cell_count",
+        "n_replicates",
+        "replicates_stdev_weighted",
+        "replicates_mean_brightness",
+        "index_of_dispersion",
+        "aa_genotype_native"
+      ],
+      "rows": 127977
+    },
+    {
+      "old_path": "data/raw/avGFP__rf_nucleotide_genotypes_to_brightness.csv",
+      "path": "data/raw/nt/avGFP__rf_nucleotide_genotypes_to_brightness.csv",
+      "description": "Published nucleotide-genotype measurements; unchanged source release.",
+      "source": "eLife 75842; Orthologous_GFP_Fitness_Peaks repository",
+      "target": "",
+      "status": "source",
+      "sha256": "5ca3d02947349bb8716fbcccd7fe01f6284b355ce791bbd889a9717fc16e3eeb",
+      "bytes": 5019245,
+      "columns": [
+        "nt_genotype",
+        "aa_genotype_native",
+        "n_replicates",
+        "log_brightness",
+        "replicates_stdev",
+        "aa_genotype_pseudo"
+      ],
+      "rows": 58417
+    },
+    {
+      "old_path": "data/raw/240228__ntdata_cgre132_c075-genotypes__err1__cgreWTgates.csv",
+      "path": "data/raw/nt/240228__ntdata_cgre132_c075-genotypes__err1__cgreWTgates.csv",
+      "description": "Original supplied nucleotide-level table for cgre132; includes measurement/gate information.",
+      "source": "Project/collaborator supplied; exact producer and preprocessing notebook not yet recorded.",
+      "target": "Provenance input only. Use selected cleaned AA log_brightness for new peak/Minis experiments.",
+      "status": "source",
+      "sha256": "62f5d12ae14113f6b0b852282e137479948211a29344017a4bc003351b36b973",
+      "bytes": 746646,
+      "columns": [
+        "",
+        "nt_genotype",
+        "aa_genotype",
+        "pseudocell_count",
+        "n_replicates",
+        "brightness",
+        "brightness_stdev",
+        "nt_indel",
+        "n_ntmut",
+        "n_aamut",
+        "coeff_variation",
+        "2018_gates",
+        "gene"
+      ],
+      "rows": 5911
+    },
+    {
+      "old_path": "data/raw/240228__ntdata_cgre1338_c075-genotypes__err1__cgreWTgates.csv",
+      "path": "data/raw/nt/240228__ntdata_cgre1338_c075-genotypes__err1__cgreWTgates.csv",
+      "description": "Original supplied nucleotide-level table for cgre1338; includes measurement/gate information.",
+      "source": "Project/collaborator supplied; exact producer and preprocessing notebook not yet recorded.",
+      "target": "Provenance input only. Use selected cleaned AA log_brightness for new peak/Minis experiments.",
+      "status": "source",
+      "sha256": "1f2a686b6a20aa94c4873de8fab7b45f933ffccf775ab0eb4d33ed964cf44f02",
+      "bytes": 1676722,
+      "columns": [
+        "",
+        "nt_genotype",
+        "aa_genotype",
+        "pseudocell_count",
+        "n_replicates",
+        "brightness",
+        "brightness_stdev",
+        "nt_indel",
+        "n_ntmut",
+        "n_aamut",
+        "coeff_variation",
+        "2018_gates",
+        "gene"
+      ],
+      "rows": 12787
+    },
+    {
+      "old_path": "data/raw/240228__ntdata_cgre4111_c075-genotypes__err1__cgreWTgates.csv",
+      "path": "data/raw/nt/240228__ntdata_cgre4111_c075-genotypes__err1__cgreWTgates.csv",
+      "description": "Original supplied nucleotide-level table for cgre4111; includes measurement/gate information.",
+      "source": "Project/collaborator supplied; exact producer and preprocessing notebook not yet recorded.",
+      "target": "Provenance input only. Use selected cleaned AA log_brightness for new peak/Minis experiments.",
+      "status": "source",
+      "sha256": "2cbe745500023ffe2c48b72bcc926e13ded74425b74b2f2b9e08c169546ca0eb",
+      "bytes": 1284519,
+      "columns": [
+        "",
+        "nt_genotype",
+        "aa_genotype",
+        "pseudocell_count",
+        "n_replicates",
+        "brightness",
+        "brightness_stdev",
+        "nt_indel",
+        "n_ntmut",
+        "n_aamut",
+        "coeff_variation",
+        "2018_gates",
+        "gene"
+      ],
+      "rows": 10516
+    },
+    {
+      "old_path": "data/raw/240228__ntdata_cgre9708_c075-genotypes__err1__cgreWTgates.csv",
+      "path": "data/raw/nt/240228__ntdata_cgre9708_c075-genotypes__err1__cgreWTgates.csv",
+      "description": "Original supplied nucleotide-level table for cgre9708; includes measurement/gate information.",
+      "source": "Project/collaborator supplied; exact producer and preprocessing notebook not yet recorded.",
+      "target": "Provenance input only. Use selected cleaned AA log_brightness for new peak/Minis experiments.",
+      "status": "source",
+      "sha256": "faf2c0bbbcd2749de98fca30564e496072d5cc18e7a0a1082fd9c6d28b489a77",
+      "bytes": 815933,
+      "columns": [
+        "",
+        "nt_genotype",
+        "aa_genotype",
+        "pseudocell_count",
+        "n_replicates",
+        "brightness",
+        "brightness_stdev",
+        "nt_indel",
+        "n_ntmut",
+        "n_aamut",
+        "coeff_variation",
+        "2018_gates",
+        "gene"
+      ],
+      "rows": 6494
+    },
+    {
+      "old_path": "data/raw/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv",
+      "path": "data/raw/nt/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv",
+      "description": "Original supplied nucleotide-level table for cgre12minis; includes measurement/gate information.",
+      "source": "Project/collaborator supplied; exact producer and preprocessing notebook not yet recorded.",
+      "target": "Provenance input only. Use selected cleaned AA log_brightness for new peak/Minis experiments.",
+      "status": "source",
+      "sha256": "87ad7f2b1db21f1e21ef4bf610372185d1dd88b52f5db820ca2f36f42e7c7898",
+      "bytes": 998616,
+      "columns": [
+        "",
+        "nt_genotype",
+        "aa_genotype",
+        "pseudocell_count",
+        "n_replicates",
+        "brightness",
+        "brightness_stdev",
+        "nt_indel",
+        "n_ntmut",
+        "n_aamut",
+        "gene",
+        "consistent_fragment_origin",
+        "aa_genotype___gene",
+        "coeff_variation",
+        "2018_gates"
+      ],
+      "rows": 5004
+    },
+    {
+      "old_path": "data/raw/fasta_sequences/protein_seqs.fa",
+      "path": "data/raw/aa/references/protein_seqs.fa",
+      "description": "Protein reference sequences used to reconstruct native AA genotypes; reference data, not fitness measurements.",
+      "source": "Existing project reference collection; exact compilation source not yet confirmed.",
+      "target": "",
+      "status": "source",
+      "sha256": "8094450b43962086d8c5ac63c844a3dc6b8ddc560d54b54fb37fda1507e10e6a",
+      "bytes": 4958,
+      "columns": [],
+      "rows": null
+    },
+    {
+      "old_path": "data/raw/amac_pplu__aadata_rescaled_by_WTctrls.csv",
+      "path": "data/processed/aa/amac_pplu_wt_control_rescaled.csv",
+      "description": "Preferred amacGFP/ppluGFP measurements rescaled to cgreGFP WT controls.",
+      "source": "Louisa Gonzalez Somermeyer, collaborator-provided WT-control calibration of published measurements.",
+      "target": "scaled_WTctrl_fit__log10 (already log10); scaled_WTctrl_fit is linear.",
+      "status": "selected",
+      "sha256": "3778eefff4cb99dc8abb988de0f2fddf6af3dbc7eb645d67dbe4e431d96dbe85",
+      "bytes": 8334772,
+      "columns": [
+        "aa_genotype_pseudo",
+        "aa_genotype_native",
+        "gene",
+        "total_cell_count",
+        "n_replicates",
+        "replicates_mean_brightness",
+        "scaled_WTctrl_fit",
+        "scaled_WTctrl_fit__log10"
+      ],
+      "rows": 135521
+    },
+    {
+      "old_path": "data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv",
+      "path": "data/processed/aa/cgre_peaks_and_minis_clean.csv",
+      "description": "Selected cleaned AA table: 4 large artificial peaks + 11 Minis; 30,321 rows, 30,320 unique genotypes.",
+      "source": "Collaborator-supplied 240228 AA processing of corresponding peak/Minis NT data; exact processing notebook unconfirmed.",
+      "target": "log_brightness, used as supplied; deduplicate the identical cgre83 P4T:E5G row. Do not mix with older tables.",
+      "status": "selected",
+      "sha256": "5b55a4d0849fbbc7eeaaf92c6a9ac1d9c6a246ff4688a59690b28cb09b1678b2",
+      "bytes": 4078565,
+      "columns": [
+        "",
+        "aa_genotype_native",
+        "n_aamut",
+        "gene",
+        "consistent_fragment_origin",
+        "brightness",
+        "log_brightness",
+        "aa_genotype_pseudo",
+        "measured_effect",
+        "expected_effect",
+        "epistasis"
+      ],
+      "rows": 30321
+    },
+    {
+      "old_path": "data/processed/additional_proteins/elife-75842-data8-v3_black_dots.csv",
+      "path": "data/raw/aa/elife-75842-data8-v3_black_dots.csv",
+      "description": "Original designed-variant microscopy panel (264 constructs); contains AA and ancillary coding-NT columns.",
+      "source": "eLife 75842, source data 8 v3; provenance confirmed by Anastasia.",
+      "target": "fiji_value is original microscopy measurement; model prediction columns are not experimental fitness.",
+      "status": "source",
+      "sha256": "66eac18e4a955e69615ab40a31b3dca499f09a92c9978b105868c696423740bd",
+      "bytes": 331561,
+      "columns": [
+        "full_seq",
+        "aa_genotype_native",
+        "aa_genotype_pseudo",
+        "gene",
+        "distance",
+        "non_extant_muts",
+        "katya_fitness",
+        "aubin_fitness",
+        "mutated_nt_coding",
+        "plate",
+        "sq_name",
+        "well",
+        "fiji_value"
+      ],
+      "rows": 264
+    },
+    {
+      "old_path": "data/processed/additional_proteins/predictions.csv",
+      "path": "data/processed/aa/black_dots_wt_control_rescaled.csv",
+      "description": "264 designed variants: 60 amac, 96 cgre, 108 pplu; experimental calibration plus prediction columns.",
+      "source": "Original eLife black dots \u2192 lgs12_predictions_testing notebook microscope-to-FACS calibration \u2192 Louisa WT-control rescaling (collaborator account).",
+      "target": "rescaled is experimental fitness on the supplied log-fluorescence scale; do not log again or use model predictions as labels.",
+      "status": "selected",
+      "sha256": "73b246a2afc3928efb97dcda43fda795c3e63f14ddfe511c3becc7be131a8caa",
+      "bytes": 340455,
+      "columns": [
+        "full_seq",
+        "aa_genotype_native",
+        "aa_genotype_pseudo",
+        "gene",
+        "distance",
+        "non_extant_muts",
+        "katya_fitness",
+        "aubin_fitness",
+        "mutated_nt_coding",
+        "plate",
+        "sq_name",
+        "well",
+        "fiji_value",
+        "fiji_library_values",
+        "rescaled",
+        "fraction_nonextant"
+      ],
+      "rows": 264
+    },
+    {
+      "old_path": "data/processed/baseline_v1/sequences.csv",
+      "path": "data/processed/aa/baseline_v1/sequences.csv",
+      "description": "Historical model-ready AA sequences, targets and frozen splits; old NT-derived artificial targets.",
+      "source": "Generated by scripts/prepare_data.py; frozen historical cache, not regenerated during cleanup.",
+      "target": "Historical reproducibility only; not the selected peak/Minis source.",
+      "status": "historical",
+      "sha256": "1add5e456287d39909954b2af9bbda3e2cd83ff9476e1b5c9a7804cd60cd980a",
+      "bytes": 91976219,
+      "columns": [
+        "gene",
+        "dataset_kind",
+        "genotype",
+        "sequence",
+        "n_mutations",
+        "source_file",
+        "source_target_column",
+        "source_target_is_log10",
+        "source_rows",
+        "source_value",
+        "target_log10",
+        "n_source_rows",
+        "aggregation_weight_sum",
+        "sequence_id",
+        "record_id",
+        "split"
+      ],
+      "rows": 168046
+    },
+    {
+      "old_path": "data/processed/baseline_v1/exclusions.csv",
+      "path": "data/processed/aa/baseline_v1/exclusions.csv",
+      "description": "Historical rejected records and exclusion reasons.",
+      "source": "Generated by scripts/prepare_data.py; frozen historical cache, not regenerated during cleanup.",
+      "target": "Historical reproducibility only; not the selected peak/Minis source.",
+      "status": "historical",
+      "sha256": "0bf17024c75be1fd5206c74319cc5fabbe7cc9a5170ed093dbbb21bab070031a",
+      "bytes": 1428553,
+      "columns": [
+        "source_file",
+        "source_row",
+        "gene",
+        "genotype",
+        "reason"
+      ],
+      "rows": 6874
+    },
+    {
+      "old_path": "data/processed/baseline_v1/manifest.json",
+      "path": "data/processed/aa/baseline_v1/manifest.json",
+      "description": "Historical input/output hashes, software versions and split metadata.",
+      "source": "Generated by scripts/prepare_data.py; frozen historical cache, not regenerated during cleanup.",
+      "target": "Historical reproducibility only; not the selected peak/Minis source.",
+      "status": "historical",
+      "sha256": "b1242b4527fd1a4c8057eaa7a7a4aed3afd125cb754ed8dd5913ef842a3ddf72",
+      "bytes": 4289,
+      "columns": [],
+      "rows": null
+    }
+  ],
+  "archived": [
+    {
+      "old_path": "data/processed/epistatic/cgre4111.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre4111.csv",
+      "sha256": "3e58e10944f38285ee47e4afd9fb115d6ac215f716679d06e782462adc6f1add"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre2880.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre2880.csv",
+      "sha256": "39788b25a68135a1aad058768c163632503f5aa3051b4d53d3dd60cc920603fd"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre1338.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre1338.csv",
+      "sha256": "24a8a6e315926b893e8ca9b5a8f2858d86a8c7b561125615cc7192d7bac78530"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre9708.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre9708.csv",
+      "sha256": "ac9a4fe84d22eb46f8e729b80bb395d40439600bd8ef409649c92293f2110ea9"
+    },
+    {
+      "old_path": "data/processed/epistatic/ppluGFP.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/ppluGFP.csv",
+      "sha256": "2cfed4ce8211d55bb49da308434e0c711c501c8964c240c3765186fd30eb80aa"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre626.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre626.csv",
+      "sha256": "9d837c002d38c203d5232f664ad870006faeef77d3c3c440693bc505e7bbbe4a"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre985.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre985.csv",
+      "sha256": "064357d11dc138d0798f69b3743478cd1c920a3d93f771cb1a4eecd1c354c09a"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre83.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre83.csv",
+      "sha256": "f29cc0986e439e53ffaf8fa6780a932619a938389a7468e2723f4fcfe7bd86dd"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgreGFP.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgreGFP.csv",
+      "sha256": "ea47bd921fbaaabaae38f9a7e0fdb496e468e2eb6f09f4b84c5c705ac1c98590"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre567.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre567.csv",
+      "sha256": "984b62051119968a4c322ee84c5cf363296b79320d3b5fe88f70fb2da8f9a348"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre900x.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre900x.csv",
+      "sha256": "fc15ee7f86029d6b3e33b98f22371f42b72994587c1bc227c478eed9bc75a743"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre1414.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre1414.csv",
+      "sha256": "3d2a201f926dcf928d896a7a6b1716bc865696e30b1b19d29118231a9d1a1759"
+    },
+    {
+      "old_path": "data/processed/epistatic/amacGFP.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/amacGFP.csv",
+      "sha256": "185e8cbbce0c390ad3cea8c68429ec5a6bbc7ec3ba13a18b77639de674cf8435"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre132.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre132.csv",
+      "sha256": "34c6c6daf2c1b0a918166df2dcb5dc88efb4d677d487caefcc21b189cd303259"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre575.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre575.csv",
+      "sha256": "3d96f7bfde9f1d0a4dbc4a8c88937a0aecdc77fb7e2f2ec6b41122f885bf2436"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre3224.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre3224.csv",
+      "sha256": "96f0d7ccca4ecc8e16eee59d14c703302c63ec320fdf1f891886e0d3d410d710"
+    },
+    {
+      "old_path": "data/processed/epistatic/cgre121.csv",
+      "archive_path": "/data/users/akolchina/gfp_project/data_cleanup_archive_20261202/data/processed/epistatic/cgre121.csv",
+      "sha256": "d9952480ff57df7a29a5a923c6a579d8b4ac59f4f69709a5da59101d6d8c637c"
+    }
+  ],
+  "already_missing_before_cleanup": [
+    "data/processed/additional_proteins/additional_prots.csv",
+    "data/processed/additional_proteins/amac_pplu__aadata_rescaled_by_WTctrls.csv",
+    "data/processed/additional_proteins/cgre_black_dots.csv",
+    "data/processed/amac_pplu__aadata_rescaled_by_WTctrls.csv",
+    "data/processed/fluorescence.csv",
+    "data/raw/231118_aadata__cgre12minis_clean.csv",
+    "data/raw/231118_aadata__cgre132-1338-9708-4111_clean.csv"
+  ],
+  "extra_compatibility_aliases": [
+    "data/processed/amac_pplu__aadata_rescaled_by_WTctrls.csv",
+    "data/processed/additional_proteins/amac_pplu__aadata_rescaled_by_WTctrls.csv"
+  ]
+}

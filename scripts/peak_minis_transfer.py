@@ -33,8 +33,8 @@ from scripts.regression_metrics import metrics
 
 RAW = Path('/data/users/akolchina/gfp_project/peak_minis_transfer_seed42_46')
 PUB = ROOT / 'results/peak_minis_transfer_seed42_46'
-MINI_RAW = ROOT / 'data/raw/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv'
-FASTA = ROOT / 'data/raw/fasta_sequences/protein_seqs.fa'
+MINI_RAW = ROOT / 'data/raw/nt/240228__ntdata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv'
+FASTA = ROOT / 'data/raw/aa/references/protein_seqs.fa'
 MINIS = ['cgre13', 'cgre567', 'cgre575', 'cgre3224', 'cgre1414', 'cgre626',
          'cgre2880', 'cgre900x', 'cgre121', 'cgre83', 'cgre985']
 MODELS = ['mlp_small', 'CNN_Jannis_OHE']

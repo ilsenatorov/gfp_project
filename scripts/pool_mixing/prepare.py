@@ -53,7 +53,7 @@ def main():
     if not 1 <= args.base_train_n <= source_train_n:
         raise ValueError(f"base-train-n must be between 1 and {source_train_n}")
     references = {gene: sequence.rstrip("*") for gene, sequence in
-                  read_fasta(ROOT / "data/raw/fasta_sequences/protein_seqs.fa").items() if gene in GENES}
+                  read_fasta(ROOT / "data/raw/aa/references/protein_seqs.fa").items() if gene in GENES}
     alignment = star_alignment(references)
     (raw / "alignment.json").write_text(json.dumps(alignment, indent=2) + "\n")
 

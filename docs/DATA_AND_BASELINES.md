@@ -438,19 +438,19 @@ This audit does not require invoking DataSail or installing another package.
 ## Data sources and target definitions
 
 > **Dataset-version note (2 December 2026):** the expanded amino-acid table
-> [`240228_aadata_new-cgres-err1.csv`](../data/processed/additional_proteins/240228_aadata_new-cgres-err1.csv)
+> [`240228_aadata_new-cgres-err1.csv`](../data/processed/aa/cgre_peaks_and_minis_clean.csv)
 > is the selected source for new artificial-peak and Minis analyses. The table
 > below documents `baseline_v1`, which remains frozen so every existing model
 > report is reproducible. Existing numerical results have not been relabelled;
 > they require rerunning before they can be reported as using the expanded file.
-> [Counts, scale and comparison with the older cleaned-AA files](../data/processed/additional_proteins/README.md).
+> [Counts, scale and comparison with the older cleaned-AA files](../data/processed/aa/README.md).
 
 | Landscape | Source | Target before any model fitting |
 |---|---|---|
-| amacGFP, ppluGFP | `data/processed/amac_pplu__aadata_rescaled_by_WTctrls.csv` | `log10(scaled_WTctrl_fit)` |
-| cgreGFP | `data/raw/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv` | `log10(replicates_mean_brightness)` |
-| avGFP | `data/raw/avGFP__rf_aminoacid_genotypes_to_brightness.csv` | `log_brightness`, already logged |
-| Artificial peaks: cgre132, cgre1338, cgre4111, cgre9708 | Corresponding `data/raw/240228__ntdata_<gene>_c075-genotypes__err1__cgreWTgates.csv` | `log10(brightness)` after protein-genotype aggregation |
+| amacGFP, ppluGFP | `data/processed/aa/amac_pplu_wt_control_rescaled.csv` | `log10(scaled_WTctrl_fit)` |
+| cgreGFP | `data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv` | `log10(replicates_mean_brightness)` |
+| avGFP | `data/raw/aa/avGFP__rf_aminoacid_genotypes_to_brightness.csv` | `log_brightness`, already logged |
+| Artificial peaks: cgre132, cgre1338, cgre4111, cgre9708 | Corresponding `data/raw/nt/240228__ntdata_<gene>_c075-genotypes__err1__cgreWTgates.csv` | `log10(brightness)` after protein-genotype aggregation |
 
 The rescaled amac/pplu source is used as supplied, following the biologist's
 recommendation. Its genotype sets match the raw data, and the supplied
@@ -474,7 +474,7 @@ and existing epistasis-selected datasets are not additional training observation
 
 ## Sequence validation and exclusions
 
-References come from `data/raw/fasta_sequences/protein_seqs.fa`. Use
+References come from `data/raw/aa/references/protein_seqs.fa`. Use
 `aa_genotype_native` for natural landscapes and `aa_genotype` for artificial peaks.
 Positions are zero-based, including the initial methionine. Each ordinary
 substitution must match its original residue in the appropriate background FASTA.
@@ -535,7 +535,7 @@ python -m unittest discover -s tests -v
 python scripts/prepare_data.py
 ```
 
-The default output is `data/processed/baseline_v1`. The script refuses to overwrite
+The default output is `data/processed/aa/baseline_v1`. The script refuses to overwrite
 a nonempty directory. To compare an independent regeneration:
 
 ```bash

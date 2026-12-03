@@ -237,7 +237,7 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--data', type=Path, default=ROOT/'data/processed/baseline_v1/sequences.csv')
+    parser.add_argument('--data', type=Path, default=ROOT/'data/processed/aa/baseline_v1/sequences.csv')
     parser.add_argument('--gene', default='cgreGFP')
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--seed', type=int, default=42)

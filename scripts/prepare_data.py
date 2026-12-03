@@ -16,10 +16,10 @@ from sklearn.model_selection import train_test_split
 
 
 ROOT = Path(__file__).resolve().parents[1]
-COMBINED = 'data/raw/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv'
-RESCALED = 'data/processed/amac_pplu__aadata_rescaled_by_WTctrls.csv'
-AVGFP = 'data/raw/avGFP__rf_aminoacid_genotypes_to_brightness.csv'
-FASTA = 'data/raw/fasta_sequences/protein_seqs.fa'
+COMBINED = 'data/raw/aa/amacGFP_cgreGFP_ppluGFP2__final_aminoacid_genotypes_to_brightness.csv'
+RESCALED = 'data/processed/aa/amac_pplu_wt_control_rescaled.csv'
+AVGFP = 'data/raw/aa/avGFP__rf_aminoacid_genotypes_to_brightness.csv'
+FASTA = 'data/raw/aa/references/protein_seqs.fa'
 PEAKS = ('cgre132', 'cgre1338', 'cgre4111', 'cgre9708')
 AA = 'ACDEFGHIKLMNPQRSTVWY'
 TOKEN = re.compile(r'([A-Z*])(\d+)([A-Z*])')
@@ -101,7 +101,7 @@ def prepare(root, output, seed):
         (COMBINED, {'cgreGFP'}, 'aa_genotype_native', 'replicates_mean_brightness', False, False),
         (AVGFP, {'avGFP'}, 'aa_genotype_native', 'log_brightness', True, False),
     ]
-    specifications += [(f'data/raw/240228__ntdata_{gene}_c075-genotypes__err1__cgreWTgates.csv',
+    specifications += [(f'data/raw/nt/240228__ntdata_{gene}_c075-genotypes__err1__cgreWTgates.csv',
                         {gene}, 'aa_genotype', 'brightness', False, True) for gene in PEAKS]
     groups = defaultdict(dict)
     rejected = []
@@ -191,7 +191,7 @@ def prepare(root, output, seed):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=ROOT)
-    parser.add_argument('--output', type=Path, default=ROOT/'data/processed/baseline_v1')
+    parser.add_argument('--output', type=Path, default=ROOT/'data/processed/aa/baseline_v1')
     parser.add_argument('--seed', type=int, default=42)
     args = parser.parse_args()
     prepare(args.root.resolve(), args.output.resolve(), args.seed)

@@ -75,7 +75,7 @@ def main():
                              and owner[row['sequence']] == gene]
              for gene in GENES for split in ['train', 'validation', 'test']}
     references = {gene: sequence.rstrip('*') for gene, sequence in
-                  read_fasta(ROOT / 'data/raw/fasta_sequences/protein_seqs.fa').items() if gene in GENES}
+                  read_fasta(ROOT / 'data/raw/aa/references/protein_seqs.fa').items() if gene in GENES}
     alignment = star_alignment(references)
     (out / 'alignment.json').write_text(json.dumps(alignment, indent=2) + '\n')
     tests = [dict(target=gene, record_id=row['record_id'], gene=gene)

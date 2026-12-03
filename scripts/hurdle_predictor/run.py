@@ -14,7 +14,7 @@ from sklearn.preprocessing import StandardScaler
 from scripts.regression_metrics import metrics
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "data/processed/baseline_v1/sequences.csv"
+DATA = ROOT / "data/processed/aa/baseline_v1/sequences.csv"
 FEATURES = ROOT / "esm_embeddings"
 OUTPUT = ROOT / "results/hurdle_esm_ridge_seed42_46"
 GENES = ["cgreGFP", "cgre132", "cgre1338", "cgre4111", "cgre9708"]

@@ -17,7 +17,7 @@ from scripts.peak_selection_training import train_cnn
 RAW = Path('/data/users/akolchina/gfp_project/peak_selection_transfer_seed42_46')
 OLD = Path('/data/users/akolchina/gfp_project/extended_peak_transfer_seed42_46')
 PUB = ROOT / 'results/peak_selection_transfer_seed42_46'
-REFS = ROOT / 'data/raw/fasta_sequences/protein_seqs.fa'
+REFS = ROOT / 'data/raw/aa/references/protein_seqs.fa'
 CONDITIONS = ['wt_random', 'wt_nearest', 'other_random', 'other_nearest', 'other_stratified', 'self_random']
 LABELS = ['WT: random', 'WT: nearest', 'Other: random', 'Other: nearest', 'Other: nearest + strata', 'Same peak: random']
 original_hashes = base.hashes
