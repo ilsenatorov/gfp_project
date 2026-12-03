@@ -112,9 +112,9 @@ def decorate(ax, *, title, ylabel, xlabel, low, high, wt, legend=True):
     ax.text(wt, .97, f"cgreGFP WT\n{wt:.2f}", transform=ax.get_xaxis_transform(),
             va="top", ha="center", fontsize=13, fontweight="bold",
             bbox=dict(facecolor="white", edgecolor="none", alpha=.82, pad=2))
-    ax.set_title(title, fontsize=23, fontweight="bold", pad=25)
-    ax.set_xlabel(xlabel, fontsize=21, labelpad=82)
-    ax.set_ylabel(ylabel, fontsize=21, labelpad=12)
+    ax.figure.suptitle(title, fontsize=23, fontweight="bold", y=.97)
+    ax.set_xlabel("log₁₀ fluorescence", fontsize=21, labelpad=24)
+    ax.set_ylabel(ylabel, fontsize=21, labelpad=6)
     ax.tick_params(axis="both", labelsize=16, width=1.2, length=5)
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(axis="y", color="#D8D8D8", linewidth=1, alpha=.65)

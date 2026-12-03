@@ -13,4 +13,3 @@ was checked to satisfy `log_brightness = log10(brightness)`. This expanded file
 is the project source selected for future artificial-peak and Minis analyses.
 Existing model reports retain their recorded `baseline_v1` inputs and must be
 rerun before their numerical results can be described as using this source.
-.

@@ -140,8 +140,8 @@ def svg_proportions(data):
              '<rect width="100%" height="100%" fill="white"/>',
              '<style>text{font-family:DejaVu Sans,sans-serif;fill:#202124} .grid{stroke:#d9dde5;stroke-width:1} .axis{stroke:#333;stroke-width:1.5}</style>',
              '<text x="750" y="70" text-anchor="middle" font-size="40" font-weight="bold">Fluorescence distributions across natural GFP landscapes</text>',
-             '<text x="805" y="985" text-anchor="middle" font-size="38">Original log₁₀ fluorescence</text>',
-             '<text x="42" y="590" text-anchor="middle" font-size="38" transform="rotate(-90 42 590)">Sequences per bin (%)</text>']
+             '<text x="832.5" y="845" text-anchor="middle" font-size="38">log₁₀ fluorescence</text>',
+             '<text x="85" y="507.5" text-anchor="middle" font-size="38" transform="rotate(-90 85 507.5)">Sequences per bin (%)</text>']
     for tick in range(int(round(ymax / .05)) + 1):
         frac = tick * .05 / ymax
         yy = top + plot_h - frac * plot_h
