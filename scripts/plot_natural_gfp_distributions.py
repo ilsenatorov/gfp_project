@@ -127,6 +127,57 @@ def svg_counts(data):
     return "\n".join(parts)
 
 
+def svg_proportions(data):
+    width, height = 1500, 1080
+    left, top, plot_w, plot_h = 195, 260, 1275, 495
+    overall_min = min(min(v) for v in data.values())
+    overall_max = max(max(v) for v in data.values())
+    xlo, xhi = overall_min - .06*(overall_max-overall_min), overall_max + .06*(overall_max-overall_min)
+    ymax = math.ceil(max(max(p for _, _, p in hist(v, overall_min, overall_max)) for v in data.values()) * 100 / 5) * .05
+    def x(v): return left + (v - xlo) / (xhi - xlo) * plot_w
+    def y(v): return top + plot_h - v / ymax * plot_h
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+             '<rect width="100%" height="100%" fill="white"/>',
+             '<style>text{font-family:DejaVu Sans,sans-serif;fill:#202124} .grid{stroke:#d9dde5;stroke-width:1} .axis{stroke:#333;stroke-width:1.5}</style>',
+             '<text x="750" y="70" text-anchor="middle" font-size="40" font-weight="bold">Fluorescence distributions across natural GFP landscapes</text>',
+             '<text x="805" y="985" text-anchor="middle" font-size="38">Original log₁₀ fluorescence</text>',
+             '<text x="42" y="590" text-anchor="middle" font-size="38" transform="rotate(-90 42 590)">Sequences per bin (%)</text>']
+    for tick in range(int(round(ymax / .05)) + 1):
+        frac = tick * .05 / ymax
+        yy = top + plot_h - frac * plot_h
+        value = frac * ymax
+        parts += [f'<line class="grid" x1="{left}" x2="{left+plot_w}" y1="{yy:.1f}" y2="{yy:.1f}"/>',
+                  f'<text x="{left-16}" y="{yy+7:.1f}" text-anchor="end" font-size="30">{value:.0%}</text>']
+    for tick in [1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5]:
+        xx = x(tick)
+        parts += [f'<line class="axis" x1="{xx:.1f}" x2="{xx:.1f}" y1="{top+plot_h}" y2="{top+plot_h+8}"/>',
+                  f'<text x="{xx:.1f}" y="{top+plot_h+38}" text-anchor="middle" font-size="30">{tick:.1f}</text>']
+    parts.append(f'<line class="axis" x1="{left}" x2="{left+plot_w}" y1="{top+plot_h}" y2="{top+plot_h}"/>')
+    parts.append(f'<line class="axis" x1="{left}" x2="{left}" y1="{top}" y2="{top+plot_h}"/>')
+    for value, label in [(overall_min, "Overall min"), (overall_max, "Overall max")]:
+        xx = x(value)
+        parts.append(f'<line x1="{xx}" x2="{xx}" y1="{top}" y2="{top+plot_h}" stroke="#30343b" stroke-width="3" stroke-dasharray="10 6" opacity=".8"/>')
+        parts.append(f'<text x="{xx}" y="{top+plot_h+70}" text-anchor="middle" font-size="24" font-weight="bold">{label}<tspan x="{xx}" dy="28">{value:.2f}</tspan></text>')
+    for gene in GENES:
+        bins = hist(data[gene], overall_min, overall_max)
+        assert abs(sum(v for _, _, v in bins) - 1) < 1e-10
+        points = [(x(overall_min), y(0))]
+        for lo, hi, prop in bins:
+            points.extend([(x(lo), y(prop)), (x(hi), y(prop))])
+        points.append((x(overall_max), y(0)))
+        coords = " ".join(f"{xx:.3f},{yy:.3f}" for xx, yy in points)
+        parts.append(f'<polygon points="{coords}" fill="{COLORS[gene]}" fill-opacity=".24" stroke="none"/>')
+        parts.append(f'<polyline points="{coords}" fill="none" stroke="{COLORS[gene]}" stroke-width="4"/>')
+    lx, ly = 220, 145
+    for i, gene in enumerate(GENES):
+        row, col = divmod(i, 2)
+        xx, yy = lx + col * 520, ly + row * 45
+        parts += [f'<rect x="{xx}" y="{yy-18}" width="74" height="20" fill="white" fill-opacity=".2" stroke="{COLORS[gene]}" stroke-width="6"/>',
+                  f'<text x="{xx+95}" y="{yy+7}" font-size="29">{gene}  (n={len(data[gene]):,})</text>']
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def main():
     data = load_targets()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -144,7 +195,7 @@ def main():
         for gene in ["cgre", "amac", "pplu"]:
             values = [float(r["rescaled"]) for r in rows if r["gene"] == gene]
             writer.writerow([gene, len(values), min(values), max(values), sum(values) / len(values)])
-    (OUT / "natural_gfp_distributions.svg").write_text(svg(data))
+    (OUT / "natural_gfp_distributions.svg").write_text(svg_proportions(data))
     (OUT / "natural_gfp_counts.svg").write_text(svg_counts(data))
 
 

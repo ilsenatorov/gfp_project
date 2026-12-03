@@ -29,7 +29,7 @@ and have not been silently relabelled.
 
 ## Natural-protein fluorescence distributions
 
-![Natural GFP distributions](../results/gfp_natural_distributions/natural_gfp_distributions.svg)
+![Natural GFP distributions](../results/gfp_natural_distributions/natural_gfp_distributions.png)
 
 This plot uses cleaned `baseline_v1` targets for **avGFP, cgreGFP, ppluGFP and
 amacGFP**. Black dots are excluded. Values are log10 fluorescence on each
@@ -37,7 +37,7 @@ dataset's recorded scale; no extra cross-dataset alignment is applied.
 
 [Statistics CSV](../results/gfp_natural_distributions/natural_gfp_statistics.csv) · [Plot script](../scripts/plot_natural_gfp_distributions.py)
 
-[Count histogram (PDF)](../results/gfp_natural_distributions/natural_gfp_counts.pdf) · [Count histogram (SVG)](../results/gfp_natural_distributions/natural_gfp_counts.svg)
+[Proportion histogram (PDF)](../results/gfp_natural_distributions/natural_gfp_distributions.pdf) · [Count histogram (PDF)](../results/gfp_natural_distributions/natural_gfp_counts.pdf) · [Count histogram (SVG)](../results/gfp_natural_distributions/natural_gfp_counts.svg)
 
 ## Black-dot panel
 
