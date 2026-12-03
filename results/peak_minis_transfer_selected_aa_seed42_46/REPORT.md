@@ -24,6 +24,28 @@ The matched-size results support the same conclusion as the maximum-data results
 
 This benchmark tests **source composition**, not similarity-based selection or active learning. The next comparison, if needed, should hold the source composition fixed and test similarity-aware sampling separately.
 
+### Spearman comparison: matched source budget
+
+Both source conditions contain 14,709 training sequences.
+
+| Target | CNN: WT vs mixture | MLP: WT vs mixture |
+|---|---:|---:|
+| cgre132 | 0.829 vs **0.840** | 0.849 vs **0.853** |
+| cgre1338 | 0.640 vs 0.563 | 0.640 vs 0.611 |
+| cgre4111 | 0.688 vs 0.651 | 0.673 vs 0.638 |
+| cgre9708 | 0.691 vs **0.739** | 0.728 vs **0.737** |
+
+### Spearman comparison: maximum available source data
+
+Each condition uses all available source records; source sizes therefore differ slightly.
+
+| Target | CNN: WT vs mixture | MLP: WT vs mixture |
+|---|---:|---:|
+| cgre132 | 0.839 vs **0.853** | 0.851 vs 0.850 |
+| cgre1338 | 0.639 vs 0.565 | 0.645 vs 0.607 |
+| cgre4111 | 0.680 vs 0.660 | 0.671 vs 0.648 |
+| cgre9708 | 0.716 vs **0.739** | 0.736 vs **0.750** |
+
 ## Maximum-data comparison
 
 ![Maximum pearson](maximum_pearson.png)
