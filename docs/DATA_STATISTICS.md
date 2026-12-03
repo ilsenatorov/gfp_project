@@ -27,6 +27,29 @@ large artificial peaks and pooled Minis come from the selected expanded 240228
 AA table. Existing model reports still use their recorded `baseline_v1` input
 and have not been silently relabelled.
 
+## Natural-protein fluorescence distributions
+
+![Natural GFP distributions](../results/gfp_natural_distributions/natural_gfp_distributions.svg)
+
+This plot uses cleaned `baseline_v1` targets for **avGFP, cgreGFP, ppluGFP and
+amacGFP**. Black dots are excluded. Values are log10 fluorescence on each
+dataset's recorded scale; no extra cross-dataset alignment is applied.
+
+[Statistics CSV](../results/gfp_natural_distributions/natural_gfp_statistics.csv) · [Plot script](../scripts/plot_natural_gfp_distributions.py)
+
+## Black-dot panel
+
+Black dots are excluded from the plots above. The WT-control-rescaled
+`data/processed/aa/predictions.csv` panel contains:
+
+| Landscape | n | Minimum `rescaled` | Maximum `rescaled` | Mean |
+|---|---:|---:|---:|---:|
+| cgre | 96 | 2.771 | 4.508 | 3.862 |
+| amac | 60 | 2.678 | 4.178 | 3.233 |
+| pplu | 108 | 2.537 | 4.323 | 3.075 |
+
+[Black-dot statistics CSV](../results/gfp_natural_distributions/black_dot_statistics.csv)
+
 ## Reference-sequence identity
 
 ![Reference identity](../results/sequence_identity_all_gfps/sequence_identity_natural_and_large_peaks.png)
@@ -80,8 +103,8 @@ From the repository root, after preparing `baseline_v1` and installing the proje
 python scripts/plot_dataset_sequence_counts.py
 python scripts/plot_all_gfp_sequence_identity.py
 python scripts/plot_cgre_cleaned_aa_distributions.py  # expanded 240228 AA source
-python scripts/plot_cgre_cleaned_aa_distributions.py --source legacy  # archived figures
 python scripts/plot_cgre_peak_fluorescence_distributions.py
+python scripts/plot_natural_gfp_distributions.py
 ```
 
 The scripts use the versioned raw data and reference FASTA plus the locally generated canonical table. No model training is needed.
