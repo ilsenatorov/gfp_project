@@ -1,8 +1,7 @@
 """Plot cgreGFP landscape distributions from amino-acid-level tables.
 
-The expanded 240228 table is the current default. The older two-table cleaned-AA
-snapshot remains available with ``--source legacy`` so archived figures remain
-reproducible. Values are read from ``log_brightness`` without another logarithm
+The expanded 240228 table is the supported source for new figures. Values are
+read from ``log_brightness`` without another logarithm
 or post-hoc WT shift.
 """
 
