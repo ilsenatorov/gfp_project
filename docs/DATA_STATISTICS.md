@@ -37,6 +37,8 @@ dataset's recorded scale; no extra cross-dataset alignment is applied.
 
 [Statistics CSV](../results/gfp_natural_distributions/natural_gfp_statistics.csv) · [Plot script](../scripts/plot_natural_gfp_distributions.py)
 
+[Count histogram (PDF)](../results/gfp_natural_distributions/natural_gfp_counts.pdf) · [Count histogram (SVG)](../results/gfp_natural_distributions/natural_gfp_counts.svg)
+
 ## Black-dot panel
 
 Black dots are excluded from the plots above. The WT-control-rescaled
