@@ -356,3 +356,5 @@ matches the test-mean predictor, and negative values indicate worse squared erro
 - [Extended WT vs mixture transfer, without black dots](../results/peak_extended_transfer_seed42_46/REPORT.md): largest equal source budgets per target, up to 19,613 training sequences; four models, five seeds.
 
 - [Smarter source sampling for artificial peaks](../results/peak_smart_sampling_seed42_46/REPORT.md): nearest target WT versus nearest known target sequence; with/without natural cgre, black dots included; 5k/10k/15k/maximum budgets.
+
+- [Equal-budget MLP combination matrices](../results/peak_combination_matrix_seed42_46/REPORT.md): all five landscape tests; singles+/pairs+/triples+ at 2,508/5,068/9,996 training records; Minis and black-dot mixture rows included.
