@@ -1,30 +1,21 @@
 # GFP fluorescence prediction
 
-This repository contains reproducible datasets and models for predicting
-**log10 fluorescence from GFP protein sequence**. The project studies natural
-GFP orthologs, natural cgreGFP and four artificial cgreGFP fitness peaks. It
-also tests how prediction changes when labelled sequences from a new protein
-are added to training.
-
-The repository is organized for two audiences:
-
-- **New users:** start with the dataset and quick-start sections below.
-- **Project collaborators:** use the [complete experiment catalog](docs/EXPERIMENT_CATALOG.md)
-  for every report, figure, protocol and intermediate result.
+This repository contains datasets, models and experiments for predicting GFP
+fluorescence from protein sequence. Start with the links below; detailed methods
+live in the linked reports.
 
 ## Latest results and data statistics
 
-- **[Calibrated black-dot panel](results/additional_proteins_audit/REPORT.md):** 264 designed amac/cgre/pplu variants; `predictions.csv:rescaled` is the WT-control-aligned experimental fitness target, with 252 non-overlapping sequence measurements.
+- **[Calibrated black-dot panel](results/additional_proteins_audit/REPORT.md):** 264 designed variants and audit results.
 
-- **[Complete classification + regression evidence report](results/classification_regression_overview/REPORT.md):** all floor-hurdle, GMM-gated and KDE-valley experiments in one report, with matched direct controls, component-level failure analysis and conclusions.
+- **[Classification + regression report](results/classification_regression_overview/REPORT.md)**
 
-- **[Corrected artificial-peak transferability — complete](results/peak_minis_transfer_selected_aa_seed42_46/REPORT.md):** natural cgreGFP WT versus the other three artificial peaks + 11 Minis, using the selected AA `log_brightness` source; maximum-data and matched-budget comparisons, four models, five seeds, frozen target tests, and conclusions.
+- **[Artificial-peak transferability](results/peak_minis_transfer_selected_aa_seed42_46/REPORT.md)**
 
-- **[Source selection for artificial-peak transfer — complete](results/peak_selection_transfer_seed42_46/REPORT.md):** nearest versus random WT/other-peak sequences, source brightness stratification, relaxed CNN early stopping; 720 fits, MLP/CNN, five seeds.
+- **[Source selection for artificial-peak transfer](results/peak_selection_transfer_seed42_46/REPORT.md)**
 
-- **[Data statistics and presentation figures](docs/DATA_STATISTICS.md):** sequence counts, reference-sequence identity, fluorescence distributions, and exploratory WT-control rescaling.
-- **[Data guide and file inventory](data/README.md):** canonical raw/processed layout, provenance, approved fitness columns, and migration history for the 30,320-genotype artificial-peak/Minis table.
-- **[cgreGFP MLP classification + regression — complete with failure analysis](results/valley_mlp_cgre_seed42_46/REPORT.md):** separate low/high experts, hard versus soft routing, training-only KDE-valley threshold, five seeds; classifier collapse identified in 2/5 runs.
+- **[Data statistics and figures](docs/DATA_STATISTICS.md)** · **[Data guide and inventory](data/README.md)**
+- **[cgreGFP classification + regression](results/valley_mlp_cgre_seed42_46/REPORT.md)**
 - [Extended artificial-peak transferability — complete](results/extended_peak_transfer_seed42_46/REPORT.md): WT/peak/other directions, source-only validation, MLP/CNN, five seeds, three matched training budgets; all 270 fits completed.
 - **[Prediction versus training-set size — both experiments complete](docs/TRAINING_SIZE_SATURATION.md):** natural GFP species and artificial peaks → natural cgreGFP, together on one page; MLP/CNN, five seeds, 500 completed fits.
 - **[cgreGFP acquisition benchmark — complete](results/cgre_active_learning_seed42_44/REPORT.md):** eight sampling strategies, CNN and MLP ensemble, three seeds; all 48 trajectories completed.
