@@ -21,7 +21,7 @@ for training or acquisition.
 
 - **[Complete classification + regression evidence report](../results/classification_regression_overview/REPORT.md):** unified rationale, architectures, matched results, failure frequencies and final decision across floor hurdles, broader GMM gates and separate KDE-valley experts.
 
-- [Corrected artificial-peak prediction from WT versus all other peaks + Minis](../results/peak_minis_transfer_selected_aa_seed42_46/REPORT.md): selected AA `log_brightness` source, maximum available data and matched 14,709-record source budgets, Aubin/Linear/MLP/CNN, five seeds; target absent from fitting and validation, with target-specific conclusions.
+- [Corrected artificial-peak prediction from WT versus all other peaks + Minis](../results/peak_minis_transfer_selected_aa_seed42_46/REPORT.md): selected AA `log_brightness` source, matched 14,709-record source budgets, Aubin/Linear/MLP/CNN, five seeds; target absent from fitting and validation, with target-specific conclusions.
 
 - [Training-size saturation: species and artificial peaks together](TRAINING_SIZE_SATURATION.md): both complete, 500 fits, MLP/CNN and five seeds.
 
@@ -350,3 +350,5 @@ R² is reported in the result tables alongside correlations: 1 is perfect, 0
 matches the test-mean predictor, and negative values indicate worse squared error.
 
 </details>
+
+- [WT vs mixture vs target-peak training, without black dots](../results/peak_self_transfer_seed42_46/REPORT.md): four models, five seeds; equal budgets within each target.

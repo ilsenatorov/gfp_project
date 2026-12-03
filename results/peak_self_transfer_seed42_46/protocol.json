@@ -1,0 +1,321 @@
+{
+  "tasks": {
+    "with_peak_matched__cgre132__wt": {
+      "kind": "wt",
+      "experiment": "with_peak_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre132"
+      ],
+      "n_train": 2560,
+      "n_validation": 853
+    },
+    "with_peak_matched__cgre132__mixture": {
+      "kind": "diverse",
+      "experiment": "with_peak_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre132"
+      ],
+      "n_train": 2560,
+      "n_validation": 853
+    },
+    "with_peak_matched__cgre132__peak": {
+      "kind": "peak",
+      "experiment": "with_peak_matched",
+      "arm": "peak",
+      "sources": [
+        "cgre132"
+      ],
+      "targets": [
+        "cgre132"
+      ],
+      "n_train": 2560,
+      "n_validation": 853
+    },
+    "with_peak_matched__cgre1338__wt": {
+      "kind": "wt",
+      "experiment": "with_peak_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre1338"
+      ],
+      "n_train": 5360,
+      "n_validation": 1787
+    },
+    "with_peak_matched__cgre1338__mixture": {
+      "kind": "diverse",
+      "experiment": "with_peak_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre132",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre1338"
+      ],
+      "n_train": 5360,
+      "n_validation": 1787
+    },
+    "with_peak_matched__cgre1338__peak": {
+      "kind": "peak",
+      "experiment": "with_peak_matched",
+      "arm": "peak",
+      "sources": [
+        "cgre1338"
+      ],
+      "targets": [
+        "cgre1338"
+      ],
+      "n_train": 5360,
+      "n_validation": 1787
+    },
+    "with_peak_matched__cgre4111__wt": {
+      "kind": "wt",
+      "experiment": "with_peak_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre4111"
+      ],
+      "n_train": 4928,
+      "n_validation": 1643
+    },
+    "with_peak_matched__cgre4111__mixture": {
+      "kind": "diverse",
+      "experiment": "with_peak_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre132",
+        "cgre1338",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre4111"
+      ],
+      "n_train": 4928,
+      "n_validation": 1643
+    },
+    "with_peak_matched__cgre4111__peak": {
+      "kind": "peak",
+      "experiment": "with_peak_matched",
+      "arm": "peak",
+      "sources": [
+        "cgre4111"
+      ],
+      "targets": [
+        "cgre4111"
+      ],
+      "n_train": 4928,
+      "n_validation": 1643
+    },
+    "with_peak_matched__cgre9708__wt": {
+      "kind": "wt",
+      "experiment": "with_peak_matched",
+      "arm": "wt",
+      "sources": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgre9708"
+      ],
+      "n_train": 2508,
+      "n_validation": 836
+    },
+    "with_peak_matched__cgre9708__mixture": {
+      "kind": "diverse",
+      "experiment": "with_peak_matched",
+      "arm": "mixture",
+      "sources": [
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "targets": [
+        "cgre9708"
+      ],
+      "n_train": 2508,
+      "n_validation": 836
+    },
+    "with_peak_matched__cgre9708__peak": {
+      "kind": "peak",
+      "experiment": "with_peak_matched",
+      "arm": "peak",
+      "sources": [
+        "cgre9708"
+      ],
+      "targets": [
+        "cgre9708"
+      ],
+      "n_train": 2508,
+      "n_validation": 836
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "aubin_1_10_1",
+    "aubin_linear",
+    "mlp_small",
+    "CNN_Jannis_OHE"
+  ],
+  "cnn_settings": {
+    "epochs": 120,
+    "min_epochs": 60,
+    "patience": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "mlp_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "dataset_sha256": "1132970f78f90336ed21cc9dfb77c1aab388dec563c6eff42b0cf1a856325212",
+  "source_hashes": {
+    "scripts/peak_minis_transfer_selected_aa.py": "d5b9222bec510af2414da7ab23536aff46a345ff6aab093a53080f8e6b0f3525",
+    "scripts/peak_minis_transfer.py": "258f3853fa9d189be4faef85829251d3688eeea538e3fbfd4df8a5f338b547e2",
+    "scripts/peak_minis_transfer_cpu_models.py": "aea2956575dbd6ddefa1c4763cd37d00f8ba416e1a5a0a446ef2a4be7b56e352",
+    "scripts/peak_selection_training.py": "157d5bd05e1f56dbed78cc15ec0314125ae4eb1288b94c65141c623f9b91456d",
+    "scripts/train_aubin.py": "f0bceb13df70d1bb6e5c075bc38039a552dc15f8d5ad2abbba9364f203b9c6c5",
+    "scripts/transfer_benchmark/models.py": "3b56f505baa4b675ad365ec04d0c53eae7604a8e826fe682db3d0f808fb3512e",
+    "scripts/aubin_model.py": "0b7e22c90f8c54c85e70b92dd7f603499e54043c86e69b0e0ec93ac1b0c703a4",
+    "scripts/baseline_models.py": "daa1275494e0f726612f820864644a2e1fc69e53fa0578ed55b148023f2fdefe",
+    "scripts/regression_metrics.py": "01460f1e41cb8809ff44f08536832a3ac1cc94088f0365df8d3f41e29cf9893c",
+    "scripts/peak_self_transfer.py": "5266c9c7e9d6705662623b7f665201998d76ed0def0945ad26812cbfcd4aa828"
+  },
+  "manifests": {
+    "subsets/with_peak_matched__cgre132__wt/42.csv": "5b8ca2bcdafa08ac19385606f3ec5bdf5dc5412526b7b28bad01d07b3ef46e68",
+    "subsets/with_peak_matched__cgre132__wt/43.csv": "b1d035f8795459f438efa6fad8b34e9a1b7e11be2f724011e110ab97604fb6fa",
+    "subsets/with_peak_matched__cgre132__wt/44.csv": "608b89bce36732bcd55d77b6c38cef87a4335f0eef00b08903132bcf85f288f1",
+    "subsets/with_peak_matched__cgre132__wt/45.csv": "8a0f384f073db2d75fcde085ade51112fc4e6a74eefc58951ff950e6d80d161f",
+    "subsets/with_peak_matched__cgre132__wt/46.csv": "a89c9e99fc192f71b353b7d23e1296bed7e568d7bd7c4a096bb8a9b758e4cf97",
+    "subsets/with_peak_matched__cgre132__mixture/42.csv": "7d9acad0f0432b2d6eb5407be8bac70fe35aa0ec592949b454f15c5dd884078f",
+    "subsets/with_peak_matched__cgre132__mixture/43.csv": "bb540b071002be51521d8bed7c5cfefd4efe5c337d1fcf4ce5214573b2ad0950",
+    "subsets/with_peak_matched__cgre132__mixture/44.csv": "cff7ccc1e8822bbb950c8316ad751f081ffda3a0cc5652cb436b8bf3b96f436d",
+    "subsets/with_peak_matched__cgre132__mixture/45.csv": "3a0d83acde7a222d8d4b1cc902c8ac0078695510ae98042902d7ebb2ffa9ae2e",
+    "subsets/with_peak_matched__cgre132__mixture/46.csv": "0e5318f2878d1300f76647f8375721407d2a5c81b19a5ddc9bf5fd387f67433e",
+    "subsets/with_peak_matched__cgre132__peak/42.csv": "8ff4390a8eeaea5fd18d397f7a2099c5f77458de17b1a192357fdbb3f10c6f5d",
+    "subsets/with_peak_matched__cgre132__peak/43.csv": "9ce98b467a5598b5e2c39955db51db007c910fc8be65c6a68cbca72e4e9eb64c",
+    "subsets/with_peak_matched__cgre132__peak/44.csv": "4d63d4b70f4ef96e5300c77a5b8c6ddbfa0c42214f8a57d3d246ac7f5b1f5865",
+    "subsets/with_peak_matched__cgre132__peak/45.csv": "80ce29bba2f1abe404db32711f2fea02cf4eaf88ec74321379bc0182fd023a84",
+    "subsets/with_peak_matched__cgre132__peak/46.csv": "9dff41a0442d991a898b011e27da18aa63d6c211098a98f6a03280950d2b7bbe",
+    "subsets/with_peak_matched__cgre1338__wt/42.csv": "ff438828bc1cbf5aca1030ac6f2c166aec761fecc701c3c893d152e7debeaeee",
+    "subsets/with_peak_matched__cgre1338__wt/43.csv": "c1f80edc990e1004047bc422ddbe0e1df93c91cae620b3c7f839d82c3415cc6a",
+    "subsets/with_peak_matched__cgre1338__wt/44.csv": "4e46a56789fc76840f0bbce4a8d2d7e62c44fb30d05121cf3b432de166eae4c3",
+    "subsets/with_peak_matched__cgre1338__wt/45.csv": "a5d2995174c629b2f07edf28467a3aeb38f29b8eb5592eb292db37e368d3fe12",
+    "subsets/with_peak_matched__cgre1338__wt/46.csv": "03509a996850a9e2d48ef1d8f72d68d0912e23fd7f782443a2c9753407c828a7",
+    "subsets/with_peak_matched__cgre1338__mixture/42.csv": "2b8100199499d23db872a2f16eb6f8d677d7bdee6ae2260abfb1dfa51ac18d19",
+    "subsets/with_peak_matched__cgre1338__mixture/43.csv": "6a38f0f61bccf865e5536ec2ccbcf6c8a5a09b570013f364d1dc2a0ea61eaac6",
+    "subsets/with_peak_matched__cgre1338__mixture/44.csv": "0e1c373df47d601e69056f4e45b5ee1e8735252d434fb86bbab28dfe6425632c",
+    "subsets/with_peak_matched__cgre1338__mixture/45.csv": "8fc2017babbee16ce8f95d801176cf84b06586f60d7bc5d7c1ef5d62949a5a23",
+    "subsets/with_peak_matched__cgre1338__mixture/46.csv": "b13f02b3aa4e9d58e229747ecb5b41ab7a2b439192fbe7b7f2467c951f0b60db",
+    "subsets/with_peak_matched__cgre1338__peak/42.csv": "7015c961913908f435c412e0c0f7f77f3c3770170ed7c3d000cf9b5cd85e7909",
+    "subsets/with_peak_matched__cgre1338__peak/43.csv": "7cfd3161cf3ff147278fc3093ba16ee4b4d891ad7950ad4e9f8d885e2dc8b740",
+    "subsets/with_peak_matched__cgre1338__peak/44.csv": "e7c79975f21e90628d1a7b198d56eb5ef79a34d54d2a9b33a07afd9f895807c6",
+    "subsets/with_peak_matched__cgre1338__peak/45.csv": "84fbda2e6f3847ef34e3ea92d8e4f62170007e9a63be38896a0ab23126aeb632",
+    "subsets/with_peak_matched__cgre1338__peak/46.csv": "09d5a4eb4c70fac3f36b442546c711b30dda1db8a7a91645d0067d5297f1b8ee",
+    "subsets/with_peak_matched__cgre4111__wt/42.csv": "4bb3513b3eac0f8120d93060322469f17ba2a4a7968746a7d8b18dbd687ec86e",
+    "subsets/with_peak_matched__cgre4111__wt/43.csv": "594e930c93dd8cc9af537d55b7ab3cc9199e9386c468094c4fd61a55992022ce",
+    "subsets/with_peak_matched__cgre4111__wt/44.csv": "1db13b3c31571dfd03463a4111a9c0aae061bce88b77baa5a45e56d2532944bf",
+    "subsets/with_peak_matched__cgre4111__wt/45.csv": "74593a35da2df2dcf8701549ccab6474a6775122274268192916bab0f2126321",
+    "subsets/with_peak_matched__cgre4111__wt/46.csv": "549d59bc601e4d6915174a1d1ac75823158bad560398676674ca9bf39619beda",
+    "subsets/with_peak_matched__cgre4111__mixture/42.csv": "1755b402b28300e2a0e9d28727600745ff66b4a53ecc70f6697324be61949f3d",
+    "subsets/with_peak_matched__cgre4111__mixture/43.csv": "949a9647d77f8fdc9082db4287ac6b8249dce36c4a364cdd9fbc29b5a0798728",
+    "subsets/with_peak_matched__cgre4111__mixture/44.csv": "56ca24717e01a81cd5608bfea041f61117960dcbb7fffe5db77108c82e676b15",
+    "subsets/with_peak_matched__cgre4111__mixture/45.csv": "75bbeb7b239015a21ba0b6022bc35991e286fd0666a9d38414f88b3e846cfa7a",
+    "subsets/with_peak_matched__cgre4111__mixture/46.csv": "a3bca73fed798e62e95249c5f8b26c13162f0b0608eac60bedc146cc1097d189",
+    "subsets/with_peak_matched__cgre4111__peak/42.csv": "066ef1e96343770bbe8f64a439f292ed3bd392d9eeed8e25a483f276a56de2a7",
+    "subsets/with_peak_matched__cgre4111__peak/43.csv": "2d03fe4b9213612361bf71a6c22252e23069262eae934a3e921753fbc66e139c",
+    "subsets/with_peak_matched__cgre4111__peak/44.csv": "b81ba879dc2a99e1dc01ce9fe9c2d349263056d063b944f4765c167131d59f0b",
+    "subsets/with_peak_matched__cgre4111__peak/45.csv": "5b4655627ec9a074fd020b70cdf9eb7597d3f96d477b9d95844acf81e677a9b0",
+    "subsets/with_peak_matched__cgre4111__peak/46.csv": "6eaaa50b916e5250449691509f1cef95ec16165cd80f128f9fccbb19815c7b66",
+    "subsets/with_peak_matched__cgre9708__wt/42.csv": "de902bfa61c7f9703c66539c9fa5a99b34bf560a6bf68a70238bd1b3e0828e65",
+    "subsets/with_peak_matched__cgre9708__wt/43.csv": "8f1fef8a3df9b6b56f776247a45e422d33a087baa5ab187562cf88c31ae5b646",
+    "subsets/with_peak_matched__cgre9708__wt/44.csv": "8fd688a2e5e661c410b50298ba03cf5e312a0c0d5e3cb201314f729fc61ce086",
+    "subsets/with_peak_matched__cgre9708__wt/45.csv": "e3ab63da59e47143f63b1ca4812736373b6d73e3fd6370d5611c001adcc054d3",
+    "subsets/with_peak_matched__cgre9708__wt/46.csv": "22e0c6fb807c1a460b37cbff8b4c8bfaaad21604654a2ed616368bd3b49e4a1d",
+    "subsets/with_peak_matched__cgre9708__mixture/42.csv": "8b52a6b6a0ae61e22eec98e0cce2b0fc528dfd71d828c07cfe3bd98875c9b2b4",
+    "subsets/with_peak_matched__cgre9708__mixture/43.csv": "b1082f0c6ba527cb92821a30cf6447f50ae5905b41f99fa903f40daa21982fa6",
+    "subsets/with_peak_matched__cgre9708__mixture/44.csv": "a042ca4e0d0099ac1a8bba9453b00f8edfb9e39ea38f42a1570babb3c9b6ff87",
+    "subsets/with_peak_matched__cgre9708__mixture/45.csv": "f4760032c983885a0a1fab6b4f46047aa3bcfcd79301ed2bb5fe2819bf0a264c",
+    "subsets/with_peak_matched__cgre9708__mixture/46.csv": "c69e190244f0e94504474075f586750bcef17b7c89b9e81781b50cd41b1d394f",
+    "subsets/with_peak_matched__cgre9708__peak/42.csv": "628c845e645651d05223848bb5b1a799a9d04af6c184cd8a8d7e31225ae7ae5f",
+    "subsets/with_peak_matched__cgre9708__peak/43.csv": "491ab2db6a63ff4d998f7d23e193c6bf49a9a0c015240a85804b9674a0d2790e",
+    "subsets/with_peak_matched__cgre9708__peak/44.csv": "f20ef2edfa408f1b7f0b967509937a63bd0b6835d8d9135f40627bdb9e160f7b",
+    "subsets/with_peak_matched__cgre9708__peak/45.csv": "cdad61bdfc9dddd3eeb0ccc389931a559e5994ac981ec4302a048d99ab56ac41",
+    "subsets/with_peak_matched__cgre9708__peak/46.csv": "513dc1404152e91fc85240ef06f56c468fed1dcc15f5515aa9666ddb910f8dd0"
+  },
+  "inputs": {
+    "data/processed/aa/baseline_v1/sequences.csv": "8274406cfdfe9d08c77555165ccce6c57dad970838dbd07556c0200443570ae3",
+    "data/processed/aa/240228_aadata_new-cgres-err1.csv": "5b55a4d0849fbbc7eeaaf92c6a9ac1d9c6a246ff4688a59690b28cb09b1678b2",
+    "data/raw/aa/references/protein_seqs.fa": "8094450b43962086d8c5ac63c844a3dc6b8ddc560d54b54fb37fda1507e10e6a"
+  },
+  "tests_sha256": "90f24534f3e730c01c18cab3dc630e0e9bc1f88b3fcae6bead23b22e49b380bf",
+  "policy": "Equal training and validation budgets within each target/comparison. No black dots. Mixture contains other three large peaks and all 11 Minis. Target test unchanged; no target data in WT/mixture training or validation. Peak control uses target train/validation only. No active learning."
+}

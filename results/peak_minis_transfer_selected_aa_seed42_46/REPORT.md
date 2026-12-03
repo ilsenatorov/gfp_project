@@ -8,8 +8,6 @@ Each large artificial peak is predicted from either natural cgreGFP WT or the ot
 
 ## Designs
 
-**Maximum data:** each source retains 20% for source-only validation and contributes all remaining records to training. Source sizes therefore differ and are printed on the x-axis.
-
 **Matched budget:** every condition uses 14,709 training and 4,277 source-validation records. The diverse mixture uses capped equal water-filling so all eligible large and Mini landscapes contribute. WT → WT is the in-domain reference.
 
 CNN training uses 60 mandatory epochs, up to 120 epochs, with 20-epoch patience counted only after epoch 60. Checkpoints use source-validation MSE only.
@@ -20,7 +18,7 @@ The diverse source mixture is not uniformly better than natural cgreGFP WT. The 
 
 For **cgre1338**, WT is clearly better: matched CNN Pearson r is 0.821 versus 0.616 for the mixture, and matched MLP is 0.743 versus 0.696. The mixture also underperforms for **cgre4111** with CNN and MLP in Pearson r (0.773 → 0.723 and 0.840 → 0.749), although Aubin benefits in R². These target-specific differences show that sequence diversity alone does not guarantee transfer; the relationship between the source landscapes and the held-out peak matters.
 
-The matched-size results support the same conclusion as the maximum-data results, so the pattern is not explained only by the larger source pool. Pearson and Spearman are the main transfer metrics; R² is reported as a calibration/error metric and can become very negative when a model predicts the target range poorly. The four models therefore do not identify one universally best source strategy.
+Pearson and Spearman are the main transfer metrics; R² is reported as a calibration/error metric and can become very negative when a model predicts the target range poorly. The four models therefore do not identify one universally best source strategy.
 
 This benchmark tests **source composition**, not similarity-based selection or active learning. The next comparison, if needed, should hold the source composition fixed and test similarity-aware sampling separately.
 
@@ -35,25 +33,6 @@ Both source conditions contain 14,709 training sequences.
 | cgre4111 | 0.688 vs 0.651 | 0.673 vs 0.638 |
 | cgre9708 | 0.691 vs **0.739** | 0.728 vs **0.737** |
 
-### Spearman comparison: maximum available source data
-
-Each condition uses all available source records; source sizes therefore differ slightly.
-
-| Target | CNN: WT vs mixture | MLP: WT vs mixture |
-|---|---:|---:|
-| cgre132 | 0.839 vs **0.853** | 0.851 vs 0.850 |
-| cgre1338 | 0.639 vs 0.565 | 0.645 vs 0.607 |
-| cgre4111 | 0.680 vs 0.660 | 0.671 vs 0.648 |
-| cgre9708 | 0.716 vs **0.739** | 0.736 vs **0.750** |
-
-## Maximum-data comparison
-
-![Maximum pearson](maximum_pearson.png)
-
-![Maximum spearman](maximum_spearman.png)
-
-![Maximum r2](maximum_r2.png)
-
 ## Matched-budget comparison
 
 ![Matched pearson](matched_pearson.png)
@@ -65,3 +44,9 @@ Each condition uses all available source records; source sizes therefore differ 
 ▼ marks mean R² below −1; tables retain exact values.
 
 [Per-seed metrics](per_seed_metrics.csv) · [Summary](summary.csv) · [Training QC](training_qc.csv) · [Sample counts](sample_counts.csv) · [Split audit](split_audit.csv) · [Protocols](protocol.json)
+
+## New three-way comparison
+
+[WT vs other peaks + Minis vs target peak itself](../peak_self_transfer_seed42_46/REPORT.md): equal training and validation budgets per target, four models, five seeds, no black dots.
+
+[Archived maximum-data comparison](archive/maximum_comparison.md) — superseded; source budgets were unequal.
