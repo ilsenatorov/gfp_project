@@ -1,6 +1,6 @@
 # Additional single-species controls for MLP matrices
 
-Status: prepared.
+Status: complete.
 
 All five landscape test partitions excluded globally from training and validation. Only original train records used for fitting. Same maximum feasible training and validation budgets across every row within each matrix. Capped equal allocation per source. Five seeds vary sampling and initialization. One fit per row predicts all five tests; target-included rows are in-domain mixtures, target-absent rows measure transfer.
 
@@ -20,4 +20,6 @@ MLP on positional OHE; seeds 42–46; existing training settings unchanged. Each
 
 ## Submission
 
-Condor DAG **125630**: 55 CPU fits, no GPU requested. All split audits passed; reference projection tested to preserve original cgre/peak encodings exactly. Finalizer updates the parent matrix figures after completion.
+Condor DAG **125630**: 55 CPU fits, no GPU requested. All split audits passed; reference projection tested to preserve original cgre/peak encodings exactly. All 55 fits are complete; the parent matrix figures include these rows.
+
+[Updated RQ1 matrices](../peak_combination_matrix_seed42_46/REPORT.md) · [Per-seed metrics](per_seed_metrics.csv) · [Mean and SD](summary.csv).

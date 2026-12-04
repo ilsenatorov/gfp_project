@@ -6,9 +6,9 @@ All five landscape test partitions excluded globally from training and validatio
 
 | Matrix | Training per row | Validation per row | Rows |
 |---|---:|---:|---:|
-| 1+ source landscapes | 2,508 | 836 | 33 |
-| 2+ source landscapes | 5,068 | 1,689 | 28 |
-| 3+ source landscapes | 9,996 | 3,332 | 18 |
+| 1+ source landscapes | 2,508 | 836 | 36 |
+| 2+ source landscapes | 5,068 | 1,689 | 32 |
+| 3+ source landscapes | 9,996 | 3,332 | 22 |
 
 All combinations through five landscapes are included, plus WT + four peaks + 11 Minis and Megamix (also cgre black dots). Target-containing cells do not use test records; their source validation may contain independent records from that landscape.
 
@@ -44,6 +44,6 @@ Heavy artifacts: `/data/users/akolchina/gfp_project/peak_combination_matrix_seed
 
 ## Additional controls
 
-[WT controls for matrices 2/3 and avGFP, amacGFP, ppluGFP controls for all matrices](../peak_matrix_species_controls_seed42_46/REPORT.md) are being added at the same training/validation budgets, with five seeds and unchanged tests. The finalizer adds their rows to these figures. Cross-species sequences use reference alignment projected onto cgre positions. avGFP lacks shared WT-control fluorescence calibration.
+[WT controls for matrices 2/3 and avGFP, amacGFP, ppluGFP controls for all matrices](../peak_matrix_species_controls_seed42_46/REPORT.md) are complete and included in all figures above at the same training/validation budgets, with five seeds and unchanged tests (55 additional fits). Single-species controls are included even in matrices 2 and 3. Cross-species sequences use reference alignment projected onto cgre positions. avGFP lacks shared WT-control fluorescence calibration.
 
 [Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.
