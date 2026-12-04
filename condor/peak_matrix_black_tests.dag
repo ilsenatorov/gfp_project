@@ -1,0 +1,2 @@
+JOB EVALUATE condor/peak_matrix_black_tests.sub
+SCRIPT DEFER 75 60 PRE EVALUATE /nethome/akolchina/miniconda3/envs/combi/bin/python -m scripts.peak_matrix_black_tests ready

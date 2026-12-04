@@ -1,0 +1,27 @@
+{
+  "parent_protocol_sha256": "dfa67a5e10fbee6b0d8498367691180a02483f6d1f42d5375c6724c685d06c28",
+  "black_data_sha256": "73b246a2afc3928efb97dcda43fda795c3e63f14ddfe511c3becc7be131a8caa",
+  "tests_sha256": "4dd53b1afb07b8109c97d4d501ee29f3c4b32e3d90967e6f0d39677d8a13c82b",
+  "code_sha256": "0310f898d9325fc0868f5632afd5f762c98391ca690f9acb5d53557a0c897f1a",
+  "tests": [
+    "cgreGFP",
+    "cgre132",
+    "cgre1338",
+    "cgre4111",
+    "cgre9708",
+    "cgre_black_dots",
+    "amac_black_dots",
+    "pplu_black_dots",
+    "All black dots",
+    "Minis",
+    "avGFP",
+    "amacGFP",
+    "ppluGFP"
+  ],
+  "counts": {
+    "cgre_black_dots": 17,
+    "amac_black_dots": 60,
+    "pplu_black_dots": 108,
+    "All black dots": 185
+  }
+}

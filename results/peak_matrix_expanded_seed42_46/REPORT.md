@@ -1,5 +1,7 @@
 # RQ1 expanded: ten test groups and Minis combinations
 
+**[Updated evaluation: black dots from cgre, amac and pplu, plus their pooled score](black_dot_all_species/REPORT.md)** — submitted as DAG 126039. This extends the final matrices to 13 columns using the same fitted models.
+
 Status: submitted.
 
 Condor DAG **125775**: 895 task/seed evaluations, up to 40 concurrent CPU jobs, no GPUs. Includes 310 compatible checkpoint evaluations and 585 new fits. All split audits passed. The finalizer generates the matrices after all jobs finish.
