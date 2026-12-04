@@ -140,7 +140,12 @@ def finalize(d):
                             for r in v:
                                 if r['n_combinations']<r['n_requested']:ax.annotate(f"*{r['n_combinations']}/{r['n_requested']}",(r['n_train'],r['mean']),xytext=(0,8),textcoords='offset points',ha='center',fontsize=8,color=color)
                     ax.set_title('Test: '+gene);ax.set_xlabel('Training sequences');ax.set_ylabel({'r2':'R²','spearman':'Spearman','pearson':'Pearson','rmse':'RMSE','wasserstein':'Wasserstein distance'}[metric]);ax.set_xticks(BUDGETS);ax.tick_params(axis='x',labelrotation=30);ax.grid(alpha=.2);ax.spines[['top','right']].set_visible(False)
-                    if metric in ['r2','spearman','pearson']:ax.set_ylim(-1,1)
+                    # Keep bounded correlations comparable while using the available
+                    # vertical space for the non-bounded distribution metrics.
+                    if metric=='r2': ax.set_ylim(-1,1)
+                    elif metric in ['spearman','pearson']: ax.set_ylim(0.2,1.0)
+                    elif metric=='rmse': ax.set_ylim(0.25,2.2)
+                    elif metric=='wasserstein': ax.set_ylim(0.1,2.1)
                 axs[5].axis('off');h,l=axs[0].get_legend_handles_labels();axs[5].legend(h,l,loc='center',frameon=False)
                 fig.suptitle('MLP: training budget and source diversity\n'+('Natural WT included in mixtures' if family=='with_wt' else 'Artificial mixtures versus WT-only')+' · '+('all available combinations' if mode=='available_combinations' else 'same combinations at every size'),fontsize=20)
                 for ext in ['png','pdf']:fig.savefig(PUB/f'{family}_{mode}_{metric}.{ext}',dpi=220,bbox_inches='tight')

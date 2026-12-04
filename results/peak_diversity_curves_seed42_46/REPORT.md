@@ -38,3 +38,27 @@ Heavy artifacts: `/data/users/akolchina/gfp_project/peak_diversity_curves_seed42
 [Fixed-combination sensitivity plot](with_wt_fixed_combinations_spearman.png)
 
 [Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.
+
+![without_wt](without_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](without_wt_fixed_combinations_spearman.png)
+
+![with_wt](with_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](with_wt_fixed_combinations_spearman.png)
+
+![without_wt](without_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](without_wt_fixed_combinations_spearman.png)
+
+![with_wt](with_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](with_wt_fixed_combinations_spearman.png)
+
+![without_wt](without_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](without_wt_fixed_combinations_spearman.png)
+
+![with_wt](with_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](with_wt_fixed_combinations_spearman.png)
