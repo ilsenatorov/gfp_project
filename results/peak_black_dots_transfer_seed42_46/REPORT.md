@@ -1,5 +1,7 @@
 # Transfer with cgre black dots
 
+[Slide-ready WT-versus-mixture tables](WT_VS_MIXTURE_TABLES.md) · [CPU preliminary report](preliminary_cpu/REPORT.md)
+
 Status: prepared; submission recorded separately.
 
 Equal training and validation budgets within each target/comparison. Black dots added only to mixture. Target test unchanged; no target data in WT/mixture training or validation. Peak control uses target train/validation only. No active learning.

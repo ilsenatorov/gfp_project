@@ -1,5 +1,7 @@
 # Extended WT vs mixture transfer (no black dots)
 
+[Slide-ready WT-versus-mixture comparison tables](../peak_black_dots_transfer_seed42_46/WT_VS_MIXTURE_TABLES.md)
+
 Status: complete. All 160 fits available in metrics.csv.
 
 Equal training and validation budgets within each target/comparison. No black dots. Mixture contains other three large peaks and all 11 Minis. Target test unchanged; no target data in WT/mixture training or validation. No active learning.
