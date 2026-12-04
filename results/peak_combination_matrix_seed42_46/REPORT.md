@@ -14,7 +14,7 @@ All combinations through five landscapes are included, plus WT + four peaks + 11
 
 Test sizes: cgreGFP: 4,904, cgre132: 854, cgre1338: 1,787, cgre4111: 1,643, cgre9708: 836.
 
-MLP on positional OHE; seeds 42–46; existing training settings unchanged. Each row is fitted once per seed and evaluated on all five columns. Heatmaps show mean metrics; CSV includes per-seed values and SD. All cell values are black. **Bold values mark the best score in each test-landscape column within that matrix, including ties at two decimal places.** Bold indicates the highest displayed mean, not statistical significance. Pearson, Spearman and R² PNG/PDF versions are generated automatically; R² color scale is limited to [−1, 1], annotations retain actual values.
+MLP on positional OHE; seeds 42–46; existing training settings unchanged. Each row is fitted once per seed and evaluated on all five columns. Heatmap cells show mean ± sample SD across five seeds (ddof=1); CSV includes exact per-seed values and SD. All cell values are black. **Bold values mark the best score in each test-landscape column within that matrix, including ties at two decimal places.** Bold indicates the highest displayed mean, not statistical significance. Pearson, Spearman and R² PNG/PDF versions are generated automatically; R² color scale is limited to [−1, 1], annotations retain actual values.
 
 [Protocol](protocol.json) · [Source counts](sample_counts.csv) · [Split audit](split_audit.csv).
 
@@ -26,18 +26,18 @@ Heavy artifacts: `/data/users/akolchina/gfp_project/peak_combination_matrix_seed
 
 ## Matrix 1
 
-![Spearman](matrix_1_spearman_black_bold.png)
+![Spearman](matrix_1_spearman_mean_sd.png)
 
-[Pearson](matrix_1_pearson_black_bold.png) · [R²](matrix_1_r2_black_bold.png) · [PDF](matrix_1_spearman_black_bold.pdf)
+[Pearson](matrix_1_pearson_mean_sd.png) · [R²](matrix_1_r2_mean_sd.png) · [PDF](matrix_1_spearman_mean_sd.pdf)
 
 ## Matrix 2
 
-![Spearman](matrix_2_spearman_black_bold.png)
+![Spearman](matrix_2_spearman_mean_sd.png)
 
-[Pearson](matrix_2_pearson_black_bold.png) · [R²](matrix_2_r2_black_bold.png) · [PDF](matrix_2_spearman_black_bold.pdf)
+[Pearson](matrix_2_pearson_mean_sd.png) · [R²](matrix_2_r2_mean_sd.png) · [PDF](matrix_2_spearman_mean_sd.pdf)
 
 ## Matrix 3
 
-![Spearman](matrix_3_spearman_black_bold.png)
+![Spearman](matrix_3_spearman_mean_sd.png)
 
-[Pearson](matrix_3_pearson_black_bold.png) · [R²](matrix_3_r2_black_bold.png) · [PDF](matrix_3_spearman_black_bold.pdf)
+[Pearson](matrix_3_pearson_mean_sd.png) · [R²](matrix_3_r2_mean_sd.png) · [PDF](matrix_3_spearman_mean_sd.pdf)
