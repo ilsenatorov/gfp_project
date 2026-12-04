@@ -11,6 +11,11 @@ ROOT=Path(__file__).resolve().parents[1]
 PUB=ROOT/'results/peak_combination_matrix_seed42_46'
 p=json.loads((PUB/'protocol.json').read_text())
 rows=list(csv.DictReader((PUB/'summary.csv').open()))
+controls=ROOT/'results/peak_matrix_species_controls_seed42_46'
+if (controls/'summary.csv').exists():
+ extra=json.loads((controls/'protocol.json').read_text())
+ p['tasks'].update(extra['tasks'])
+ rows.extend(csv.DictReader((controls/'summary.csv').open()))
 genes=['cgreGFP','cgre132','cgre1338','cgre4111','cgre9708']
 plt.rcParams.update({'font.size':12,'pdf.fonttype':42})
 cmap=LinearSegmentedColormap.from_list('pink_blue',['#BD4386','#FAF8FA','#2675AE'])

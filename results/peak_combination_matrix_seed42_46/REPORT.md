@@ -41,3 +41,7 @@ Heavy artifacts: `/data/users/akolchina/gfp_project/peak_combination_matrix_seed
 ![Spearman](matrix_3_spearman_mean_sd.png)
 
 [Pearson](matrix_3_pearson_mean_sd.png) · [R²](matrix_3_r2_mean_sd.png) · [PDF](matrix_3_spearman_mean_sd.pdf)
+
+## Additional controls
+
+[WT controls for matrices 2/3 and avGFP, amacGFP, ppluGFP controls for all matrices](../peak_matrix_species_controls_seed42_46/REPORT.md) are being added at the same training/validation budgets, with five seeds and unchanged tests. The finalizer adds their rows to these figures. Cross-species sequences use reference alignment projected onto cgre positions. avGFP lacks shared WT-control fluorescence calibration.
