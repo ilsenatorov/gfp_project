@@ -26,18 +26,18 @@ Heavy artifacts: `/data/users/akolchina/gfp_project/peak_combination_matrix_seed
 
 ## Matrix 1
 
-![Spearman](matrix_1_spearman.png)
+![Spearman](matrix_1_spearman_black_bold.png)
 
-[Pearson](matrix_1_pearson.png) · [R²](matrix_1_r2.png) · [PDF](matrix_1_spearman.pdf)
+[Pearson](matrix_1_pearson_black_bold.png) · [R²](matrix_1_r2_black_bold.png) · [PDF](matrix_1_spearman_black_bold.pdf)
 
 ## Matrix 2
 
-![Spearman](matrix_2_spearman.png)
+![Spearman](matrix_2_spearman_black_bold.png)
 
-[Pearson](matrix_2_pearson.png) · [R²](matrix_2_r2.png) · [PDF](matrix_2_spearman.pdf)
+[Pearson](matrix_2_pearson_black_bold.png) · [R²](matrix_2_r2_black_bold.png) · [PDF](matrix_2_spearman_black_bold.pdf)
 
 ## Matrix 3
 
-![Spearman](matrix_3_spearman.png)
+![Spearman](matrix_3_spearman_black_bold.png)
 
-[Pearson](matrix_3_pearson.png) · [R²](matrix_3_r2.png) · [PDF](matrix_3_spearman.pdf)
+[Pearson](matrix_3_pearson_black_bold.png) · [R²](matrix_3_r2_black_bold.png) · [PDF](matrix_3_spearman_black_bold.pdf)

@@ -31,5 +31,5 @@ for tier in [1,2,3]:
   label={'spearman':'Spearman','pearson':'Pearson','r2':'R²'}[metric]
   ax.set_title(f'MLP · {label} · {p["tiers"][str(tier)]["n_train"]:,} training sequences\n{tier}+ sources · mean across five seeds',pad=18)
   fig.colorbar(im,ax=ax,shrink=.6)
-  for ext in ['png','pdf']:fig.savefig(PUB/f'matrix_{tier}_{metric}.{ext}',dpi=220,bbox_inches='tight')
+  for ext in ['png','pdf']:fig.savefig(PUB/f'matrix_{tier}_{metric}_black_bold.{ext}',dpi=220,bbox_inches='tight')
   plt.close(fig)
