@@ -1,5 +1,7 @@
 # Equal-budget MLP landscape matrices
 
+**[Expanded RQ1: ten test columns, Minis combinations and mixtures without WT](../peak_matrix_expanded_seed42_46/REPORT.md)** — submitted as Condor DAG 125775. Includes held-out black cgre, pooled Minis, avGFP, amacGFP and ppluGFP tests. The completed original matrices remain below.
+
 Status: complete.
 
 All five landscape test partitions excluded globally from training and validation. Only original train records used for fitting. Same maximum feasible training and validation budgets across every row within each matrix. Capped equal allocation per source. Five seeds vary sampling and initialization. One fit per row predicts all five tests; target-included rows are in-domain mixtures, target-absent rows measure transfer.
