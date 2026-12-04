@@ -14,7 +14,7 @@ All combinations through five landscapes are included, plus WT + four peaks + 11
 
 Test sizes: cgreGFP: 4,904, cgre132: 854, cgre1338: 1,787, cgre4111: 1,643, cgre9708: 836.
 
-MLP on positional OHE; seeds 42–46; existing training settings unchanged. Each row is fitted once per seed and evaluated on all five columns. Heatmaps show mean metrics; CSV includes per-seed values and SD. Pearson, Spearman and R² PNG/PDF versions are generated automatically; R² color scale is limited to [−1, 1], annotations retain actual values.
+MLP on positional OHE; seeds 42–46; existing training settings unchanged. Each row is fitted once per seed and evaluated on all five columns. Heatmaps show mean metrics; CSV includes per-seed values and SD. **Bold values mark the best score in each test-landscape column within that matrix, including ties at two decimal places.** Bold indicates the highest displayed mean, not statistical significance. Pearson, Spearman and R² PNG/PDF versions are generated automatically; R² color scale is limited to [−1, 1], annotations retain actual values.
 
 [Protocol](protocol.json) · [Source counts](sample_counts.csv) · [Split audit](split_audit.csv).
 
