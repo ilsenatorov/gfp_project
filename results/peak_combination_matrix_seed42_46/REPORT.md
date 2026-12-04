@@ -45,3 +45,5 @@ Heavy artifacts: `/data/users/akolchina/gfp_project/peak_combination_matrix_seed
 ## Additional controls
 
 [WT controls for matrices 2/3 and avGFP, amacGFP, ppluGFP controls for all matrices](../peak_matrix_species_controls_seed42_46/REPORT.md) are being added at the same training/validation budgets, with five seeds and unchanged tests. The finalizer adds their rows to these figures. Cross-species sequences use reference alignment projected onto cgre positions. avGFP lacks shared WT-control fluorescence calibration.
+
+[Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.

@@ -1,6 +1,6 @@
 # MLP: training budget versus source diversity
 
-Status: prepared.
+Status: complete.
 
 MLP only. Frozen five-landscape test partitions excluded globally from training/validation. Capped equal allocation per landscape, including each Mini and the black-dot group; exhausted sources redistribute their remaining share. No replacement. Infeasible combinations omitted and explicitly recorded. Fixed 836 source-validation records per fit. Within each seed, average equally across available combinations before averaging across five seeds. These are source-mixture learning curves, not active learning.
 
@@ -28,3 +28,13 @@ Pearson, Spearman, R², RMSE and Wasserstein curves in PNG/PDF; exact per-seed/p
 Condor DAG **124788**: 735 CPU fits, no GPU requested, maximum 40 concurrent fits. All 735 task/seed split audits passed. Automatic finalizer generates plots and reusable CSV tables.
 
 Heavy artifacts: `/data/users/akolchina/gfp_project/peak_diversity_curves_seed42_46/`.
+
+![without_wt](without_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](without_wt_fixed_combinations_spearman.png)
+
+![with_wt](with_wt_available_combinations_spearman.png)
+
+[Fixed-combination sensitivity plot](with_wt_fixed_combinations_spearman.png)
+
+[Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.

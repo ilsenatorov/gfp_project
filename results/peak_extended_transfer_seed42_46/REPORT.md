@@ -1,6 +1,6 @@
 # Extended WT vs mixture transfer (no black dots)
 
-Status: prepared; submission recorded separately.
+Status: complete. All 160 fits available in metrics.csv.
 
 Equal training and validation budgets within each target/comparison. No black dots. Mixture contains other three large peaks and all 11 Minis. Target test unchanged; no target data in WT/mixture training or validation. No active learning.
 
@@ -22,3 +22,11 @@ Condor DAG **122913**: 160 fits (40 CNN GPU, 120 CPU), submitted 3 December 2026
 [Protocol](protocol.json) · [Per-source sample counts](sample_counts.csv) · [Split audit](split_audit.csv).
 
 Artifacts: `/data/users/akolchina/gfp_project/peak_extended_transfer_seed42_46/`.
+
+[Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.
+
+[Completed result tables](RESULT_TABLES.md): Pearson, Spearman and R² by source, target and model.
+
+## Main result
+
+At the maximum matched budget, mixture training does not consistently beat WT. CNN Spearman (WT vs mixture): cgre132 **0.839 vs 0.853**; cgre1338 **0.641 vs 0.560**; cgre4111 **0.683 vs 0.660**; cgre9708 **0.712 vs 0.744**. These are five-seed means; result tables include SD and the other models.

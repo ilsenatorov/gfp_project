@@ -52,3 +52,5 @@ Both source conditions contain 14,709 training sequences.
 [Archived maximum-data comparison](archive/maximum_comparison.md) — superseded; source budgets were unequal.
 
 [Extended matched-budget comparison](../peak_extended_transfer_seed42_46/REPORT.md): up to 19,613 training sequences per arm, no black dots; unlike the archived maximum comparison, source sizes are equal within each target.
+
+[Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.
