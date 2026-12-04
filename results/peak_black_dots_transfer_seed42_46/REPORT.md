@@ -20,3 +20,5 @@ Black dots: 84 unique added; 12 overlaps excluded. Fitness: `rescaled`.
 | with_peak_matched | cgre9708 | 2508 | 836 | 836 |
 
 [Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.
+
+**[Preliminary non-CNN results](preliminary_cpu/REPORT.md)** — complete five-seed Aubin, Linear and MLP comparisons; CNN pending.

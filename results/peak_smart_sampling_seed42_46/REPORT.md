@@ -23,3 +23,5 @@ Condor DAG **123064**, submitted 3 December 2026. **1,640 fits: 410 GPU / 1,230 
 Exact Hamming implementation verified against brute-force distances and zero self-distances. Full artifacts, distances and selected record IDs: `/data/users/akolchina/gfp_project/peak_smart_sampling_seed42_46/`.
 
 [Source contributions](SOURCE_COUNTS.md): training/validation counts from each large peak, Minis and black dots; exact Mini counts in CSV.
+
+**[Preliminary non-CNN results](preliminary_cpu/REPORT.md)** — complete five-seed Aubin, Linear and MLP comparisons; CNN pending.
