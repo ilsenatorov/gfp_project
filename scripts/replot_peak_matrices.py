@@ -27,7 +27,7 @@ for tier in [1,2,3]:
   ax.set_yticks(range(len(names)),[p['tasks'][t]['label'] for t in names]);ax.set_ylabel('Training sources')
   for i in range(len(names)):
    for j in range(5):
-    ax.text(j,i,f'{values[i,j]:.2f}',ha='center',va='center',color='white' if abs(values[i,j])>.65 else '#222222',fontweight='bold' if best[i,j] else 'normal')
+    ax.text(j,i,f'{values[i,j]:.2f}',ha='center',va='center',color='black',fontweight='bold' if best[i,j] else 'normal')
   label={'spearman':'Spearman','pearson':'Pearson','r2':'R²'}[metric]
   ax.set_title(f'MLP · {label} · {p["tiers"][str(tier)]["n_train"]:,} training sequences\n{tier}+ sources · mean across five seeds',pad=18)
   fig.colorbar(im,ax=ax,shrink=.6)
