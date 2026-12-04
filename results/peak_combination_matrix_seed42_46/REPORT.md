@@ -1,6 +1,6 @@
 # Equal-budget MLP landscape matrices
 
-Status: prepared.
+Status: complete.
 
 All five landscape test partitions excluded globally from training and validation. Only original train records used for fitting. Same maximum feasible training and validation budgets across every row within each matrix. Capped equal allocation per source. Five seeds vary sampling and initialization. One fit per row predicts all five tests; target-included rows are in-domain mixtures, target-absent rows measure transfer.
 
@@ -23,3 +23,21 @@ MLP on positional OHE; seeds 42–46; existing training settings unchanged. Each
 Condor DAG **124374**: 395 CPU fits, no GPU requested, maximum 40 concurrent fits. All 395 task/seed split audits passed. Finalizer produces three matrices for each metric automatically.
 
 Heavy artifacts: `/data/users/akolchina/gfp_project/peak_combination_matrix_seed42_46/`.
+
+## Matrix 1
+
+![Spearman](matrix_1_spearman.png)
+
+[Pearson](matrix_1_pearson.png) · [R²](matrix_1_r2.png) · [PDF](matrix_1_spearman.pdf)
+
+## Matrix 2
+
+![Spearman](matrix_2_spearman.png)
+
+[Pearson](matrix_2_pearson.png) · [R²](matrix_2_r2.png) · [PDF](matrix_2_spearman.pdf)
+
+## Matrix 3
+
+![Spearman](matrix_3_spearman.png)
+
+[Pearson](matrix_3_pearson.png) · [R²](matrix_3_r2.png) · [PDF](matrix_3_spearman.pdf)
