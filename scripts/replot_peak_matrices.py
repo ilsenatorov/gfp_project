@@ -21,6 +21,8 @@ plt.rcParams.update({'font.size':12,'pdf.fonttype':42})
 cmap=LinearSegmentedColormap.from_list('pink_blue',['#BD4386','#FAF8FA','#2675AE'])
 for tier in [1,2,3]:
  names=[t for t,s in p['tasks'].items() if s['tier']==tier]
+ species_order={name:i for i,name in enumerate(['cgreGFP','avGFP','amacGFP','ppluGFP'])}
+ names.sort(key=lambda t: species_order.get(p['tasks'][t]['label'],len(species_order)))
  for metric in ['pearson','spearman','r2']:
   lookup={(r['task'],r['test_gene']):float(r['mean']) for r in rows if r['metric']==metric}
   sd_lookup={(r['task'],r['test_gene']):float(r['sd']) for r in rows if r['metric']==metric}
