@@ -26,21 +26,21 @@ Heavy artifacts: `/data/users/akolchina/gfp_project/peak_combination_matrix_seed
 
 ## Matrix 1
 
-![Spearman](matrix_1_spearman_mean_sd.png)
+![Spearman](matrix_1_spearman_reordered.png)
 
-[Pearson](matrix_1_pearson_mean_sd.png) · [R²](matrix_1_r2_mean_sd.png) · [PDF](matrix_1_spearman_mean_sd.pdf)
+[Pearson](matrix_1_pearson_reordered.png) · [R²](matrix_1_r2_reordered.png) · [PDF](matrix_1_spearman_reordered.pdf)
 
 ## Matrix 2
 
-![Spearman](matrix_2_spearman_mean_sd.png)
+![Spearman](matrix_2_spearman_reordered.png)
 
-[Pearson](matrix_2_pearson_mean_sd.png) · [R²](matrix_2_r2_mean_sd.png) · [PDF](matrix_2_spearman_mean_sd.pdf)
+[Pearson](matrix_2_pearson_reordered.png) · [R²](matrix_2_r2_reordered.png) · [PDF](matrix_2_spearman_reordered.pdf)
 
 ## Matrix 3
 
-![Spearman](matrix_3_spearman_mean_sd.png)
+![Spearman](matrix_3_spearman_reordered.png)
 
-[Pearson](matrix_3_pearson_mean_sd.png) · [R²](matrix_3_r2_mean_sd.png) · [PDF](matrix_3_spearman_mean_sd.pdf)
+[Pearson](matrix_3_pearson_reordered.png) · [R²](matrix_3_r2_reordered.png) · [PDF](matrix_3_spearman_reordered.pdf)
 
 ## Additional controls
 
