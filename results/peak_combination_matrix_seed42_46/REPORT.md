@@ -1,8 +1,8 @@
 # Equal-budget MLP landscape matrices
 
-[All-species black-dot evaluation for the expanded matrices](../peak_matrix_expanded_seed42_46/black_dot_all_species/REPORT.md): cgre, amac, pplu and pooled black dots; submitted, awaiting the expanded fits.
+**[Completed expanded matrices: 13 test columns, including all-species black dots](../peak_matrix_expanded_seed42_46/black_dot_all_species/REPORT.md)** — 179 training settings, five seeds each, with Spearman, Pearson and R² figures and tables.
 
-**[Expanded RQ1: ten test columns, Minis combinations and mixtures without WT](../peak_matrix_expanded_seed42_46/REPORT.md)** — submitted as Condor DAG 125775. Includes held-out black cgre, pooled Minis, avGFP, amacGFP and ppluGFP tests. The completed original matrices remain below.
+**[Expanded RQ1 design and ten-column matrices](../peak_matrix_expanded_seed42_46/REPORT.md)** — complete. Includes Minis combinations and mixtures without WT. The original matrices remain below.
 
 Status: complete.
 

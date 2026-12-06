@@ -1,8 +1,8 @@
 # RQ1 expanded: ten test groups and Minis combinations
 
-**[Updated evaluation: black dots from cgre, amac and pplu, plus their pooled score](black_dot_all_species/REPORT.md)** — submitted as DAG 126039. This extends the final matrices to 13 columns using the same fitted models.
+**[Completed 13-column matrices: all landscapes and black dots from cgre, amac and pplu](black_dot_all_species/REPORT.md)** — includes separate species and pooled black-dot scores using the same fitted models.
 
-Status: submitted.
+Status: complete.
 
 Condor DAG **125775**: 895 task/seed evaluations, up to 40 concurrent CPU jobs, no GPUs. Includes 310 compatible checkpoint evaluations and 585 new fits. All split audits passed. The finalizer generates the matrices after all jobs finish.
 
@@ -48,3 +48,23 @@ Cross-species encoding uses the existing reference alignment projected onto 235 
 [Protocol](protocol.json) · [Per-source counts](sample_counts.csv) · [Split audit](split_audit.csv)
 
 [Previous five-column matrices](../peak_combination_matrix_seed42_46/REPORT.md)
+
+## Matrices
+
+### Matrix 1
+
+![Spearman](matrix_1_spearman.png)
+
+[Pearson](matrix_1_pearson.png) · [R²](matrix_1_r2.png) · [PDF](matrix_1_spearman.pdf)
+
+### Matrix 2
+
+![Spearman](matrix_2_spearman.png)
+
+[Pearson](matrix_2_pearson.png) · [R²](matrix_2_r2.png) · [PDF](matrix_2_spearman.pdf)
+
+### Matrix 3
+
+![Spearman](matrix_3_spearman.png)
+
+[Pearson](matrix_3_pearson.png) · [R²](matrix_3_r2.png) · [PDF](matrix_3_spearman.pdf)
