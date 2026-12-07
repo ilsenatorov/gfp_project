@@ -54,7 +54,7 @@ def main():
   for i,s in enumerate(sources):
    for j,g in enumerate(tests):
     r=next(r for r in summary if r['source']==s and r['test_gene']==g)
-    ax.text(j,i,f"{r[metric]:.3f}\n± {r[metric+'_sd']:.3f}",ha='center',va='center',color='black',fontweight='bold' if np.isclose(r[metric], vals[:,j].max(), rtol=0, atol=1e-12) else 'normal')
+    ax.text(j,i,f"{r[metric]:.3f}\n± {r[metric+'_sd']:.3f}",ha='center',va='center',color='black',fontweight='bold' if np.isclose(r[metric], vals[i,:].max(), rtol=0, atol=1e-12) else 'normal')
   ax.set(title=title+' · test Spearman\nMLP · 2,508 train · 836 validation · seeds 42–44',xlabel='Frozen test landscape',ylabel='Training source');fig.colorbar(im,ax=ax)
   for ext in ['png','pdf']:fig.savefig(out/f'{metric}_spearman.{ext}',dpi=220)
   plt.close(fig)
