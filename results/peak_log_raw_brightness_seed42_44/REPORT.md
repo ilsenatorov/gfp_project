@@ -10,7 +10,7 @@ Status: complete — 15/15 MLP fits, seeds 42–44.
 
 Bold cells mark the highest mean in each test column (including within-landscape fits); in the difference heatmap, bold marks the largest increase. Table bold marks the highest mean in each row.
 
-![Raw Spearman](raw_spearman.png)
+![Raw Spearman](raw_spearman_column_best.png)
 
 ![Paired difference](delta_spearman.png)
 
@@ -33,4 +33,4 @@ Across 25 off-diagonal source/test comparisons (including Minis), mean raw-minus
 
 WT beats the best other artificial source on 3/4 peaks with baseline labels and 3/4 with raw training labels. This is a fixed-training-protocol sensitivity experiment: changing target scale also changes MSE gradients and optimization. Three seeds do not establish a general causal explanation or statistical significance.
 
-[Per-seed results](per_seed_comparison.csv) · [Means and SD](summary.csv) · [Baseline heatmap](baseline_spearman.png) · [Protocol](protocol.json)
+[Per-seed results](per_seed_comparison.csv) · [Means and SD](summary.csv) · [Baseline heatmap](baseline_spearman_column_best.png) · [Protocol](protocol.json)
