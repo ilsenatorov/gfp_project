@@ -1,0 +1,248 @@
+{
+  "tasks": {
+    "tier1__row04": {
+      "kind": "combination",
+      "sources": [
+        "cgre132"
+      ],
+      "source_groups": [
+        "cgre132"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre132"
+    },
+    "tier1__row05": {
+      "kind": "combination",
+      "sources": [
+        "cgre1338"
+      ],
+      "source_groups": [
+        "cgre1338"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre1338"
+    },
+    "tier1__row06": {
+      "kind": "combination",
+      "sources": [
+        "cgre4111"
+      ],
+      "source_groups": [
+        "cgre4111"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre4111"
+    },
+    "tier1__row07": {
+      "kind": "combination",
+      "sources": [
+        "cgre9708"
+      ],
+      "source_groups": [
+        "cgre9708"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre9708"
+    },
+    "tier1__row08": {
+      "kind": "combination",
+      "sources": [
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "source_groups": [
+        "Minis"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "Minis"
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "mlp_small"
+  ],
+  "mlp_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "cnn_settings": {
+    "epochs": 120,
+    "min_epochs": 60,
+    "patience": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "dataset_sha256": "4fe3cb21b0b23f60ecef7c2c1e0bae5caea9fd1c35ba0fd100b2fa7e80e10487",
+  "tests_sha256": "d068ab3394ab2b1bb36ef6ddfef2172821355cbcc4bc6a605366bc906e9b287c",
+  "alignment_sha256": "0c68b47b4f5b9247d8cc0218662217fbcb2c511a29f561ccb0197ffbab2f73e0",
+  "manifests": {
+    "subsets/tier1__row04/42.csv": "e5da5811368509c3f06a6410809497258cec7f24f480dda556b5f2152926785c",
+    "subsets/tier1__row04/43.csv": "429591094b4a5eac98c63e2558c207dab4c148fbd0f351dca0ec512cc3df2966",
+    "subsets/tier1__row04/44.csv": "d039ba54f80214c83de402c7c3c3069893adbe2024e031f0b6b5e0a2db5f4921",
+    "subsets/tier1__row05/42.csv": "0d050eba49ff2f9c0147941c4f27d4d749c9c8ef5467204ccbe9d936a1fe9641",
+    "subsets/tier1__row05/43.csv": "f719149abced2efb8620da142a9e416f614852713b68d8728b78fcd21df9dd88",
+    "subsets/tier1__row05/44.csv": "acbfaf98e1ee36dce1504d17a09b1e4cc3b94926cf176598e11330c642d12639",
+    "subsets/tier1__row06/42.csv": "840cd39f60d46e3ff88341092b64adc64c5be30e72b7e828db37190de9b46076",
+    "subsets/tier1__row06/43.csv": "f859b7879bd4451d4c693d333a1612be38b01c28a96cb36b4eed8297b0e91965",
+    "subsets/tier1__row06/44.csv": "e2fb30f26cdd2ddc2bfccf0095d410060c4efeedf1d7f4b6df6e14a456dff65f",
+    "subsets/tier1__row07/42.csv": "628c845e645651d05223848bb5b1a799a9d04af6c184cd8a8d7e31225ae7ae5f",
+    "subsets/tier1__row07/43.csv": "491ab2db6a63ff4d998f7d23e193c6bf49a9a0c015240a85804b9674a0d2790e",
+    "subsets/tier1__row07/44.csv": "f20ef2edfa408f1b7f0b967509937a63bd0b6835d8d9135f40627bdb9e160f7b",
+    "subsets/tier1__row08/42.csv": "34ac382aae153bbbec22102885d6f6300350df3e16bdc4a01c77e59d11eb71af",
+    "subsets/tier1__row08/43.csv": "1b9cd88676c392f327062b195515a0e38b87310cedef839d39359d1654ce7210",
+    "subsets/tier1__row08/44.csv": "4f54123f2931e945a5a319b37a7fe171165376f9a0162a705ae7598523b68833"
+  },
+  "source_hashes": {
+    "scripts/peak_minis_transfer_selected_aa.py": "d5b9222bec510af2414da7ab23536aff46a345ff6aab093a53080f8e6b0f3525",
+    "scripts/peak_minis_transfer.py": "258f3853fa9d189be4faef85829251d3688eeea538e3fbfd4df8a5f338b547e2",
+    "scripts/peak_minis_transfer_cpu_models.py": "aea2956575dbd6ddefa1c4763cd37d00f8ba416e1a5a0a446ef2a4be7b56e352",
+    "scripts/peak_selection_training.py": "157d5bd05e1f56dbed78cc15ec0314125ae4eb1288b94c65141c623f9b91456d",
+    "scripts/train_aubin.py": "f0bceb13df70d1bb6e5c075bc38039a552dc15f8d5ad2abbba9364f203b9c6c5",
+    "scripts/transfer_benchmark/models.py": "3b56f505baa4b675ad365ec04d0c53eae7604a8e826fe682db3d0f808fb3512e",
+    "scripts/aubin_model.py": "0b7e22c90f8c54c85e70b92dd7f603499e54043c86e69b0e0ec93ac1b0c703a4",
+    "scripts/baseline_models.py": "daa1275494e0f726612f820864644a2e1fc69e53fa0578ed55b148023f2fdefe",
+    "scripts/regression_metrics.py": "01460f1e41cb8809ff44f08536832a3ac1cc94088f0365df8d3f41e29cf9893c",
+    "scripts/peak_rank_normalized.py": "d761abdc4011c894f5f2dc715d97c02ff0418b061aa6e33074bfdb09ab008e06"
+  },
+  "parent_protocol_sha256": "dfa67a5e10fbee6b0d8498367691180a02483f6d1f42d5375c6724c685d06c28",
+  "baseline_sha256": "0cc94d4f4bc99934b770cc6af18ce84f90861d10ff90e3ad4d7354da45a93d2b",
+  "extra_tests_sha256": "4dd53b1afb07b8109c97d4d501ee29f3c4b32e3d90967e6f0d39677d8a13c82b",
+  "transform": "unscaled brightness for training and validation rows; frozen test labels unchanged",
+  "changed_records": 24251
+}

@@ -63,13 +63,10 @@ def run(args):
     rank.PUB=PUB; configure(args.directory); rank.parent.engine.run(args)
 
 def finalize(d):
-    rank.PUB=PUB; rank.finalize(d)
-    for ext in ('png','pdf'):
-        for old,new in [('rank_normalized_spearman','raw_brightness_spearman'),('delta_spearman','raw_brightness_minus_baseline')]:
-            src=PUB/f'{old}.{ext}'
-            if src.exists(): src.rename(PUB/f'{new}.{ext}')
-    report=PUB/'REPORT.md'; s=report.read_text().replace('Does target scaling explain WT transfer performance?','Unscaled brightness versus matched fluorescence targets').replace('Rank-normalized Spearman','Raw-brightness Spearman').replace('rank_normalized','raw_brightness').replace('rank-normalized','raw-brightness').replace('rank targets','raw brightness').replace('rank normalization','raw brightness').replace('delta_spearman','raw_brightness_minus_baseline').replace('2,508 training sequences','2,508 training sequences')
-    report.write_text(s)
+    if d != RAW:
+        raise ValueError('This report requires the frozen raw-brightness directory')
+    from scripts.finalize_raw_peak_report import main
+    main()
 
 if __name__=='__main__':
     ap=argparse.ArgumentParser(); ap.add_argument('action',choices=['prepare','run','finalize']); ap.add_argument('--directory',type=Path,default=RAW); ap.add_argument('--task'); ap.add_argument('--seed',type=int); ap.add_argument('--model',default='mlp_small'); ap.add_argument('--device',default='cpu'); a=ap.parse_args()

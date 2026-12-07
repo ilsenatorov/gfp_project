@@ -18,6 +18,7 @@ for training or acquisition.
 ### Results navigation
 
 - **[RQ1: rank-normalized training targets](../results/peak_rank_normalized_seed42_44/REPORT.md):** matched single-source MLP comparison against existing fluorescence targets; smallest budget, seeds 42–44.
+- **[Raw brightness versus scaled fluorescence](../results/peak_raw_brightness_seed42_44/REPORT.md)** — completed matched MLP comparison; three seeds, Spearman heatmaps and paired differences.
 
 - **[Audit of the calibrated black-dot panel](../results/additional_proteins_audit/REPORT.md):** 264 designed amac/cgre/pplu variants, their WT-distance composition and scale checks; use `predictions.csv:rescaled` as experimental fitness.
 
