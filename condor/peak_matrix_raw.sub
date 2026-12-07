@@ -1,0 +1,15 @@
+universe = vanilla
+initialdir = /nethome/akolchina/gfp_project
+executable = /nethome/akolchina/miniconda3/envs/combi/bin/python
+arguments = -m scripts.peak_matrix_raw run --directory /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46 --task $(task) --seed $(seed)
+should_transfer_files = NO
+request_cpus = 1
+request_memory = 8GB
+request_disk = 4GB
+request_gpus = 0
+requirements = (TARGET.UidDomain == "lsv.uni-saarland.de")
+environment = "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR=/tmp/gfp_mpl"
+output = /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46/condor/$(task)_$(seed).$(ClusterId).out
+error = /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46/condor/$(task)_$(seed).$(ClusterId).err
+log = /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46/condor/jobs.$(ClusterId).log
+queue

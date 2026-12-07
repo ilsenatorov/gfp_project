@@ -1,0 +1,13 @@
+universe = vanilla
+initialdir = /nethome/akolchina/gfp_project
+executable = /nethome/akolchina/miniconda3/envs/combi/bin/python
+arguments = -m scripts.peak_matrix_raw finalize --directory /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46
+should_transfer_files = NO
+request_cpus = 1
+request_memory = 8GB
+request_disk = 2GB
+environment = "OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=/tmp/gfp_mpl"
+output = /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46/condor/finalize.$(ClusterId).out
+error = /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46/condor/finalize.$(ClusterId).err
+log = /data/users/akolchina/gfp_project/peak_matrix_raw_seed42_46/condor/finalize.$(ClusterId).log
+queue

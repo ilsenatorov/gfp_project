@@ -1,0 +1,2688 @@
+JOB F0000 condor/peak_matrix_raw.sub
+VARS F0000 task="tier1__row00" seed="42"
+CATEGORY F0000 CPU
+JOB F0001 condor/peak_matrix_raw.sub
+VARS F0001 task="tier1__row00" seed="43"
+CATEGORY F0001 CPU
+JOB F0002 condor/peak_matrix_raw.sub
+VARS F0002 task="tier1__row00" seed="44"
+CATEGORY F0002 CPU
+JOB F0003 condor/peak_matrix_raw.sub
+VARS F0003 task="tier1__row00" seed="45"
+CATEGORY F0003 CPU
+JOB F0004 condor/peak_matrix_raw.sub
+VARS F0004 task="tier1__row00" seed="46"
+CATEGORY F0004 CPU
+JOB F0005 condor/peak_matrix_raw.sub
+VARS F0005 task="tier1__row01" seed="42"
+CATEGORY F0005 CPU
+JOB F0006 condor/peak_matrix_raw.sub
+VARS F0006 task="tier1__row01" seed="43"
+CATEGORY F0006 CPU
+JOB F0007 condor/peak_matrix_raw.sub
+VARS F0007 task="tier1__row01" seed="44"
+CATEGORY F0007 CPU
+JOB F0008 condor/peak_matrix_raw.sub
+VARS F0008 task="tier1__row01" seed="45"
+CATEGORY F0008 CPU
+JOB F0009 condor/peak_matrix_raw.sub
+VARS F0009 task="tier1__row01" seed="46"
+CATEGORY F0009 CPU
+JOB F0010 condor/peak_matrix_raw.sub
+VARS F0010 task="tier1__row02" seed="42"
+CATEGORY F0010 CPU
+JOB F0011 condor/peak_matrix_raw.sub
+VARS F0011 task="tier1__row02" seed="43"
+CATEGORY F0011 CPU
+JOB F0012 condor/peak_matrix_raw.sub
+VARS F0012 task="tier1__row02" seed="44"
+CATEGORY F0012 CPU
+JOB F0013 condor/peak_matrix_raw.sub
+VARS F0013 task="tier1__row02" seed="45"
+CATEGORY F0013 CPU
+JOB F0014 condor/peak_matrix_raw.sub
+VARS F0014 task="tier1__row02" seed="46"
+CATEGORY F0014 CPU
+JOB F0015 condor/peak_matrix_raw.sub
+VARS F0015 task="tier1__row03" seed="42"
+CATEGORY F0015 CPU
+JOB F0016 condor/peak_matrix_raw.sub
+VARS F0016 task="tier1__row03" seed="43"
+CATEGORY F0016 CPU
+JOB F0017 condor/peak_matrix_raw.sub
+VARS F0017 task="tier1__row03" seed="44"
+CATEGORY F0017 CPU
+JOB F0018 condor/peak_matrix_raw.sub
+VARS F0018 task="tier1__row03" seed="45"
+CATEGORY F0018 CPU
+JOB F0019 condor/peak_matrix_raw.sub
+VARS F0019 task="tier1__row03" seed="46"
+CATEGORY F0019 CPU
+JOB F0020 condor/peak_matrix_raw.sub
+VARS F0020 task="tier1__row04" seed="42"
+CATEGORY F0020 CPU
+JOB F0021 condor/peak_matrix_raw.sub
+VARS F0021 task="tier1__row04" seed="43"
+CATEGORY F0021 CPU
+JOB F0022 condor/peak_matrix_raw.sub
+VARS F0022 task="tier1__row04" seed="44"
+CATEGORY F0022 CPU
+JOB F0023 condor/peak_matrix_raw.sub
+VARS F0023 task="tier1__row04" seed="45"
+CATEGORY F0023 CPU
+JOB F0024 condor/peak_matrix_raw.sub
+VARS F0024 task="tier1__row04" seed="46"
+CATEGORY F0024 CPU
+JOB F0025 condor/peak_matrix_raw.sub
+VARS F0025 task="tier1__row05" seed="42"
+CATEGORY F0025 CPU
+JOB F0026 condor/peak_matrix_raw.sub
+VARS F0026 task="tier1__row05" seed="43"
+CATEGORY F0026 CPU
+JOB F0027 condor/peak_matrix_raw.sub
+VARS F0027 task="tier1__row05" seed="44"
+CATEGORY F0027 CPU
+JOB F0028 condor/peak_matrix_raw.sub
+VARS F0028 task="tier1__row05" seed="45"
+CATEGORY F0028 CPU
+JOB F0029 condor/peak_matrix_raw.sub
+VARS F0029 task="tier1__row05" seed="46"
+CATEGORY F0029 CPU
+JOB F0030 condor/peak_matrix_raw.sub
+VARS F0030 task="tier1__row06" seed="42"
+CATEGORY F0030 CPU
+JOB F0031 condor/peak_matrix_raw.sub
+VARS F0031 task="tier1__row06" seed="43"
+CATEGORY F0031 CPU
+JOB F0032 condor/peak_matrix_raw.sub
+VARS F0032 task="tier1__row06" seed="44"
+CATEGORY F0032 CPU
+JOB F0033 condor/peak_matrix_raw.sub
+VARS F0033 task="tier1__row06" seed="45"
+CATEGORY F0033 CPU
+JOB F0034 condor/peak_matrix_raw.sub
+VARS F0034 task="tier1__row06" seed="46"
+CATEGORY F0034 CPU
+JOB F0035 condor/peak_matrix_raw.sub
+VARS F0035 task="tier1__row07" seed="42"
+CATEGORY F0035 CPU
+JOB F0036 condor/peak_matrix_raw.sub
+VARS F0036 task="tier1__row07" seed="43"
+CATEGORY F0036 CPU
+JOB F0037 condor/peak_matrix_raw.sub
+VARS F0037 task="tier1__row07" seed="44"
+CATEGORY F0037 CPU
+JOB F0038 condor/peak_matrix_raw.sub
+VARS F0038 task="tier1__row07" seed="45"
+CATEGORY F0038 CPU
+JOB F0039 condor/peak_matrix_raw.sub
+VARS F0039 task="tier1__row07" seed="46"
+CATEGORY F0039 CPU
+JOB F0040 condor/peak_matrix_raw.sub
+VARS F0040 task="tier1__row08" seed="42"
+CATEGORY F0040 CPU
+JOB F0041 condor/peak_matrix_raw.sub
+VARS F0041 task="tier1__row08" seed="43"
+CATEGORY F0041 CPU
+JOB F0042 condor/peak_matrix_raw.sub
+VARS F0042 task="tier1__row08" seed="44"
+CATEGORY F0042 CPU
+JOB F0043 condor/peak_matrix_raw.sub
+VARS F0043 task="tier1__row08" seed="45"
+CATEGORY F0043 CPU
+JOB F0044 condor/peak_matrix_raw.sub
+VARS F0044 task="tier1__row08" seed="46"
+CATEGORY F0044 CPU
+JOB F0045 condor/peak_matrix_raw.sub
+VARS F0045 task="tier1__row09" seed="42"
+CATEGORY F0045 CPU
+JOB F0046 condor/peak_matrix_raw.sub
+VARS F0046 task="tier1__row09" seed="43"
+CATEGORY F0046 CPU
+JOB F0047 condor/peak_matrix_raw.sub
+VARS F0047 task="tier1__row09" seed="44"
+CATEGORY F0047 CPU
+JOB F0048 condor/peak_matrix_raw.sub
+VARS F0048 task="tier1__row09" seed="45"
+CATEGORY F0048 CPU
+JOB F0049 condor/peak_matrix_raw.sub
+VARS F0049 task="tier1__row09" seed="46"
+CATEGORY F0049 CPU
+JOB F0050 condor/peak_matrix_raw.sub
+VARS F0050 task="tier1__row10" seed="42"
+CATEGORY F0050 CPU
+JOB F0051 condor/peak_matrix_raw.sub
+VARS F0051 task="tier1__row10" seed="43"
+CATEGORY F0051 CPU
+JOB F0052 condor/peak_matrix_raw.sub
+VARS F0052 task="tier1__row10" seed="44"
+CATEGORY F0052 CPU
+JOB F0053 condor/peak_matrix_raw.sub
+VARS F0053 task="tier1__row10" seed="45"
+CATEGORY F0053 CPU
+JOB F0054 condor/peak_matrix_raw.sub
+VARS F0054 task="tier1__row10" seed="46"
+CATEGORY F0054 CPU
+JOB F0055 condor/peak_matrix_raw.sub
+VARS F0055 task="tier1__row11" seed="42"
+CATEGORY F0055 CPU
+JOB F0056 condor/peak_matrix_raw.sub
+VARS F0056 task="tier1__row11" seed="43"
+CATEGORY F0056 CPU
+JOB F0057 condor/peak_matrix_raw.sub
+VARS F0057 task="tier1__row11" seed="44"
+CATEGORY F0057 CPU
+JOB F0058 condor/peak_matrix_raw.sub
+VARS F0058 task="tier1__row11" seed="45"
+CATEGORY F0058 CPU
+JOB F0059 condor/peak_matrix_raw.sub
+VARS F0059 task="tier1__row11" seed="46"
+CATEGORY F0059 CPU
+JOB F0060 condor/peak_matrix_raw.sub
+VARS F0060 task="tier1__row12" seed="42"
+CATEGORY F0060 CPU
+JOB F0061 condor/peak_matrix_raw.sub
+VARS F0061 task="tier1__row12" seed="43"
+CATEGORY F0061 CPU
+JOB F0062 condor/peak_matrix_raw.sub
+VARS F0062 task="tier1__row12" seed="44"
+CATEGORY F0062 CPU
+JOB F0063 condor/peak_matrix_raw.sub
+VARS F0063 task="tier1__row12" seed="45"
+CATEGORY F0063 CPU
+JOB F0064 condor/peak_matrix_raw.sub
+VARS F0064 task="tier1__row12" seed="46"
+CATEGORY F0064 CPU
+JOB F0065 condor/peak_matrix_raw.sub
+VARS F0065 task="tier1__row13" seed="42"
+CATEGORY F0065 CPU
+JOB F0066 condor/peak_matrix_raw.sub
+VARS F0066 task="tier1__row13" seed="43"
+CATEGORY F0066 CPU
+JOB F0067 condor/peak_matrix_raw.sub
+VARS F0067 task="tier1__row13" seed="44"
+CATEGORY F0067 CPU
+JOB F0068 condor/peak_matrix_raw.sub
+VARS F0068 task="tier1__row13" seed="45"
+CATEGORY F0068 CPU
+JOB F0069 condor/peak_matrix_raw.sub
+VARS F0069 task="tier1__row13" seed="46"
+CATEGORY F0069 CPU
+JOB F0070 condor/peak_matrix_raw.sub
+VARS F0070 task="tier1__row14" seed="42"
+CATEGORY F0070 CPU
+JOB F0071 condor/peak_matrix_raw.sub
+VARS F0071 task="tier1__row14" seed="43"
+CATEGORY F0071 CPU
+JOB F0072 condor/peak_matrix_raw.sub
+VARS F0072 task="tier1__row14" seed="44"
+CATEGORY F0072 CPU
+JOB F0073 condor/peak_matrix_raw.sub
+VARS F0073 task="tier1__row14" seed="45"
+CATEGORY F0073 CPU
+JOB F0074 condor/peak_matrix_raw.sub
+VARS F0074 task="tier1__row14" seed="46"
+CATEGORY F0074 CPU
+JOB F0075 condor/peak_matrix_raw.sub
+VARS F0075 task="tier1__row15" seed="42"
+CATEGORY F0075 CPU
+JOB F0076 condor/peak_matrix_raw.sub
+VARS F0076 task="tier1__row15" seed="43"
+CATEGORY F0076 CPU
+JOB F0077 condor/peak_matrix_raw.sub
+VARS F0077 task="tier1__row15" seed="44"
+CATEGORY F0077 CPU
+JOB F0078 condor/peak_matrix_raw.sub
+VARS F0078 task="tier1__row15" seed="45"
+CATEGORY F0078 CPU
+JOB F0079 condor/peak_matrix_raw.sub
+VARS F0079 task="tier1__row15" seed="46"
+CATEGORY F0079 CPU
+JOB F0080 condor/peak_matrix_raw.sub
+VARS F0080 task="tier1__row16" seed="42"
+CATEGORY F0080 CPU
+JOB F0081 condor/peak_matrix_raw.sub
+VARS F0081 task="tier1__row16" seed="43"
+CATEGORY F0081 CPU
+JOB F0082 condor/peak_matrix_raw.sub
+VARS F0082 task="tier1__row16" seed="44"
+CATEGORY F0082 CPU
+JOB F0083 condor/peak_matrix_raw.sub
+VARS F0083 task="tier1__row16" seed="45"
+CATEGORY F0083 CPU
+JOB F0084 condor/peak_matrix_raw.sub
+VARS F0084 task="tier1__row16" seed="46"
+CATEGORY F0084 CPU
+JOB F0085 condor/peak_matrix_raw.sub
+VARS F0085 task="tier1__row17" seed="42"
+CATEGORY F0085 CPU
+JOB F0086 condor/peak_matrix_raw.sub
+VARS F0086 task="tier1__row17" seed="43"
+CATEGORY F0086 CPU
+JOB F0087 condor/peak_matrix_raw.sub
+VARS F0087 task="tier1__row17" seed="44"
+CATEGORY F0087 CPU
+JOB F0088 condor/peak_matrix_raw.sub
+VARS F0088 task="tier1__row17" seed="45"
+CATEGORY F0088 CPU
+JOB F0089 condor/peak_matrix_raw.sub
+VARS F0089 task="tier1__row17" seed="46"
+CATEGORY F0089 CPU
+JOB F0090 condor/peak_matrix_raw.sub
+VARS F0090 task="tier1__row18" seed="42"
+CATEGORY F0090 CPU
+JOB F0091 condor/peak_matrix_raw.sub
+VARS F0091 task="tier1__row18" seed="43"
+CATEGORY F0091 CPU
+JOB F0092 condor/peak_matrix_raw.sub
+VARS F0092 task="tier1__row18" seed="44"
+CATEGORY F0092 CPU
+JOB F0093 condor/peak_matrix_raw.sub
+VARS F0093 task="tier1__row18" seed="45"
+CATEGORY F0093 CPU
+JOB F0094 condor/peak_matrix_raw.sub
+VARS F0094 task="tier1__row18" seed="46"
+CATEGORY F0094 CPU
+JOB F0095 condor/peak_matrix_raw.sub
+VARS F0095 task="tier1__row19" seed="42"
+CATEGORY F0095 CPU
+JOB F0096 condor/peak_matrix_raw.sub
+VARS F0096 task="tier1__row19" seed="43"
+CATEGORY F0096 CPU
+JOB F0097 condor/peak_matrix_raw.sub
+VARS F0097 task="tier1__row19" seed="44"
+CATEGORY F0097 CPU
+JOB F0098 condor/peak_matrix_raw.sub
+VARS F0098 task="tier1__row19" seed="45"
+CATEGORY F0098 CPU
+JOB F0099 condor/peak_matrix_raw.sub
+VARS F0099 task="tier1__row19" seed="46"
+CATEGORY F0099 CPU
+JOB F0100 condor/peak_matrix_raw.sub
+VARS F0100 task="tier1__row20" seed="42"
+CATEGORY F0100 CPU
+JOB F0101 condor/peak_matrix_raw.sub
+VARS F0101 task="tier1__row20" seed="43"
+CATEGORY F0101 CPU
+JOB F0102 condor/peak_matrix_raw.sub
+VARS F0102 task="tier1__row20" seed="44"
+CATEGORY F0102 CPU
+JOB F0103 condor/peak_matrix_raw.sub
+VARS F0103 task="tier1__row20" seed="45"
+CATEGORY F0103 CPU
+JOB F0104 condor/peak_matrix_raw.sub
+VARS F0104 task="tier1__row20" seed="46"
+CATEGORY F0104 CPU
+JOB F0105 condor/peak_matrix_raw.sub
+VARS F0105 task="tier1__row21" seed="42"
+CATEGORY F0105 CPU
+JOB F0106 condor/peak_matrix_raw.sub
+VARS F0106 task="tier1__row21" seed="43"
+CATEGORY F0106 CPU
+JOB F0107 condor/peak_matrix_raw.sub
+VARS F0107 task="tier1__row21" seed="44"
+CATEGORY F0107 CPU
+JOB F0108 condor/peak_matrix_raw.sub
+VARS F0108 task="tier1__row21" seed="45"
+CATEGORY F0108 CPU
+JOB F0109 condor/peak_matrix_raw.sub
+VARS F0109 task="tier1__row21" seed="46"
+CATEGORY F0109 CPU
+JOB F0110 condor/peak_matrix_raw.sub
+VARS F0110 task="tier1__row22" seed="42"
+CATEGORY F0110 CPU
+JOB F0111 condor/peak_matrix_raw.sub
+VARS F0111 task="tier1__row22" seed="43"
+CATEGORY F0111 CPU
+JOB F0112 condor/peak_matrix_raw.sub
+VARS F0112 task="tier1__row22" seed="44"
+CATEGORY F0112 CPU
+JOB F0113 condor/peak_matrix_raw.sub
+VARS F0113 task="tier1__row22" seed="45"
+CATEGORY F0113 CPU
+JOB F0114 condor/peak_matrix_raw.sub
+VARS F0114 task="tier1__row22" seed="46"
+CATEGORY F0114 CPU
+JOB F0115 condor/peak_matrix_raw.sub
+VARS F0115 task="tier1__row23" seed="42"
+CATEGORY F0115 CPU
+JOB F0116 condor/peak_matrix_raw.sub
+VARS F0116 task="tier1__row23" seed="43"
+CATEGORY F0116 CPU
+JOB F0117 condor/peak_matrix_raw.sub
+VARS F0117 task="tier1__row23" seed="44"
+CATEGORY F0117 CPU
+JOB F0118 condor/peak_matrix_raw.sub
+VARS F0118 task="tier1__row23" seed="45"
+CATEGORY F0118 CPU
+JOB F0119 condor/peak_matrix_raw.sub
+VARS F0119 task="tier1__row23" seed="46"
+CATEGORY F0119 CPU
+JOB F0120 condor/peak_matrix_raw.sub
+VARS F0120 task="tier1__row24" seed="42"
+CATEGORY F0120 CPU
+JOB F0121 condor/peak_matrix_raw.sub
+VARS F0121 task="tier1__row24" seed="43"
+CATEGORY F0121 CPU
+JOB F0122 condor/peak_matrix_raw.sub
+VARS F0122 task="tier1__row24" seed="44"
+CATEGORY F0122 CPU
+JOB F0123 condor/peak_matrix_raw.sub
+VARS F0123 task="tier1__row24" seed="45"
+CATEGORY F0123 CPU
+JOB F0124 condor/peak_matrix_raw.sub
+VARS F0124 task="tier1__row24" seed="46"
+CATEGORY F0124 CPU
+JOB F0125 condor/peak_matrix_raw.sub
+VARS F0125 task="tier1__row25" seed="42"
+CATEGORY F0125 CPU
+JOB F0126 condor/peak_matrix_raw.sub
+VARS F0126 task="tier1__row25" seed="43"
+CATEGORY F0126 CPU
+JOB F0127 condor/peak_matrix_raw.sub
+VARS F0127 task="tier1__row25" seed="44"
+CATEGORY F0127 CPU
+JOB F0128 condor/peak_matrix_raw.sub
+VARS F0128 task="tier1__row25" seed="45"
+CATEGORY F0128 CPU
+JOB F0129 condor/peak_matrix_raw.sub
+VARS F0129 task="tier1__row25" seed="46"
+CATEGORY F0129 CPU
+JOB F0130 condor/peak_matrix_raw.sub
+VARS F0130 task="tier1__row26" seed="42"
+CATEGORY F0130 CPU
+JOB F0131 condor/peak_matrix_raw.sub
+VARS F0131 task="tier1__row26" seed="43"
+CATEGORY F0131 CPU
+JOB F0132 condor/peak_matrix_raw.sub
+VARS F0132 task="tier1__row26" seed="44"
+CATEGORY F0132 CPU
+JOB F0133 condor/peak_matrix_raw.sub
+VARS F0133 task="tier1__row26" seed="45"
+CATEGORY F0133 CPU
+JOB F0134 condor/peak_matrix_raw.sub
+VARS F0134 task="tier1__row26" seed="46"
+CATEGORY F0134 CPU
+JOB F0135 condor/peak_matrix_raw.sub
+VARS F0135 task="tier1__row27" seed="42"
+CATEGORY F0135 CPU
+JOB F0136 condor/peak_matrix_raw.sub
+VARS F0136 task="tier1__row27" seed="43"
+CATEGORY F0136 CPU
+JOB F0137 condor/peak_matrix_raw.sub
+VARS F0137 task="tier1__row27" seed="44"
+CATEGORY F0137 CPU
+JOB F0138 condor/peak_matrix_raw.sub
+VARS F0138 task="tier1__row27" seed="45"
+CATEGORY F0138 CPU
+JOB F0139 condor/peak_matrix_raw.sub
+VARS F0139 task="tier1__row27" seed="46"
+CATEGORY F0139 CPU
+JOB F0140 condor/peak_matrix_raw.sub
+VARS F0140 task="tier1__row28" seed="42"
+CATEGORY F0140 CPU
+JOB F0141 condor/peak_matrix_raw.sub
+VARS F0141 task="tier1__row28" seed="43"
+CATEGORY F0141 CPU
+JOB F0142 condor/peak_matrix_raw.sub
+VARS F0142 task="tier1__row28" seed="44"
+CATEGORY F0142 CPU
+JOB F0143 condor/peak_matrix_raw.sub
+VARS F0143 task="tier1__row28" seed="45"
+CATEGORY F0143 CPU
+JOB F0144 condor/peak_matrix_raw.sub
+VARS F0144 task="tier1__row28" seed="46"
+CATEGORY F0144 CPU
+JOB F0145 condor/peak_matrix_raw.sub
+VARS F0145 task="tier1__row29" seed="42"
+CATEGORY F0145 CPU
+JOB F0146 condor/peak_matrix_raw.sub
+VARS F0146 task="tier1__row29" seed="43"
+CATEGORY F0146 CPU
+JOB F0147 condor/peak_matrix_raw.sub
+VARS F0147 task="tier1__row29" seed="44"
+CATEGORY F0147 CPU
+JOB F0148 condor/peak_matrix_raw.sub
+VARS F0148 task="tier1__row29" seed="45"
+CATEGORY F0148 CPU
+JOB F0149 condor/peak_matrix_raw.sub
+VARS F0149 task="tier1__row29" seed="46"
+CATEGORY F0149 CPU
+JOB F0150 condor/peak_matrix_raw.sub
+VARS F0150 task="tier1__row30" seed="42"
+CATEGORY F0150 CPU
+JOB F0151 condor/peak_matrix_raw.sub
+VARS F0151 task="tier1__row30" seed="43"
+CATEGORY F0151 CPU
+JOB F0152 condor/peak_matrix_raw.sub
+VARS F0152 task="tier1__row30" seed="44"
+CATEGORY F0152 CPU
+JOB F0153 condor/peak_matrix_raw.sub
+VARS F0153 task="tier1__row30" seed="45"
+CATEGORY F0153 CPU
+JOB F0154 condor/peak_matrix_raw.sub
+VARS F0154 task="tier1__row30" seed="46"
+CATEGORY F0154 CPU
+JOB F0155 condor/peak_matrix_raw.sub
+VARS F0155 task="tier1__row31" seed="42"
+CATEGORY F0155 CPU
+JOB F0156 condor/peak_matrix_raw.sub
+VARS F0156 task="tier1__row31" seed="43"
+CATEGORY F0156 CPU
+JOB F0157 condor/peak_matrix_raw.sub
+VARS F0157 task="tier1__row31" seed="44"
+CATEGORY F0157 CPU
+JOB F0158 condor/peak_matrix_raw.sub
+VARS F0158 task="tier1__row31" seed="45"
+CATEGORY F0158 CPU
+JOB F0159 condor/peak_matrix_raw.sub
+VARS F0159 task="tier1__row31" seed="46"
+CATEGORY F0159 CPU
+JOB F0160 condor/peak_matrix_raw.sub
+VARS F0160 task="tier1__row32" seed="42"
+CATEGORY F0160 CPU
+JOB F0161 condor/peak_matrix_raw.sub
+VARS F0161 task="tier1__row32" seed="43"
+CATEGORY F0161 CPU
+JOB F0162 condor/peak_matrix_raw.sub
+VARS F0162 task="tier1__row32" seed="44"
+CATEGORY F0162 CPU
+JOB F0163 condor/peak_matrix_raw.sub
+VARS F0163 task="tier1__row32" seed="45"
+CATEGORY F0163 CPU
+JOB F0164 condor/peak_matrix_raw.sub
+VARS F0164 task="tier1__row32" seed="46"
+CATEGORY F0164 CPU
+JOB F0165 condor/peak_matrix_raw.sub
+VARS F0165 task="tier1__row33" seed="42"
+CATEGORY F0165 CPU
+JOB F0166 condor/peak_matrix_raw.sub
+VARS F0166 task="tier1__row33" seed="43"
+CATEGORY F0166 CPU
+JOB F0167 condor/peak_matrix_raw.sub
+VARS F0167 task="tier1__row33" seed="44"
+CATEGORY F0167 CPU
+JOB F0168 condor/peak_matrix_raw.sub
+VARS F0168 task="tier1__row33" seed="45"
+CATEGORY F0168 CPU
+JOB F0169 condor/peak_matrix_raw.sub
+VARS F0169 task="tier1__row33" seed="46"
+CATEGORY F0169 CPU
+JOB F0170 condor/peak_matrix_raw.sub
+VARS F0170 task="tier1__row34" seed="42"
+CATEGORY F0170 CPU
+JOB F0171 condor/peak_matrix_raw.sub
+VARS F0171 task="tier1__row34" seed="43"
+CATEGORY F0171 CPU
+JOB F0172 condor/peak_matrix_raw.sub
+VARS F0172 task="tier1__row34" seed="44"
+CATEGORY F0172 CPU
+JOB F0173 condor/peak_matrix_raw.sub
+VARS F0173 task="tier1__row34" seed="45"
+CATEGORY F0173 CPU
+JOB F0174 condor/peak_matrix_raw.sub
+VARS F0174 task="tier1__row34" seed="46"
+CATEGORY F0174 CPU
+JOB F0175 condor/peak_matrix_raw.sub
+VARS F0175 task="tier1__row35" seed="42"
+CATEGORY F0175 CPU
+JOB F0176 condor/peak_matrix_raw.sub
+VARS F0176 task="tier1__row35" seed="43"
+CATEGORY F0176 CPU
+JOB F0177 condor/peak_matrix_raw.sub
+VARS F0177 task="tier1__row35" seed="44"
+CATEGORY F0177 CPU
+JOB F0178 condor/peak_matrix_raw.sub
+VARS F0178 task="tier1__row35" seed="45"
+CATEGORY F0178 CPU
+JOB F0179 condor/peak_matrix_raw.sub
+VARS F0179 task="tier1__row35" seed="46"
+CATEGORY F0179 CPU
+JOB F0180 condor/peak_matrix_raw.sub
+VARS F0180 task="tier1__row36" seed="42"
+CATEGORY F0180 CPU
+JOB F0181 condor/peak_matrix_raw.sub
+VARS F0181 task="tier1__row36" seed="43"
+CATEGORY F0181 CPU
+JOB F0182 condor/peak_matrix_raw.sub
+VARS F0182 task="tier1__row36" seed="44"
+CATEGORY F0182 CPU
+JOB F0183 condor/peak_matrix_raw.sub
+VARS F0183 task="tier1__row36" seed="45"
+CATEGORY F0183 CPU
+JOB F0184 condor/peak_matrix_raw.sub
+VARS F0184 task="tier1__row36" seed="46"
+CATEGORY F0184 CPU
+JOB F0185 condor/peak_matrix_raw.sub
+VARS F0185 task="tier1__row37" seed="42"
+CATEGORY F0185 CPU
+JOB F0186 condor/peak_matrix_raw.sub
+VARS F0186 task="tier1__row37" seed="43"
+CATEGORY F0186 CPU
+JOB F0187 condor/peak_matrix_raw.sub
+VARS F0187 task="tier1__row37" seed="44"
+CATEGORY F0187 CPU
+JOB F0188 condor/peak_matrix_raw.sub
+VARS F0188 task="tier1__row37" seed="45"
+CATEGORY F0188 CPU
+JOB F0189 condor/peak_matrix_raw.sub
+VARS F0189 task="tier1__row37" seed="46"
+CATEGORY F0189 CPU
+JOB F0190 condor/peak_matrix_raw.sub
+VARS F0190 task="tier1__row38" seed="42"
+CATEGORY F0190 CPU
+JOB F0191 condor/peak_matrix_raw.sub
+VARS F0191 task="tier1__row38" seed="43"
+CATEGORY F0191 CPU
+JOB F0192 condor/peak_matrix_raw.sub
+VARS F0192 task="tier1__row38" seed="44"
+CATEGORY F0192 CPU
+JOB F0193 condor/peak_matrix_raw.sub
+VARS F0193 task="tier1__row38" seed="45"
+CATEGORY F0193 CPU
+JOB F0194 condor/peak_matrix_raw.sub
+VARS F0194 task="tier1__row38" seed="46"
+CATEGORY F0194 CPU
+JOB F0195 condor/peak_matrix_raw.sub
+VARS F0195 task="tier1__row39" seed="42"
+CATEGORY F0195 CPU
+JOB F0196 condor/peak_matrix_raw.sub
+VARS F0196 task="tier1__row39" seed="43"
+CATEGORY F0196 CPU
+JOB F0197 condor/peak_matrix_raw.sub
+VARS F0197 task="tier1__row39" seed="44"
+CATEGORY F0197 CPU
+JOB F0198 condor/peak_matrix_raw.sub
+VARS F0198 task="tier1__row39" seed="45"
+CATEGORY F0198 CPU
+JOB F0199 condor/peak_matrix_raw.sub
+VARS F0199 task="tier1__row39" seed="46"
+CATEGORY F0199 CPU
+JOB F0200 condor/peak_matrix_raw.sub
+VARS F0200 task="tier1__row40" seed="42"
+CATEGORY F0200 CPU
+JOB F0201 condor/peak_matrix_raw.sub
+VARS F0201 task="tier1__row40" seed="43"
+CATEGORY F0201 CPU
+JOB F0202 condor/peak_matrix_raw.sub
+VARS F0202 task="tier1__row40" seed="44"
+CATEGORY F0202 CPU
+JOB F0203 condor/peak_matrix_raw.sub
+VARS F0203 task="tier1__row40" seed="45"
+CATEGORY F0203 CPU
+JOB F0204 condor/peak_matrix_raw.sub
+VARS F0204 task="tier1__row40" seed="46"
+CATEGORY F0204 CPU
+JOB F0205 condor/peak_matrix_raw.sub
+VARS F0205 task="tier1__row41" seed="42"
+CATEGORY F0205 CPU
+JOB F0206 condor/peak_matrix_raw.sub
+VARS F0206 task="tier1__row41" seed="43"
+CATEGORY F0206 CPU
+JOB F0207 condor/peak_matrix_raw.sub
+VARS F0207 task="tier1__row41" seed="44"
+CATEGORY F0207 CPU
+JOB F0208 condor/peak_matrix_raw.sub
+VARS F0208 task="tier1__row41" seed="45"
+CATEGORY F0208 CPU
+JOB F0209 condor/peak_matrix_raw.sub
+VARS F0209 task="tier1__row41" seed="46"
+CATEGORY F0209 CPU
+JOB F0210 condor/peak_matrix_raw.sub
+VARS F0210 task="tier1__row42" seed="42"
+CATEGORY F0210 CPU
+JOB F0211 condor/peak_matrix_raw.sub
+VARS F0211 task="tier1__row42" seed="43"
+CATEGORY F0211 CPU
+JOB F0212 condor/peak_matrix_raw.sub
+VARS F0212 task="tier1__row42" seed="44"
+CATEGORY F0212 CPU
+JOB F0213 condor/peak_matrix_raw.sub
+VARS F0213 task="tier1__row42" seed="45"
+CATEGORY F0213 CPU
+JOB F0214 condor/peak_matrix_raw.sub
+VARS F0214 task="tier1__row42" seed="46"
+CATEGORY F0214 CPU
+JOB F0215 condor/peak_matrix_raw.sub
+VARS F0215 task="tier1__row43" seed="42"
+CATEGORY F0215 CPU
+JOB F0216 condor/peak_matrix_raw.sub
+VARS F0216 task="tier1__row43" seed="43"
+CATEGORY F0216 CPU
+JOB F0217 condor/peak_matrix_raw.sub
+VARS F0217 task="tier1__row43" seed="44"
+CATEGORY F0217 CPU
+JOB F0218 condor/peak_matrix_raw.sub
+VARS F0218 task="tier1__row43" seed="45"
+CATEGORY F0218 CPU
+JOB F0219 condor/peak_matrix_raw.sub
+VARS F0219 task="tier1__row43" seed="46"
+CATEGORY F0219 CPU
+JOB F0220 condor/peak_matrix_raw.sub
+VARS F0220 task="tier1__row44" seed="42"
+CATEGORY F0220 CPU
+JOB F0221 condor/peak_matrix_raw.sub
+VARS F0221 task="tier1__row44" seed="43"
+CATEGORY F0221 CPU
+JOB F0222 condor/peak_matrix_raw.sub
+VARS F0222 task="tier1__row44" seed="44"
+CATEGORY F0222 CPU
+JOB F0223 condor/peak_matrix_raw.sub
+VARS F0223 task="tier1__row44" seed="45"
+CATEGORY F0223 CPU
+JOB F0224 condor/peak_matrix_raw.sub
+VARS F0224 task="tier1__row44" seed="46"
+CATEGORY F0224 CPU
+JOB F0225 condor/peak_matrix_raw.sub
+VARS F0225 task="tier1__row45" seed="42"
+CATEGORY F0225 CPU
+JOB F0226 condor/peak_matrix_raw.sub
+VARS F0226 task="tier1__row45" seed="43"
+CATEGORY F0226 CPU
+JOB F0227 condor/peak_matrix_raw.sub
+VARS F0227 task="tier1__row45" seed="44"
+CATEGORY F0227 CPU
+JOB F0228 condor/peak_matrix_raw.sub
+VARS F0228 task="tier1__row45" seed="45"
+CATEGORY F0228 CPU
+JOB F0229 condor/peak_matrix_raw.sub
+VARS F0229 task="tier1__row45" seed="46"
+CATEGORY F0229 CPU
+JOB F0230 condor/peak_matrix_raw.sub
+VARS F0230 task="tier1__row46" seed="42"
+CATEGORY F0230 CPU
+JOB F0231 condor/peak_matrix_raw.sub
+VARS F0231 task="tier1__row46" seed="43"
+CATEGORY F0231 CPU
+JOB F0232 condor/peak_matrix_raw.sub
+VARS F0232 task="tier1__row46" seed="44"
+CATEGORY F0232 CPU
+JOB F0233 condor/peak_matrix_raw.sub
+VARS F0233 task="tier1__row46" seed="45"
+CATEGORY F0233 CPU
+JOB F0234 condor/peak_matrix_raw.sub
+VARS F0234 task="tier1__row46" seed="46"
+CATEGORY F0234 CPU
+JOB F0235 condor/peak_matrix_raw.sub
+VARS F0235 task="tier1__row47" seed="42"
+CATEGORY F0235 CPU
+JOB F0236 condor/peak_matrix_raw.sub
+VARS F0236 task="tier1__row47" seed="43"
+CATEGORY F0236 CPU
+JOB F0237 condor/peak_matrix_raw.sub
+VARS F0237 task="tier1__row47" seed="44"
+CATEGORY F0237 CPU
+JOB F0238 condor/peak_matrix_raw.sub
+VARS F0238 task="tier1__row47" seed="45"
+CATEGORY F0238 CPU
+JOB F0239 condor/peak_matrix_raw.sub
+VARS F0239 task="tier1__row47" seed="46"
+CATEGORY F0239 CPU
+JOB F0240 condor/peak_matrix_raw.sub
+VARS F0240 task="tier1__row48" seed="42"
+CATEGORY F0240 CPU
+JOB F0241 condor/peak_matrix_raw.sub
+VARS F0241 task="tier1__row48" seed="43"
+CATEGORY F0241 CPU
+JOB F0242 condor/peak_matrix_raw.sub
+VARS F0242 task="tier1__row48" seed="44"
+CATEGORY F0242 CPU
+JOB F0243 condor/peak_matrix_raw.sub
+VARS F0243 task="tier1__row48" seed="45"
+CATEGORY F0243 CPU
+JOB F0244 condor/peak_matrix_raw.sub
+VARS F0244 task="tier1__row48" seed="46"
+CATEGORY F0244 CPU
+JOB F0245 condor/peak_matrix_raw.sub
+VARS F0245 task="tier1__row49" seed="42"
+CATEGORY F0245 CPU
+JOB F0246 condor/peak_matrix_raw.sub
+VARS F0246 task="tier1__row49" seed="43"
+CATEGORY F0246 CPU
+JOB F0247 condor/peak_matrix_raw.sub
+VARS F0247 task="tier1__row49" seed="44"
+CATEGORY F0247 CPU
+JOB F0248 condor/peak_matrix_raw.sub
+VARS F0248 task="tier1__row49" seed="45"
+CATEGORY F0248 CPU
+JOB F0249 condor/peak_matrix_raw.sub
+VARS F0249 task="tier1__row49" seed="46"
+CATEGORY F0249 CPU
+JOB F0250 condor/peak_matrix_raw.sub
+VARS F0250 task="tier1__row50" seed="42"
+CATEGORY F0250 CPU
+JOB F0251 condor/peak_matrix_raw.sub
+VARS F0251 task="tier1__row50" seed="43"
+CATEGORY F0251 CPU
+JOB F0252 condor/peak_matrix_raw.sub
+VARS F0252 task="tier1__row50" seed="44"
+CATEGORY F0252 CPU
+JOB F0253 condor/peak_matrix_raw.sub
+VARS F0253 task="tier1__row50" seed="45"
+CATEGORY F0253 CPU
+JOB F0254 condor/peak_matrix_raw.sub
+VARS F0254 task="tier1__row50" seed="46"
+CATEGORY F0254 CPU
+JOB F0255 condor/peak_matrix_raw.sub
+VARS F0255 task="tier1__row51" seed="42"
+CATEGORY F0255 CPU
+JOB F0256 condor/peak_matrix_raw.sub
+VARS F0256 task="tier1__row51" seed="43"
+CATEGORY F0256 CPU
+JOB F0257 condor/peak_matrix_raw.sub
+VARS F0257 task="tier1__row51" seed="44"
+CATEGORY F0257 CPU
+JOB F0258 condor/peak_matrix_raw.sub
+VARS F0258 task="tier1__row51" seed="45"
+CATEGORY F0258 CPU
+JOB F0259 condor/peak_matrix_raw.sub
+VARS F0259 task="tier1__row51" seed="46"
+CATEGORY F0259 CPU
+JOB F0260 condor/peak_matrix_raw.sub
+VARS F0260 task="tier1__row52" seed="42"
+CATEGORY F0260 CPU
+JOB F0261 condor/peak_matrix_raw.sub
+VARS F0261 task="tier1__row52" seed="43"
+CATEGORY F0261 CPU
+JOB F0262 condor/peak_matrix_raw.sub
+VARS F0262 task="tier1__row52" seed="44"
+CATEGORY F0262 CPU
+JOB F0263 condor/peak_matrix_raw.sub
+VARS F0263 task="tier1__row52" seed="45"
+CATEGORY F0263 CPU
+JOB F0264 condor/peak_matrix_raw.sub
+VARS F0264 task="tier1__row52" seed="46"
+CATEGORY F0264 CPU
+JOB F0265 condor/peak_matrix_raw.sub
+VARS F0265 task="tier1__row53" seed="42"
+CATEGORY F0265 CPU
+JOB F0266 condor/peak_matrix_raw.sub
+VARS F0266 task="tier1__row53" seed="43"
+CATEGORY F0266 CPU
+JOB F0267 condor/peak_matrix_raw.sub
+VARS F0267 task="tier1__row53" seed="44"
+CATEGORY F0267 CPU
+JOB F0268 condor/peak_matrix_raw.sub
+VARS F0268 task="tier1__row53" seed="45"
+CATEGORY F0268 CPU
+JOB F0269 condor/peak_matrix_raw.sub
+VARS F0269 task="tier1__row53" seed="46"
+CATEGORY F0269 CPU
+JOB F0270 condor/peak_matrix_raw.sub
+VARS F0270 task="tier1__row54" seed="42"
+CATEGORY F0270 CPU
+JOB F0271 condor/peak_matrix_raw.sub
+VARS F0271 task="tier1__row54" seed="43"
+CATEGORY F0271 CPU
+JOB F0272 condor/peak_matrix_raw.sub
+VARS F0272 task="tier1__row54" seed="44"
+CATEGORY F0272 CPU
+JOB F0273 condor/peak_matrix_raw.sub
+VARS F0273 task="tier1__row54" seed="45"
+CATEGORY F0273 CPU
+JOB F0274 condor/peak_matrix_raw.sub
+VARS F0274 task="tier1__row54" seed="46"
+CATEGORY F0274 CPU
+JOB F0275 condor/peak_matrix_raw.sub
+VARS F0275 task="tier1__row55" seed="42"
+CATEGORY F0275 CPU
+JOB F0276 condor/peak_matrix_raw.sub
+VARS F0276 task="tier1__row55" seed="43"
+CATEGORY F0276 CPU
+JOB F0277 condor/peak_matrix_raw.sub
+VARS F0277 task="tier1__row55" seed="44"
+CATEGORY F0277 CPU
+JOB F0278 condor/peak_matrix_raw.sub
+VARS F0278 task="tier1__row55" seed="45"
+CATEGORY F0278 CPU
+JOB F0279 condor/peak_matrix_raw.sub
+VARS F0279 task="tier1__row55" seed="46"
+CATEGORY F0279 CPU
+JOB F0280 condor/peak_matrix_raw.sub
+VARS F0280 task="tier1__row56" seed="42"
+CATEGORY F0280 CPU
+JOB F0281 condor/peak_matrix_raw.sub
+VARS F0281 task="tier1__row56" seed="43"
+CATEGORY F0281 CPU
+JOB F0282 condor/peak_matrix_raw.sub
+VARS F0282 task="tier1__row56" seed="44"
+CATEGORY F0282 CPU
+JOB F0283 condor/peak_matrix_raw.sub
+VARS F0283 task="tier1__row56" seed="45"
+CATEGORY F0283 CPU
+JOB F0284 condor/peak_matrix_raw.sub
+VARS F0284 task="tier1__row56" seed="46"
+CATEGORY F0284 CPU
+JOB F0285 condor/peak_matrix_raw.sub
+VARS F0285 task="tier1__row57" seed="42"
+CATEGORY F0285 CPU
+JOB F0286 condor/peak_matrix_raw.sub
+VARS F0286 task="tier1__row57" seed="43"
+CATEGORY F0286 CPU
+JOB F0287 condor/peak_matrix_raw.sub
+VARS F0287 task="tier1__row57" seed="44"
+CATEGORY F0287 CPU
+JOB F0288 condor/peak_matrix_raw.sub
+VARS F0288 task="tier1__row57" seed="45"
+CATEGORY F0288 CPU
+JOB F0289 condor/peak_matrix_raw.sub
+VARS F0289 task="tier1__row57" seed="46"
+CATEGORY F0289 CPU
+JOB F0290 condor/peak_matrix_raw.sub
+VARS F0290 task="tier1__row58" seed="42"
+CATEGORY F0290 CPU
+JOB F0291 condor/peak_matrix_raw.sub
+VARS F0291 task="tier1__row58" seed="43"
+CATEGORY F0291 CPU
+JOB F0292 condor/peak_matrix_raw.sub
+VARS F0292 task="tier1__row58" seed="44"
+CATEGORY F0292 CPU
+JOB F0293 condor/peak_matrix_raw.sub
+VARS F0293 task="tier1__row58" seed="45"
+CATEGORY F0293 CPU
+JOB F0294 condor/peak_matrix_raw.sub
+VARS F0294 task="tier1__row58" seed="46"
+CATEGORY F0294 CPU
+JOB F0295 condor/peak_matrix_raw.sub
+VARS F0295 task="tier1__row59" seed="42"
+CATEGORY F0295 CPU
+JOB F0296 condor/peak_matrix_raw.sub
+VARS F0296 task="tier1__row59" seed="43"
+CATEGORY F0296 CPU
+JOB F0297 condor/peak_matrix_raw.sub
+VARS F0297 task="tier1__row59" seed="44"
+CATEGORY F0297 CPU
+JOB F0298 condor/peak_matrix_raw.sub
+VARS F0298 task="tier1__row59" seed="45"
+CATEGORY F0298 CPU
+JOB F0299 condor/peak_matrix_raw.sub
+VARS F0299 task="tier1__row59" seed="46"
+CATEGORY F0299 CPU
+JOB F0300 condor/peak_matrix_raw.sub
+VARS F0300 task="tier1__row60" seed="42"
+CATEGORY F0300 CPU
+JOB F0301 condor/peak_matrix_raw.sub
+VARS F0301 task="tier1__row60" seed="43"
+CATEGORY F0301 CPU
+JOB F0302 condor/peak_matrix_raw.sub
+VARS F0302 task="tier1__row60" seed="44"
+CATEGORY F0302 CPU
+JOB F0303 condor/peak_matrix_raw.sub
+VARS F0303 task="tier1__row60" seed="45"
+CATEGORY F0303 CPU
+JOB F0304 condor/peak_matrix_raw.sub
+VARS F0304 task="tier1__row60" seed="46"
+CATEGORY F0304 CPU
+JOB F0305 condor/peak_matrix_raw.sub
+VARS F0305 task="tier1__row61" seed="42"
+CATEGORY F0305 CPU
+JOB F0306 condor/peak_matrix_raw.sub
+VARS F0306 task="tier1__row61" seed="43"
+CATEGORY F0306 CPU
+JOB F0307 condor/peak_matrix_raw.sub
+VARS F0307 task="tier1__row61" seed="44"
+CATEGORY F0307 CPU
+JOB F0308 condor/peak_matrix_raw.sub
+VARS F0308 task="tier1__row61" seed="45"
+CATEGORY F0308 CPU
+JOB F0309 condor/peak_matrix_raw.sub
+VARS F0309 task="tier1__row61" seed="46"
+CATEGORY F0309 CPU
+JOB F0310 condor/peak_matrix_raw.sub
+VARS F0310 task="tier1__row62" seed="42"
+CATEGORY F0310 CPU
+JOB F0311 condor/peak_matrix_raw.sub
+VARS F0311 task="tier1__row62" seed="43"
+CATEGORY F0311 CPU
+JOB F0312 condor/peak_matrix_raw.sub
+VARS F0312 task="tier1__row62" seed="44"
+CATEGORY F0312 CPU
+JOB F0313 condor/peak_matrix_raw.sub
+VARS F0313 task="tier1__row62" seed="45"
+CATEGORY F0313 CPU
+JOB F0314 condor/peak_matrix_raw.sub
+VARS F0314 task="tier1__row62" seed="46"
+CATEGORY F0314 CPU
+JOB F0315 condor/peak_matrix_raw.sub
+VARS F0315 task="tier1__row63" seed="42"
+CATEGORY F0315 CPU
+JOB F0316 condor/peak_matrix_raw.sub
+VARS F0316 task="tier1__row63" seed="43"
+CATEGORY F0316 CPU
+JOB F0317 condor/peak_matrix_raw.sub
+VARS F0317 task="tier1__row63" seed="44"
+CATEGORY F0317 CPU
+JOB F0318 condor/peak_matrix_raw.sub
+VARS F0318 task="tier1__row63" seed="45"
+CATEGORY F0318 CPU
+JOB F0319 condor/peak_matrix_raw.sub
+VARS F0319 task="tier1__row63" seed="46"
+CATEGORY F0319 CPU
+JOB F0320 condor/peak_matrix_raw.sub
+VARS F0320 task="tier1__row64" seed="42"
+CATEGORY F0320 CPU
+JOB F0321 condor/peak_matrix_raw.sub
+VARS F0321 task="tier1__row64" seed="43"
+CATEGORY F0321 CPU
+JOB F0322 condor/peak_matrix_raw.sub
+VARS F0322 task="tier1__row64" seed="44"
+CATEGORY F0322 CPU
+JOB F0323 condor/peak_matrix_raw.sub
+VARS F0323 task="tier1__row64" seed="45"
+CATEGORY F0323 CPU
+JOB F0324 condor/peak_matrix_raw.sub
+VARS F0324 task="tier1__row64" seed="46"
+CATEGORY F0324 CPU
+JOB F0325 condor/peak_matrix_raw.sub
+VARS F0325 task="tier1__row65" seed="42"
+CATEGORY F0325 CPU
+JOB F0326 condor/peak_matrix_raw.sub
+VARS F0326 task="tier1__row65" seed="43"
+CATEGORY F0326 CPU
+JOB F0327 condor/peak_matrix_raw.sub
+VARS F0327 task="tier1__row65" seed="44"
+CATEGORY F0327 CPU
+JOB F0328 condor/peak_matrix_raw.sub
+VARS F0328 task="tier1__row65" seed="45"
+CATEGORY F0328 CPU
+JOB F0329 condor/peak_matrix_raw.sub
+VARS F0329 task="tier1__row65" seed="46"
+CATEGORY F0329 CPU
+JOB F0330 condor/peak_matrix_raw.sub
+VARS F0330 task="tier1__row66" seed="42"
+CATEGORY F0330 CPU
+JOB F0331 condor/peak_matrix_raw.sub
+VARS F0331 task="tier1__row66" seed="43"
+CATEGORY F0331 CPU
+JOB F0332 condor/peak_matrix_raw.sub
+VARS F0332 task="tier1__row66" seed="44"
+CATEGORY F0332 CPU
+JOB F0333 condor/peak_matrix_raw.sub
+VARS F0333 task="tier1__row66" seed="45"
+CATEGORY F0333 CPU
+JOB F0334 condor/peak_matrix_raw.sub
+VARS F0334 task="tier1__row66" seed="46"
+CATEGORY F0334 CPU
+JOB F0335 condor/peak_matrix_raw.sub
+VARS F0335 task="tier1__row67" seed="42"
+CATEGORY F0335 CPU
+JOB F0336 condor/peak_matrix_raw.sub
+VARS F0336 task="tier1__row67" seed="43"
+CATEGORY F0336 CPU
+JOB F0337 condor/peak_matrix_raw.sub
+VARS F0337 task="tier1__row67" seed="44"
+CATEGORY F0337 CPU
+JOB F0338 condor/peak_matrix_raw.sub
+VARS F0338 task="tier1__row67" seed="45"
+CATEGORY F0338 CPU
+JOB F0339 condor/peak_matrix_raw.sub
+VARS F0339 task="tier1__row67" seed="46"
+CATEGORY F0339 CPU
+JOB F0340 condor/peak_matrix_raw.sub
+VARS F0340 task="tier2__row00" seed="42"
+CATEGORY F0340 CPU
+JOB F0341 condor/peak_matrix_raw.sub
+VARS F0341 task="tier2__row00" seed="43"
+CATEGORY F0341 CPU
+JOB F0342 condor/peak_matrix_raw.sub
+VARS F0342 task="tier2__row00" seed="44"
+CATEGORY F0342 CPU
+JOB F0343 condor/peak_matrix_raw.sub
+VARS F0343 task="tier2__row00" seed="45"
+CATEGORY F0343 CPU
+JOB F0344 condor/peak_matrix_raw.sub
+VARS F0344 task="tier2__row00" seed="46"
+CATEGORY F0344 CPU
+JOB F0345 condor/peak_matrix_raw.sub
+VARS F0345 task="tier2__row01" seed="42"
+CATEGORY F0345 CPU
+JOB F0346 condor/peak_matrix_raw.sub
+VARS F0346 task="tier2__row01" seed="43"
+CATEGORY F0346 CPU
+JOB F0347 condor/peak_matrix_raw.sub
+VARS F0347 task="tier2__row01" seed="44"
+CATEGORY F0347 CPU
+JOB F0348 condor/peak_matrix_raw.sub
+VARS F0348 task="tier2__row01" seed="45"
+CATEGORY F0348 CPU
+JOB F0349 condor/peak_matrix_raw.sub
+VARS F0349 task="tier2__row01" seed="46"
+CATEGORY F0349 CPU
+JOB F0350 condor/peak_matrix_raw.sub
+VARS F0350 task="tier2__row02" seed="42"
+CATEGORY F0350 CPU
+JOB F0351 condor/peak_matrix_raw.sub
+VARS F0351 task="tier2__row02" seed="43"
+CATEGORY F0351 CPU
+JOB F0352 condor/peak_matrix_raw.sub
+VARS F0352 task="tier2__row02" seed="44"
+CATEGORY F0352 CPU
+JOB F0353 condor/peak_matrix_raw.sub
+VARS F0353 task="tier2__row02" seed="45"
+CATEGORY F0353 CPU
+JOB F0354 condor/peak_matrix_raw.sub
+VARS F0354 task="tier2__row02" seed="46"
+CATEGORY F0354 CPU
+JOB F0355 condor/peak_matrix_raw.sub
+VARS F0355 task="tier2__row03" seed="42"
+CATEGORY F0355 CPU
+JOB F0356 condor/peak_matrix_raw.sub
+VARS F0356 task="tier2__row03" seed="43"
+CATEGORY F0356 CPU
+JOB F0357 condor/peak_matrix_raw.sub
+VARS F0357 task="tier2__row03" seed="44"
+CATEGORY F0357 CPU
+JOB F0358 condor/peak_matrix_raw.sub
+VARS F0358 task="tier2__row03" seed="45"
+CATEGORY F0358 CPU
+JOB F0359 condor/peak_matrix_raw.sub
+VARS F0359 task="tier2__row03" seed="46"
+CATEGORY F0359 CPU
+JOB F0360 condor/peak_matrix_raw.sub
+VARS F0360 task="tier2__row04" seed="42"
+CATEGORY F0360 CPU
+JOB F0361 condor/peak_matrix_raw.sub
+VARS F0361 task="tier2__row04" seed="43"
+CATEGORY F0361 CPU
+JOB F0362 condor/peak_matrix_raw.sub
+VARS F0362 task="tier2__row04" seed="44"
+CATEGORY F0362 CPU
+JOB F0363 condor/peak_matrix_raw.sub
+VARS F0363 task="tier2__row04" seed="45"
+CATEGORY F0363 CPU
+JOB F0364 condor/peak_matrix_raw.sub
+VARS F0364 task="tier2__row04" seed="46"
+CATEGORY F0364 CPU
+JOB F0365 condor/peak_matrix_raw.sub
+VARS F0365 task="tier2__row05" seed="42"
+CATEGORY F0365 CPU
+JOB F0366 condor/peak_matrix_raw.sub
+VARS F0366 task="tier2__row05" seed="43"
+CATEGORY F0366 CPU
+JOB F0367 condor/peak_matrix_raw.sub
+VARS F0367 task="tier2__row05" seed="44"
+CATEGORY F0367 CPU
+JOB F0368 condor/peak_matrix_raw.sub
+VARS F0368 task="tier2__row05" seed="45"
+CATEGORY F0368 CPU
+JOB F0369 condor/peak_matrix_raw.sub
+VARS F0369 task="tier2__row05" seed="46"
+CATEGORY F0369 CPU
+JOB F0370 condor/peak_matrix_raw.sub
+VARS F0370 task="tier2__row06" seed="42"
+CATEGORY F0370 CPU
+JOB F0371 condor/peak_matrix_raw.sub
+VARS F0371 task="tier2__row06" seed="43"
+CATEGORY F0371 CPU
+JOB F0372 condor/peak_matrix_raw.sub
+VARS F0372 task="tier2__row06" seed="44"
+CATEGORY F0372 CPU
+JOB F0373 condor/peak_matrix_raw.sub
+VARS F0373 task="tier2__row06" seed="45"
+CATEGORY F0373 CPU
+JOB F0374 condor/peak_matrix_raw.sub
+VARS F0374 task="tier2__row06" seed="46"
+CATEGORY F0374 CPU
+JOB F0375 condor/peak_matrix_raw.sub
+VARS F0375 task="tier2__row07" seed="42"
+CATEGORY F0375 CPU
+JOB F0376 condor/peak_matrix_raw.sub
+VARS F0376 task="tier2__row07" seed="43"
+CATEGORY F0376 CPU
+JOB F0377 condor/peak_matrix_raw.sub
+VARS F0377 task="tier2__row07" seed="44"
+CATEGORY F0377 CPU
+JOB F0378 condor/peak_matrix_raw.sub
+VARS F0378 task="tier2__row07" seed="45"
+CATEGORY F0378 CPU
+JOB F0379 condor/peak_matrix_raw.sub
+VARS F0379 task="tier2__row07" seed="46"
+CATEGORY F0379 CPU
+JOB F0380 condor/peak_matrix_raw.sub
+VARS F0380 task="tier2__row08" seed="42"
+CATEGORY F0380 CPU
+JOB F0381 condor/peak_matrix_raw.sub
+VARS F0381 task="tier2__row08" seed="43"
+CATEGORY F0381 CPU
+JOB F0382 condor/peak_matrix_raw.sub
+VARS F0382 task="tier2__row08" seed="44"
+CATEGORY F0382 CPU
+JOB F0383 condor/peak_matrix_raw.sub
+VARS F0383 task="tier2__row08" seed="45"
+CATEGORY F0383 CPU
+JOB F0384 condor/peak_matrix_raw.sub
+VARS F0384 task="tier2__row08" seed="46"
+CATEGORY F0384 CPU
+JOB F0385 condor/peak_matrix_raw.sub
+VARS F0385 task="tier2__row09" seed="42"
+CATEGORY F0385 CPU
+JOB F0386 condor/peak_matrix_raw.sub
+VARS F0386 task="tier2__row09" seed="43"
+CATEGORY F0386 CPU
+JOB F0387 condor/peak_matrix_raw.sub
+VARS F0387 task="tier2__row09" seed="44"
+CATEGORY F0387 CPU
+JOB F0388 condor/peak_matrix_raw.sub
+VARS F0388 task="tier2__row09" seed="45"
+CATEGORY F0388 CPU
+JOB F0389 condor/peak_matrix_raw.sub
+VARS F0389 task="tier2__row09" seed="46"
+CATEGORY F0389 CPU
+JOB F0390 condor/peak_matrix_raw.sub
+VARS F0390 task="tier2__row10" seed="42"
+CATEGORY F0390 CPU
+JOB F0391 condor/peak_matrix_raw.sub
+VARS F0391 task="tier2__row10" seed="43"
+CATEGORY F0391 CPU
+JOB F0392 condor/peak_matrix_raw.sub
+VARS F0392 task="tier2__row10" seed="44"
+CATEGORY F0392 CPU
+JOB F0393 condor/peak_matrix_raw.sub
+VARS F0393 task="tier2__row10" seed="45"
+CATEGORY F0393 CPU
+JOB F0394 condor/peak_matrix_raw.sub
+VARS F0394 task="tier2__row10" seed="46"
+CATEGORY F0394 CPU
+JOB F0395 condor/peak_matrix_raw.sub
+VARS F0395 task="tier2__row11" seed="42"
+CATEGORY F0395 CPU
+JOB F0396 condor/peak_matrix_raw.sub
+VARS F0396 task="tier2__row11" seed="43"
+CATEGORY F0396 CPU
+JOB F0397 condor/peak_matrix_raw.sub
+VARS F0397 task="tier2__row11" seed="44"
+CATEGORY F0397 CPU
+JOB F0398 condor/peak_matrix_raw.sub
+VARS F0398 task="tier2__row11" seed="45"
+CATEGORY F0398 CPU
+JOB F0399 condor/peak_matrix_raw.sub
+VARS F0399 task="tier2__row11" seed="46"
+CATEGORY F0399 CPU
+JOB F0400 condor/peak_matrix_raw.sub
+VARS F0400 task="tier2__row12" seed="42"
+CATEGORY F0400 CPU
+JOB F0401 condor/peak_matrix_raw.sub
+VARS F0401 task="tier2__row12" seed="43"
+CATEGORY F0401 CPU
+JOB F0402 condor/peak_matrix_raw.sub
+VARS F0402 task="tier2__row12" seed="44"
+CATEGORY F0402 CPU
+JOB F0403 condor/peak_matrix_raw.sub
+VARS F0403 task="tier2__row12" seed="45"
+CATEGORY F0403 CPU
+JOB F0404 condor/peak_matrix_raw.sub
+VARS F0404 task="tier2__row12" seed="46"
+CATEGORY F0404 CPU
+JOB F0405 condor/peak_matrix_raw.sub
+VARS F0405 task="tier2__row13" seed="42"
+CATEGORY F0405 CPU
+JOB F0406 condor/peak_matrix_raw.sub
+VARS F0406 task="tier2__row13" seed="43"
+CATEGORY F0406 CPU
+JOB F0407 condor/peak_matrix_raw.sub
+VARS F0407 task="tier2__row13" seed="44"
+CATEGORY F0407 CPU
+JOB F0408 condor/peak_matrix_raw.sub
+VARS F0408 task="tier2__row13" seed="45"
+CATEGORY F0408 CPU
+JOB F0409 condor/peak_matrix_raw.sub
+VARS F0409 task="tier2__row13" seed="46"
+CATEGORY F0409 CPU
+JOB F0410 condor/peak_matrix_raw.sub
+VARS F0410 task="tier2__row14" seed="42"
+CATEGORY F0410 CPU
+JOB F0411 condor/peak_matrix_raw.sub
+VARS F0411 task="tier2__row14" seed="43"
+CATEGORY F0411 CPU
+JOB F0412 condor/peak_matrix_raw.sub
+VARS F0412 task="tier2__row14" seed="44"
+CATEGORY F0412 CPU
+JOB F0413 condor/peak_matrix_raw.sub
+VARS F0413 task="tier2__row14" seed="45"
+CATEGORY F0413 CPU
+JOB F0414 condor/peak_matrix_raw.sub
+VARS F0414 task="tier2__row14" seed="46"
+CATEGORY F0414 CPU
+JOB F0415 condor/peak_matrix_raw.sub
+VARS F0415 task="tier2__row15" seed="42"
+CATEGORY F0415 CPU
+JOB F0416 condor/peak_matrix_raw.sub
+VARS F0416 task="tier2__row15" seed="43"
+CATEGORY F0416 CPU
+JOB F0417 condor/peak_matrix_raw.sub
+VARS F0417 task="tier2__row15" seed="44"
+CATEGORY F0417 CPU
+JOB F0418 condor/peak_matrix_raw.sub
+VARS F0418 task="tier2__row15" seed="45"
+CATEGORY F0418 CPU
+JOB F0419 condor/peak_matrix_raw.sub
+VARS F0419 task="tier2__row15" seed="46"
+CATEGORY F0419 CPU
+JOB F0420 condor/peak_matrix_raw.sub
+VARS F0420 task="tier2__row16" seed="42"
+CATEGORY F0420 CPU
+JOB F0421 condor/peak_matrix_raw.sub
+VARS F0421 task="tier2__row16" seed="43"
+CATEGORY F0421 CPU
+JOB F0422 condor/peak_matrix_raw.sub
+VARS F0422 task="tier2__row16" seed="44"
+CATEGORY F0422 CPU
+JOB F0423 condor/peak_matrix_raw.sub
+VARS F0423 task="tier2__row16" seed="45"
+CATEGORY F0423 CPU
+JOB F0424 condor/peak_matrix_raw.sub
+VARS F0424 task="tier2__row16" seed="46"
+CATEGORY F0424 CPU
+JOB F0425 condor/peak_matrix_raw.sub
+VARS F0425 task="tier2__row17" seed="42"
+CATEGORY F0425 CPU
+JOB F0426 condor/peak_matrix_raw.sub
+VARS F0426 task="tier2__row17" seed="43"
+CATEGORY F0426 CPU
+JOB F0427 condor/peak_matrix_raw.sub
+VARS F0427 task="tier2__row17" seed="44"
+CATEGORY F0427 CPU
+JOB F0428 condor/peak_matrix_raw.sub
+VARS F0428 task="tier2__row17" seed="45"
+CATEGORY F0428 CPU
+JOB F0429 condor/peak_matrix_raw.sub
+VARS F0429 task="tier2__row17" seed="46"
+CATEGORY F0429 CPU
+JOB F0430 condor/peak_matrix_raw.sub
+VARS F0430 task="tier2__row18" seed="42"
+CATEGORY F0430 CPU
+JOB F0431 condor/peak_matrix_raw.sub
+VARS F0431 task="tier2__row18" seed="43"
+CATEGORY F0431 CPU
+JOB F0432 condor/peak_matrix_raw.sub
+VARS F0432 task="tier2__row18" seed="44"
+CATEGORY F0432 CPU
+JOB F0433 condor/peak_matrix_raw.sub
+VARS F0433 task="tier2__row18" seed="45"
+CATEGORY F0433 CPU
+JOB F0434 condor/peak_matrix_raw.sub
+VARS F0434 task="tier2__row18" seed="46"
+CATEGORY F0434 CPU
+JOB F0435 condor/peak_matrix_raw.sub
+VARS F0435 task="tier2__row19" seed="42"
+CATEGORY F0435 CPU
+JOB F0436 condor/peak_matrix_raw.sub
+VARS F0436 task="tier2__row19" seed="43"
+CATEGORY F0436 CPU
+JOB F0437 condor/peak_matrix_raw.sub
+VARS F0437 task="tier2__row19" seed="44"
+CATEGORY F0437 CPU
+JOB F0438 condor/peak_matrix_raw.sub
+VARS F0438 task="tier2__row19" seed="45"
+CATEGORY F0438 CPU
+JOB F0439 condor/peak_matrix_raw.sub
+VARS F0439 task="tier2__row19" seed="46"
+CATEGORY F0439 CPU
+JOB F0440 condor/peak_matrix_raw.sub
+VARS F0440 task="tier2__row20" seed="42"
+CATEGORY F0440 CPU
+JOB F0441 condor/peak_matrix_raw.sub
+VARS F0441 task="tier2__row20" seed="43"
+CATEGORY F0441 CPU
+JOB F0442 condor/peak_matrix_raw.sub
+VARS F0442 task="tier2__row20" seed="44"
+CATEGORY F0442 CPU
+JOB F0443 condor/peak_matrix_raw.sub
+VARS F0443 task="tier2__row20" seed="45"
+CATEGORY F0443 CPU
+JOB F0444 condor/peak_matrix_raw.sub
+VARS F0444 task="tier2__row20" seed="46"
+CATEGORY F0444 CPU
+JOB F0445 condor/peak_matrix_raw.sub
+VARS F0445 task="tier2__row21" seed="42"
+CATEGORY F0445 CPU
+JOB F0446 condor/peak_matrix_raw.sub
+VARS F0446 task="tier2__row21" seed="43"
+CATEGORY F0446 CPU
+JOB F0447 condor/peak_matrix_raw.sub
+VARS F0447 task="tier2__row21" seed="44"
+CATEGORY F0447 CPU
+JOB F0448 condor/peak_matrix_raw.sub
+VARS F0448 task="tier2__row21" seed="45"
+CATEGORY F0448 CPU
+JOB F0449 condor/peak_matrix_raw.sub
+VARS F0449 task="tier2__row21" seed="46"
+CATEGORY F0449 CPU
+JOB F0450 condor/peak_matrix_raw.sub
+VARS F0450 task="tier2__row22" seed="42"
+CATEGORY F0450 CPU
+JOB F0451 condor/peak_matrix_raw.sub
+VARS F0451 task="tier2__row22" seed="43"
+CATEGORY F0451 CPU
+JOB F0452 condor/peak_matrix_raw.sub
+VARS F0452 task="tier2__row22" seed="44"
+CATEGORY F0452 CPU
+JOB F0453 condor/peak_matrix_raw.sub
+VARS F0453 task="tier2__row22" seed="45"
+CATEGORY F0453 CPU
+JOB F0454 condor/peak_matrix_raw.sub
+VARS F0454 task="tier2__row22" seed="46"
+CATEGORY F0454 CPU
+JOB F0455 condor/peak_matrix_raw.sub
+VARS F0455 task="tier2__row23" seed="42"
+CATEGORY F0455 CPU
+JOB F0456 condor/peak_matrix_raw.sub
+VARS F0456 task="tier2__row23" seed="43"
+CATEGORY F0456 CPU
+JOB F0457 condor/peak_matrix_raw.sub
+VARS F0457 task="tier2__row23" seed="44"
+CATEGORY F0457 CPU
+JOB F0458 condor/peak_matrix_raw.sub
+VARS F0458 task="tier2__row23" seed="45"
+CATEGORY F0458 CPU
+JOB F0459 condor/peak_matrix_raw.sub
+VARS F0459 task="tier2__row23" seed="46"
+CATEGORY F0459 CPU
+JOB F0460 condor/peak_matrix_raw.sub
+VARS F0460 task="tier2__row24" seed="42"
+CATEGORY F0460 CPU
+JOB F0461 condor/peak_matrix_raw.sub
+VARS F0461 task="tier2__row24" seed="43"
+CATEGORY F0461 CPU
+JOB F0462 condor/peak_matrix_raw.sub
+VARS F0462 task="tier2__row24" seed="44"
+CATEGORY F0462 CPU
+JOB F0463 condor/peak_matrix_raw.sub
+VARS F0463 task="tier2__row24" seed="45"
+CATEGORY F0463 CPU
+JOB F0464 condor/peak_matrix_raw.sub
+VARS F0464 task="tier2__row24" seed="46"
+CATEGORY F0464 CPU
+JOB F0465 condor/peak_matrix_raw.sub
+VARS F0465 task="tier2__row25" seed="42"
+CATEGORY F0465 CPU
+JOB F0466 condor/peak_matrix_raw.sub
+VARS F0466 task="tier2__row25" seed="43"
+CATEGORY F0466 CPU
+JOB F0467 condor/peak_matrix_raw.sub
+VARS F0467 task="tier2__row25" seed="44"
+CATEGORY F0467 CPU
+JOB F0468 condor/peak_matrix_raw.sub
+VARS F0468 task="tier2__row25" seed="45"
+CATEGORY F0468 CPU
+JOB F0469 condor/peak_matrix_raw.sub
+VARS F0469 task="tier2__row25" seed="46"
+CATEGORY F0469 CPU
+JOB F0470 condor/peak_matrix_raw.sub
+VARS F0470 task="tier2__row26" seed="42"
+CATEGORY F0470 CPU
+JOB F0471 condor/peak_matrix_raw.sub
+VARS F0471 task="tier2__row26" seed="43"
+CATEGORY F0471 CPU
+JOB F0472 condor/peak_matrix_raw.sub
+VARS F0472 task="tier2__row26" seed="44"
+CATEGORY F0472 CPU
+JOB F0473 condor/peak_matrix_raw.sub
+VARS F0473 task="tier2__row26" seed="45"
+CATEGORY F0473 CPU
+JOB F0474 condor/peak_matrix_raw.sub
+VARS F0474 task="tier2__row26" seed="46"
+CATEGORY F0474 CPU
+JOB F0475 condor/peak_matrix_raw.sub
+VARS F0475 task="tier2__row27" seed="42"
+CATEGORY F0475 CPU
+JOB F0476 condor/peak_matrix_raw.sub
+VARS F0476 task="tier2__row27" seed="43"
+CATEGORY F0476 CPU
+JOB F0477 condor/peak_matrix_raw.sub
+VARS F0477 task="tier2__row27" seed="44"
+CATEGORY F0477 CPU
+JOB F0478 condor/peak_matrix_raw.sub
+VARS F0478 task="tier2__row27" seed="45"
+CATEGORY F0478 CPU
+JOB F0479 condor/peak_matrix_raw.sub
+VARS F0479 task="tier2__row27" seed="46"
+CATEGORY F0479 CPU
+JOB F0480 condor/peak_matrix_raw.sub
+VARS F0480 task="tier2__row28" seed="42"
+CATEGORY F0480 CPU
+JOB F0481 condor/peak_matrix_raw.sub
+VARS F0481 task="tier2__row28" seed="43"
+CATEGORY F0481 CPU
+JOB F0482 condor/peak_matrix_raw.sub
+VARS F0482 task="tier2__row28" seed="44"
+CATEGORY F0482 CPU
+JOB F0483 condor/peak_matrix_raw.sub
+VARS F0483 task="tier2__row28" seed="45"
+CATEGORY F0483 CPU
+JOB F0484 condor/peak_matrix_raw.sub
+VARS F0484 task="tier2__row28" seed="46"
+CATEGORY F0484 CPU
+JOB F0485 condor/peak_matrix_raw.sub
+VARS F0485 task="tier2__row29" seed="42"
+CATEGORY F0485 CPU
+JOB F0486 condor/peak_matrix_raw.sub
+VARS F0486 task="tier2__row29" seed="43"
+CATEGORY F0486 CPU
+JOB F0487 condor/peak_matrix_raw.sub
+VARS F0487 task="tier2__row29" seed="44"
+CATEGORY F0487 CPU
+JOB F0488 condor/peak_matrix_raw.sub
+VARS F0488 task="tier2__row29" seed="45"
+CATEGORY F0488 CPU
+JOB F0489 condor/peak_matrix_raw.sub
+VARS F0489 task="tier2__row29" seed="46"
+CATEGORY F0489 CPU
+JOB F0490 condor/peak_matrix_raw.sub
+VARS F0490 task="tier2__row30" seed="42"
+CATEGORY F0490 CPU
+JOB F0491 condor/peak_matrix_raw.sub
+VARS F0491 task="tier2__row30" seed="43"
+CATEGORY F0491 CPU
+JOB F0492 condor/peak_matrix_raw.sub
+VARS F0492 task="tier2__row30" seed="44"
+CATEGORY F0492 CPU
+JOB F0493 condor/peak_matrix_raw.sub
+VARS F0493 task="tier2__row30" seed="45"
+CATEGORY F0493 CPU
+JOB F0494 condor/peak_matrix_raw.sub
+VARS F0494 task="tier2__row30" seed="46"
+CATEGORY F0494 CPU
+JOB F0495 condor/peak_matrix_raw.sub
+VARS F0495 task="tier2__row31" seed="42"
+CATEGORY F0495 CPU
+JOB F0496 condor/peak_matrix_raw.sub
+VARS F0496 task="tier2__row31" seed="43"
+CATEGORY F0496 CPU
+JOB F0497 condor/peak_matrix_raw.sub
+VARS F0497 task="tier2__row31" seed="44"
+CATEGORY F0497 CPU
+JOB F0498 condor/peak_matrix_raw.sub
+VARS F0498 task="tier2__row31" seed="45"
+CATEGORY F0498 CPU
+JOB F0499 condor/peak_matrix_raw.sub
+VARS F0499 task="tier2__row31" seed="46"
+CATEGORY F0499 CPU
+JOB F0500 condor/peak_matrix_raw.sub
+VARS F0500 task="tier2__row32" seed="42"
+CATEGORY F0500 CPU
+JOB F0501 condor/peak_matrix_raw.sub
+VARS F0501 task="tier2__row32" seed="43"
+CATEGORY F0501 CPU
+JOB F0502 condor/peak_matrix_raw.sub
+VARS F0502 task="tier2__row32" seed="44"
+CATEGORY F0502 CPU
+JOB F0503 condor/peak_matrix_raw.sub
+VARS F0503 task="tier2__row32" seed="45"
+CATEGORY F0503 CPU
+JOB F0504 condor/peak_matrix_raw.sub
+VARS F0504 task="tier2__row32" seed="46"
+CATEGORY F0504 CPU
+JOB F0505 condor/peak_matrix_raw.sub
+VARS F0505 task="tier2__row33" seed="42"
+CATEGORY F0505 CPU
+JOB F0506 condor/peak_matrix_raw.sub
+VARS F0506 task="tier2__row33" seed="43"
+CATEGORY F0506 CPU
+JOB F0507 condor/peak_matrix_raw.sub
+VARS F0507 task="tier2__row33" seed="44"
+CATEGORY F0507 CPU
+JOB F0508 condor/peak_matrix_raw.sub
+VARS F0508 task="tier2__row33" seed="45"
+CATEGORY F0508 CPU
+JOB F0509 condor/peak_matrix_raw.sub
+VARS F0509 task="tier2__row33" seed="46"
+CATEGORY F0509 CPU
+JOB F0510 condor/peak_matrix_raw.sub
+VARS F0510 task="tier2__row34" seed="42"
+CATEGORY F0510 CPU
+JOB F0511 condor/peak_matrix_raw.sub
+VARS F0511 task="tier2__row34" seed="43"
+CATEGORY F0511 CPU
+JOB F0512 condor/peak_matrix_raw.sub
+VARS F0512 task="tier2__row34" seed="44"
+CATEGORY F0512 CPU
+JOB F0513 condor/peak_matrix_raw.sub
+VARS F0513 task="tier2__row34" seed="45"
+CATEGORY F0513 CPU
+JOB F0514 condor/peak_matrix_raw.sub
+VARS F0514 task="tier2__row34" seed="46"
+CATEGORY F0514 CPU
+JOB F0515 condor/peak_matrix_raw.sub
+VARS F0515 task="tier2__row35" seed="42"
+CATEGORY F0515 CPU
+JOB F0516 condor/peak_matrix_raw.sub
+VARS F0516 task="tier2__row35" seed="43"
+CATEGORY F0516 CPU
+JOB F0517 condor/peak_matrix_raw.sub
+VARS F0517 task="tier2__row35" seed="44"
+CATEGORY F0517 CPU
+JOB F0518 condor/peak_matrix_raw.sub
+VARS F0518 task="tier2__row35" seed="45"
+CATEGORY F0518 CPU
+JOB F0519 condor/peak_matrix_raw.sub
+VARS F0519 task="tier2__row35" seed="46"
+CATEGORY F0519 CPU
+JOB F0520 condor/peak_matrix_raw.sub
+VARS F0520 task="tier2__row36" seed="42"
+CATEGORY F0520 CPU
+JOB F0521 condor/peak_matrix_raw.sub
+VARS F0521 task="tier2__row36" seed="43"
+CATEGORY F0521 CPU
+JOB F0522 condor/peak_matrix_raw.sub
+VARS F0522 task="tier2__row36" seed="44"
+CATEGORY F0522 CPU
+JOB F0523 condor/peak_matrix_raw.sub
+VARS F0523 task="tier2__row36" seed="45"
+CATEGORY F0523 CPU
+JOB F0524 condor/peak_matrix_raw.sub
+VARS F0524 task="tier2__row36" seed="46"
+CATEGORY F0524 CPU
+JOB F0525 condor/peak_matrix_raw.sub
+VARS F0525 task="tier2__row37" seed="42"
+CATEGORY F0525 CPU
+JOB F0526 condor/peak_matrix_raw.sub
+VARS F0526 task="tier2__row37" seed="43"
+CATEGORY F0526 CPU
+JOB F0527 condor/peak_matrix_raw.sub
+VARS F0527 task="tier2__row37" seed="44"
+CATEGORY F0527 CPU
+JOB F0528 condor/peak_matrix_raw.sub
+VARS F0528 task="tier2__row37" seed="45"
+CATEGORY F0528 CPU
+JOB F0529 condor/peak_matrix_raw.sub
+VARS F0529 task="tier2__row37" seed="46"
+CATEGORY F0529 CPU
+JOB F0530 condor/peak_matrix_raw.sub
+VARS F0530 task="tier2__row38" seed="42"
+CATEGORY F0530 CPU
+JOB F0531 condor/peak_matrix_raw.sub
+VARS F0531 task="tier2__row38" seed="43"
+CATEGORY F0531 CPU
+JOB F0532 condor/peak_matrix_raw.sub
+VARS F0532 task="tier2__row38" seed="44"
+CATEGORY F0532 CPU
+JOB F0533 condor/peak_matrix_raw.sub
+VARS F0533 task="tier2__row38" seed="45"
+CATEGORY F0533 CPU
+JOB F0534 condor/peak_matrix_raw.sub
+VARS F0534 task="tier2__row38" seed="46"
+CATEGORY F0534 CPU
+JOB F0535 condor/peak_matrix_raw.sub
+VARS F0535 task="tier2__row39" seed="42"
+CATEGORY F0535 CPU
+JOB F0536 condor/peak_matrix_raw.sub
+VARS F0536 task="tier2__row39" seed="43"
+CATEGORY F0536 CPU
+JOB F0537 condor/peak_matrix_raw.sub
+VARS F0537 task="tier2__row39" seed="44"
+CATEGORY F0537 CPU
+JOB F0538 condor/peak_matrix_raw.sub
+VARS F0538 task="tier2__row39" seed="45"
+CATEGORY F0538 CPU
+JOB F0539 condor/peak_matrix_raw.sub
+VARS F0539 task="tier2__row39" seed="46"
+CATEGORY F0539 CPU
+JOB F0540 condor/peak_matrix_raw.sub
+VARS F0540 task="tier2__row40" seed="42"
+CATEGORY F0540 CPU
+JOB F0541 condor/peak_matrix_raw.sub
+VARS F0541 task="tier2__row40" seed="43"
+CATEGORY F0541 CPU
+JOB F0542 condor/peak_matrix_raw.sub
+VARS F0542 task="tier2__row40" seed="44"
+CATEGORY F0542 CPU
+JOB F0543 condor/peak_matrix_raw.sub
+VARS F0543 task="tier2__row40" seed="45"
+CATEGORY F0543 CPU
+JOB F0544 condor/peak_matrix_raw.sub
+VARS F0544 task="tier2__row40" seed="46"
+CATEGORY F0544 CPU
+JOB F0545 condor/peak_matrix_raw.sub
+VARS F0545 task="tier2__row41" seed="42"
+CATEGORY F0545 CPU
+JOB F0546 condor/peak_matrix_raw.sub
+VARS F0546 task="tier2__row41" seed="43"
+CATEGORY F0546 CPU
+JOB F0547 condor/peak_matrix_raw.sub
+VARS F0547 task="tier2__row41" seed="44"
+CATEGORY F0547 CPU
+JOB F0548 condor/peak_matrix_raw.sub
+VARS F0548 task="tier2__row41" seed="45"
+CATEGORY F0548 CPU
+JOB F0549 condor/peak_matrix_raw.sub
+VARS F0549 task="tier2__row41" seed="46"
+CATEGORY F0549 CPU
+JOB F0550 condor/peak_matrix_raw.sub
+VARS F0550 task="tier2__row42" seed="42"
+CATEGORY F0550 CPU
+JOB F0551 condor/peak_matrix_raw.sub
+VARS F0551 task="tier2__row42" seed="43"
+CATEGORY F0551 CPU
+JOB F0552 condor/peak_matrix_raw.sub
+VARS F0552 task="tier2__row42" seed="44"
+CATEGORY F0552 CPU
+JOB F0553 condor/peak_matrix_raw.sub
+VARS F0553 task="tier2__row42" seed="45"
+CATEGORY F0553 CPU
+JOB F0554 condor/peak_matrix_raw.sub
+VARS F0554 task="tier2__row42" seed="46"
+CATEGORY F0554 CPU
+JOB F0555 condor/peak_matrix_raw.sub
+VARS F0555 task="tier2__row43" seed="42"
+CATEGORY F0555 CPU
+JOB F0556 condor/peak_matrix_raw.sub
+VARS F0556 task="tier2__row43" seed="43"
+CATEGORY F0556 CPU
+JOB F0557 condor/peak_matrix_raw.sub
+VARS F0557 task="tier2__row43" seed="44"
+CATEGORY F0557 CPU
+JOB F0558 condor/peak_matrix_raw.sub
+VARS F0558 task="tier2__row43" seed="45"
+CATEGORY F0558 CPU
+JOB F0559 condor/peak_matrix_raw.sub
+VARS F0559 task="tier2__row43" seed="46"
+CATEGORY F0559 CPU
+JOB F0560 condor/peak_matrix_raw.sub
+VARS F0560 task="tier2__row44" seed="42"
+CATEGORY F0560 CPU
+JOB F0561 condor/peak_matrix_raw.sub
+VARS F0561 task="tier2__row44" seed="43"
+CATEGORY F0561 CPU
+JOB F0562 condor/peak_matrix_raw.sub
+VARS F0562 task="tier2__row44" seed="44"
+CATEGORY F0562 CPU
+JOB F0563 condor/peak_matrix_raw.sub
+VARS F0563 task="tier2__row44" seed="45"
+CATEGORY F0563 CPU
+JOB F0564 condor/peak_matrix_raw.sub
+VARS F0564 task="tier2__row44" seed="46"
+CATEGORY F0564 CPU
+JOB F0565 condor/peak_matrix_raw.sub
+VARS F0565 task="tier2__row45" seed="42"
+CATEGORY F0565 CPU
+JOB F0566 condor/peak_matrix_raw.sub
+VARS F0566 task="tier2__row45" seed="43"
+CATEGORY F0566 CPU
+JOB F0567 condor/peak_matrix_raw.sub
+VARS F0567 task="tier2__row45" seed="44"
+CATEGORY F0567 CPU
+JOB F0568 condor/peak_matrix_raw.sub
+VARS F0568 task="tier2__row45" seed="45"
+CATEGORY F0568 CPU
+JOB F0569 condor/peak_matrix_raw.sub
+VARS F0569 task="tier2__row45" seed="46"
+CATEGORY F0569 CPU
+JOB F0570 condor/peak_matrix_raw.sub
+VARS F0570 task="tier2__row46" seed="42"
+CATEGORY F0570 CPU
+JOB F0571 condor/peak_matrix_raw.sub
+VARS F0571 task="tier2__row46" seed="43"
+CATEGORY F0571 CPU
+JOB F0572 condor/peak_matrix_raw.sub
+VARS F0572 task="tier2__row46" seed="44"
+CATEGORY F0572 CPU
+JOB F0573 condor/peak_matrix_raw.sub
+VARS F0573 task="tier2__row46" seed="45"
+CATEGORY F0573 CPU
+JOB F0574 condor/peak_matrix_raw.sub
+VARS F0574 task="tier2__row46" seed="46"
+CATEGORY F0574 CPU
+JOB F0575 condor/peak_matrix_raw.sub
+VARS F0575 task="tier2__row47" seed="42"
+CATEGORY F0575 CPU
+JOB F0576 condor/peak_matrix_raw.sub
+VARS F0576 task="tier2__row47" seed="43"
+CATEGORY F0576 CPU
+JOB F0577 condor/peak_matrix_raw.sub
+VARS F0577 task="tier2__row47" seed="44"
+CATEGORY F0577 CPU
+JOB F0578 condor/peak_matrix_raw.sub
+VARS F0578 task="tier2__row47" seed="45"
+CATEGORY F0578 CPU
+JOB F0579 condor/peak_matrix_raw.sub
+VARS F0579 task="tier2__row47" seed="46"
+CATEGORY F0579 CPU
+JOB F0580 condor/peak_matrix_raw.sub
+VARS F0580 task="tier2__row48" seed="42"
+CATEGORY F0580 CPU
+JOB F0581 condor/peak_matrix_raw.sub
+VARS F0581 task="tier2__row48" seed="43"
+CATEGORY F0581 CPU
+JOB F0582 condor/peak_matrix_raw.sub
+VARS F0582 task="tier2__row48" seed="44"
+CATEGORY F0582 CPU
+JOB F0583 condor/peak_matrix_raw.sub
+VARS F0583 task="tier2__row48" seed="45"
+CATEGORY F0583 CPU
+JOB F0584 condor/peak_matrix_raw.sub
+VARS F0584 task="tier2__row48" seed="46"
+CATEGORY F0584 CPU
+JOB F0585 condor/peak_matrix_raw.sub
+VARS F0585 task="tier2__row49" seed="42"
+CATEGORY F0585 CPU
+JOB F0586 condor/peak_matrix_raw.sub
+VARS F0586 task="tier2__row49" seed="43"
+CATEGORY F0586 CPU
+JOB F0587 condor/peak_matrix_raw.sub
+VARS F0587 task="tier2__row49" seed="44"
+CATEGORY F0587 CPU
+JOB F0588 condor/peak_matrix_raw.sub
+VARS F0588 task="tier2__row49" seed="45"
+CATEGORY F0588 CPU
+JOB F0589 condor/peak_matrix_raw.sub
+VARS F0589 task="tier2__row49" seed="46"
+CATEGORY F0589 CPU
+JOB F0590 condor/peak_matrix_raw.sub
+VARS F0590 task="tier2__row50" seed="42"
+CATEGORY F0590 CPU
+JOB F0591 condor/peak_matrix_raw.sub
+VARS F0591 task="tier2__row50" seed="43"
+CATEGORY F0591 CPU
+JOB F0592 condor/peak_matrix_raw.sub
+VARS F0592 task="tier2__row50" seed="44"
+CATEGORY F0592 CPU
+JOB F0593 condor/peak_matrix_raw.sub
+VARS F0593 task="tier2__row50" seed="45"
+CATEGORY F0593 CPU
+JOB F0594 condor/peak_matrix_raw.sub
+VARS F0594 task="tier2__row50" seed="46"
+CATEGORY F0594 CPU
+JOB F0595 condor/peak_matrix_raw.sub
+VARS F0595 task="tier2__row51" seed="42"
+CATEGORY F0595 CPU
+JOB F0596 condor/peak_matrix_raw.sub
+VARS F0596 task="tier2__row51" seed="43"
+CATEGORY F0596 CPU
+JOB F0597 condor/peak_matrix_raw.sub
+VARS F0597 task="tier2__row51" seed="44"
+CATEGORY F0597 CPU
+JOB F0598 condor/peak_matrix_raw.sub
+VARS F0598 task="tier2__row51" seed="45"
+CATEGORY F0598 CPU
+JOB F0599 condor/peak_matrix_raw.sub
+VARS F0599 task="tier2__row51" seed="46"
+CATEGORY F0599 CPU
+JOB F0600 condor/peak_matrix_raw.sub
+VARS F0600 task="tier2__row52" seed="42"
+CATEGORY F0600 CPU
+JOB F0601 condor/peak_matrix_raw.sub
+VARS F0601 task="tier2__row52" seed="43"
+CATEGORY F0601 CPU
+JOB F0602 condor/peak_matrix_raw.sub
+VARS F0602 task="tier2__row52" seed="44"
+CATEGORY F0602 CPU
+JOB F0603 condor/peak_matrix_raw.sub
+VARS F0603 task="tier2__row52" seed="45"
+CATEGORY F0603 CPU
+JOB F0604 condor/peak_matrix_raw.sub
+VARS F0604 task="tier2__row52" seed="46"
+CATEGORY F0604 CPU
+JOB F0605 condor/peak_matrix_raw.sub
+VARS F0605 task="tier2__row53" seed="42"
+CATEGORY F0605 CPU
+JOB F0606 condor/peak_matrix_raw.sub
+VARS F0606 task="tier2__row53" seed="43"
+CATEGORY F0606 CPU
+JOB F0607 condor/peak_matrix_raw.sub
+VARS F0607 task="tier2__row53" seed="44"
+CATEGORY F0607 CPU
+JOB F0608 condor/peak_matrix_raw.sub
+VARS F0608 task="tier2__row53" seed="45"
+CATEGORY F0608 CPU
+JOB F0609 condor/peak_matrix_raw.sub
+VARS F0609 task="tier2__row53" seed="46"
+CATEGORY F0609 CPU
+JOB F0610 condor/peak_matrix_raw.sub
+VARS F0610 task="tier2__row54" seed="42"
+CATEGORY F0610 CPU
+JOB F0611 condor/peak_matrix_raw.sub
+VARS F0611 task="tier2__row54" seed="43"
+CATEGORY F0611 CPU
+JOB F0612 condor/peak_matrix_raw.sub
+VARS F0612 task="tier2__row54" seed="44"
+CATEGORY F0612 CPU
+JOB F0613 condor/peak_matrix_raw.sub
+VARS F0613 task="tier2__row54" seed="45"
+CATEGORY F0613 CPU
+JOB F0614 condor/peak_matrix_raw.sub
+VARS F0614 task="tier2__row54" seed="46"
+CATEGORY F0614 CPU
+JOB F0615 condor/peak_matrix_raw.sub
+VARS F0615 task="tier2__row55" seed="42"
+CATEGORY F0615 CPU
+JOB F0616 condor/peak_matrix_raw.sub
+VARS F0616 task="tier2__row55" seed="43"
+CATEGORY F0616 CPU
+JOB F0617 condor/peak_matrix_raw.sub
+VARS F0617 task="tier2__row55" seed="44"
+CATEGORY F0617 CPU
+JOB F0618 condor/peak_matrix_raw.sub
+VARS F0618 task="tier2__row55" seed="45"
+CATEGORY F0618 CPU
+JOB F0619 condor/peak_matrix_raw.sub
+VARS F0619 task="tier2__row55" seed="46"
+CATEGORY F0619 CPU
+JOB F0620 condor/peak_matrix_raw.sub
+VARS F0620 task="tier2__row56" seed="42"
+CATEGORY F0620 CPU
+JOB F0621 condor/peak_matrix_raw.sub
+VARS F0621 task="tier2__row56" seed="43"
+CATEGORY F0621 CPU
+JOB F0622 condor/peak_matrix_raw.sub
+VARS F0622 task="tier2__row56" seed="44"
+CATEGORY F0622 CPU
+JOB F0623 condor/peak_matrix_raw.sub
+VARS F0623 task="tier2__row56" seed="45"
+CATEGORY F0623 CPU
+JOB F0624 condor/peak_matrix_raw.sub
+VARS F0624 task="tier2__row56" seed="46"
+CATEGORY F0624 CPU
+JOB F0625 condor/peak_matrix_raw.sub
+VARS F0625 task="tier2__row57" seed="42"
+CATEGORY F0625 CPU
+JOB F0626 condor/peak_matrix_raw.sub
+VARS F0626 task="tier2__row57" seed="43"
+CATEGORY F0626 CPU
+JOB F0627 condor/peak_matrix_raw.sub
+VARS F0627 task="tier2__row57" seed="44"
+CATEGORY F0627 CPU
+JOB F0628 condor/peak_matrix_raw.sub
+VARS F0628 task="tier2__row57" seed="45"
+CATEGORY F0628 CPU
+JOB F0629 condor/peak_matrix_raw.sub
+VARS F0629 task="tier2__row57" seed="46"
+CATEGORY F0629 CPU
+JOB F0630 condor/peak_matrix_raw.sub
+VARS F0630 task="tier2__row58" seed="42"
+CATEGORY F0630 CPU
+JOB F0631 condor/peak_matrix_raw.sub
+VARS F0631 task="tier2__row58" seed="43"
+CATEGORY F0631 CPU
+JOB F0632 condor/peak_matrix_raw.sub
+VARS F0632 task="tier2__row58" seed="44"
+CATEGORY F0632 CPU
+JOB F0633 condor/peak_matrix_raw.sub
+VARS F0633 task="tier2__row58" seed="45"
+CATEGORY F0633 CPU
+JOB F0634 condor/peak_matrix_raw.sub
+VARS F0634 task="tier2__row58" seed="46"
+CATEGORY F0634 CPU
+JOB F0635 condor/peak_matrix_raw.sub
+VARS F0635 task="tier2__row59" seed="42"
+CATEGORY F0635 CPU
+JOB F0636 condor/peak_matrix_raw.sub
+VARS F0636 task="tier2__row59" seed="43"
+CATEGORY F0636 CPU
+JOB F0637 condor/peak_matrix_raw.sub
+VARS F0637 task="tier2__row59" seed="44"
+CATEGORY F0637 CPU
+JOB F0638 condor/peak_matrix_raw.sub
+VARS F0638 task="tier2__row59" seed="45"
+CATEGORY F0638 CPU
+JOB F0639 condor/peak_matrix_raw.sub
+VARS F0639 task="tier2__row59" seed="46"
+CATEGORY F0639 CPU
+JOB F0640 condor/peak_matrix_raw.sub
+VARS F0640 task="tier2__row60" seed="42"
+CATEGORY F0640 CPU
+JOB F0641 condor/peak_matrix_raw.sub
+VARS F0641 task="tier2__row60" seed="43"
+CATEGORY F0641 CPU
+JOB F0642 condor/peak_matrix_raw.sub
+VARS F0642 task="tier2__row60" seed="44"
+CATEGORY F0642 CPU
+JOB F0643 condor/peak_matrix_raw.sub
+VARS F0643 task="tier2__row60" seed="45"
+CATEGORY F0643 CPU
+JOB F0644 condor/peak_matrix_raw.sub
+VARS F0644 task="tier2__row60" seed="46"
+CATEGORY F0644 CPU
+JOB F0645 condor/peak_matrix_raw.sub
+VARS F0645 task="tier2__row61" seed="42"
+CATEGORY F0645 CPU
+JOB F0646 condor/peak_matrix_raw.sub
+VARS F0646 task="tier2__row61" seed="43"
+CATEGORY F0646 CPU
+JOB F0647 condor/peak_matrix_raw.sub
+VARS F0647 task="tier2__row61" seed="44"
+CATEGORY F0647 CPU
+JOB F0648 condor/peak_matrix_raw.sub
+VARS F0648 task="tier2__row61" seed="45"
+CATEGORY F0648 CPU
+JOB F0649 condor/peak_matrix_raw.sub
+VARS F0649 task="tier2__row61" seed="46"
+CATEGORY F0649 CPU
+JOB F0650 condor/peak_matrix_raw.sub
+VARS F0650 task="tier2__row62" seed="42"
+CATEGORY F0650 CPU
+JOB F0651 condor/peak_matrix_raw.sub
+VARS F0651 task="tier2__row62" seed="43"
+CATEGORY F0651 CPU
+JOB F0652 condor/peak_matrix_raw.sub
+VARS F0652 task="tier2__row62" seed="44"
+CATEGORY F0652 CPU
+JOB F0653 condor/peak_matrix_raw.sub
+VARS F0653 task="tier2__row62" seed="45"
+CATEGORY F0653 CPU
+JOB F0654 condor/peak_matrix_raw.sub
+VARS F0654 task="tier2__row62" seed="46"
+CATEGORY F0654 CPU
+JOB F0655 condor/peak_matrix_raw.sub
+VARS F0655 task="tier3__row00" seed="42"
+CATEGORY F0655 CPU
+JOB F0656 condor/peak_matrix_raw.sub
+VARS F0656 task="tier3__row00" seed="43"
+CATEGORY F0656 CPU
+JOB F0657 condor/peak_matrix_raw.sub
+VARS F0657 task="tier3__row00" seed="44"
+CATEGORY F0657 CPU
+JOB F0658 condor/peak_matrix_raw.sub
+VARS F0658 task="tier3__row00" seed="45"
+CATEGORY F0658 CPU
+JOB F0659 condor/peak_matrix_raw.sub
+VARS F0659 task="tier3__row00" seed="46"
+CATEGORY F0659 CPU
+JOB F0660 condor/peak_matrix_raw.sub
+VARS F0660 task="tier3__row01" seed="42"
+CATEGORY F0660 CPU
+JOB F0661 condor/peak_matrix_raw.sub
+VARS F0661 task="tier3__row01" seed="43"
+CATEGORY F0661 CPU
+JOB F0662 condor/peak_matrix_raw.sub
+VARS F0662 task="tier3__row01" seed="44"
+CATEGORY F0662 CPU
+JOB F0663 condor/peak_matrix_raw.sub
+VARS F0663 task="tier3__row01" seed="45"
+CATEGORY F0663 CPU
+JOB F0664 condor/peak_matrix_raw.sub
+VARS F0664 task="tier3__row01" seed="46"
+CATEGORY F0664 CPU
+JOB F0665 condor/peak_matrix_raw.sub
+VARS F0665 task="tier3__row02" seed="42"
+CATEGORY F0665 CPU
+JOB F0666 condor/peak_matrix_raw.sub
+VARS F0666 task="tier3__row02" seed="43"
+CATEGORY F0666 CPU
+JOB F0667 condor/peak_matrix_raw.sub
+VARS F0667 task="tier3__row02" seed="44"
+CATEGORY F0667 CPU
+JOB F0668 condor/peak_matrix_raw.sub
+VARS F0668 task="tier3__row02" seed="45"
+CATEGORY F0668 CPU
+JOB F0669 condor/peak_matrix_raw.sub
+VARS F0669 task="tier3__row02" seed="46"
+CATEGORY F0669 CPU
+JOB F0670 condor/peak_matrix_raw.sub
+VARS F0670 task="tier3__row03" seed="42"
+CATEGORY F0670 CPU
+JOB F0671 condor/peak_matrix_raw.sub
+VARS F0671 task="tier3__row03" seed="43"
+CATEGORY F0671 CPU
+JOB F0672 condor/peak_matrix_raw.sub
+VARS F0672 task="tier3__row03" seed="44"
+CATEGORY F0672 CPU
+JOB F0673 condor/peak_matrix_raw.sub
+VARS F0673 task="tier3__row03" seed="45"
+CATEGORY F0673 CPU
+JOB F0674 condor/peak_matrix_raw.sub
+VARS F0674 task="tier3__row03" seed="46"
+CATEGORY F0674 CPU
+JOB F0675 condor/peak_matrix_raw.sub
+VARS F0675 task="tier3__row04" seed="42"
+CATEGORY F0675 CPU
+JOB F0676 condor/peak_matrix_raw.sub
+VARS F0676 task="tier3__row04" seed="43"
+CATEGORY F0676 CPU
+JOB F0677 condor/peak_matrix_raw.sub
+VARS F0677 task="tier3__row04" seed="44"
+CATEGORY F0677 CPU
+JOB F0678 condor/peak_matrix_raw.sub
+VARS F0678 task="tier3__row04" seed="45"
+CATEGORY F0678 CPU
+JOB F0679 condor/peak_matrix_raw.sub
+VARS F0679 task="tier3__row04" seed="46"
+CATEGORY F0679 CPU
+JOB F0680 condor/peak_matrix_raw.sub
+VARS F0680 task="tier3__row05" seed="42"
+CATEGORY F0680 CPU
+JOB F0681 condor/peak_matrix_raw.sub
+VARS F0681 task="tier3__row05" seed="43"
+CATEGORY F0681 CPU
+JOB F0682 condor/peak_matrix_raw.sub
+VARS F0682 task="tier3__row05" seed="44"
+CATEGORY F0682 CPU
+JOB F0683 condor/peak_matrix_raw.sub
+VARS F0683 task="tier3__row05" seed="45"
+CATEGORY F0683 CPU
+JOB F0684 condor/peak_matrix_raw.sub
+VARS F0684 task="tier3__row05" seed="46"
+CATEGORY F0684 CPU
+JOB F0685 condor/peak_matrix_raw.sub
+VARS F0685 task="tier3__row06" seed="42"
+CATEGORY F0685 CPU
+JOB F0686 condor/peak_matrix_raw.sub
+VARS F0686 task="tier3__row06" seed="43"
+CATEGORY F0686 CPU
+JOB F0687 condor/peak_matrix_raw.sub
+VARS F0687 task="tier3__row06" seed="44"
+CATEGORY F0687 CPU
+JOB F0688 condor/peak_matrix_raw.sub
+VARS F0688 task="tier3__row06" seed="45"
+CATEGORY F0688 CPU
+JOB F0689 condor/peak_matrix_raw.sub
+VARS F0689 task="tier3__row06" seed="46"
+CATEGORY F0689 CPU
+JOB F0690 condor/peak_matrix_raw.sub
+VARS F0690 task="tier3__row07" seed="42"
+CATEGORY F0690 CPU
+JOB F0691 condor/peak_matrix_raw.sub
+VARS F0691 task="tier3__row07" seed="43"
+CATEGORY F0691 CPU
+JOB F0692 condor/peak_matrix_raw.sub
+VARS F0692 task="tier3__row07" seed="44"
+CATEGORY F0692 CPU
+JOB F0693 condor/peak_matrix_raw.sub
+VARS F0693 task="tier3__row07" seed="45"
+CATEGORY F0693 CPU
+JOB F0694 condor/peak_matrix_raw.sub
+VARS F0694 task="tier3__row07" seed="46"
+CATEGORY F0694 CPU
+JOB F0695 condor/peak_matrix_raw.sub
+VARS F0695 task="tier3__row08" seed="42"
+CATEGORY F0695 CPU
+JOB F0696 condor/peak_matrix_raw.sub
+VARS F0696 task="tier3__row08" seed="43"
+CATEGORY F0696 CPU
+JOB F0697 condor/peak_matrix_raw.sub
+VARS F0697 task="tier3__row08" seed="44"
+CATEGORY F0697 CPU
+JOB F0698 condor/peak_matrix_raw.sub
+VARS F0698 task="tier3__row08" seed="45"
+CATEGORY F0698 CPU
+JOB F0699 condor/peak_matrix_raw.sub
+VARS F0699 task="tier3__row08" seed="46"
+CATEGORY F0699 CPU
+JOB F0700 condor/peak_matrix_raw.sub
+VARS F0700 task="tier3__row09" seed="42"
+CATEGORY F0700 CPU
+JOB F0701 condor/peak_matrix_raw.sub
+VARS F0701 task="tier3__row09" seed="43"
+CATEGORY F0701 CPU
+JOB F0702 condor/peak_matrix_raw.sub
+VARS F0702 task="tier3__row09" seed="44"
+CATEGORY F0702 CPU
+JOB F0703 condor/peak_matrix_raw.sub
+VARS F0703 task="tier3__row09" seed="45"
+CATEGORY F0703 CPU
+JOB F0704 condor/peak_matrix_raw.sub
+VARS F0704 task="tier3__row09" seed="46"
+CATEGORY F0704 CPU
+JOB F0705 condor/peak_matrix_raw.sub
+VARS F0705 task="tier3__row10" seed="42"
+CATEGORY F0705 CPU
+JOB F0706 condor/peak_matrix_raw.sub
+VARS F0706 task="tier3__row10" seed="43"
+CATEGORY F0706 CPU
+JOB F0707 condor/peak_matrix_raw.sub
+VARS F0707 task="tier3__row10" seed="44"
+CATEGORY F0707 CPU
+JOB F0708 condor/peak_matrix_raw.sub
+VARS F0708 task="tier3__row10" seed="45"
+CATEGORY F0708 CPU
+JOB F0709 condor/peak_matrix_raw.sub
+VARS F0709 task="tier3__row10" seed="46"
+CATEGORY F0709 CPU
+JOB F0710 condor/peak_matrix_raw.sub
+VARS F0710 task="tier3__row11" seed="42"
+CATEGORY F0710 CPU
+JOB F0711 condor/peak_matrix_raw.sub
+VARS F0711 task="tier3__row11" seed="43"
+CATEGORY F0711 CPU
+JOB F0712 condor/peak_matrix_raw.sub
+VARS F0712 task="tier3__row11" seed="44"
+CATEGORY F0712 CPU
+JOB F0713 condor/peak_matrix_raw.sub
+VARS F0713 task="tier3__row11" seed="45"
+CATEGORY F0713 CPU
+JOB F0714 condor/peak_matrix_raw.sub
+VARS F0714 task="tier3__row11" seed="46"
+CATEGORY F0714 CPU
+JOB F0715 condor/peak_matrix_raw.sub
+VARS F0715 task="tier3__row12" seed="42"
+CATEGORY F0715 CPU
+JOB F0716 condor/peak_matrix_raw.sub
+VARS F0716 task="tier3__row12" seed="43"
+CATEGORY F0716 CPU
+JOB F0717 condor/peak_matrix_raw.sub
+VARS F0717 task="tier3__row12" seed="44"
+CATEGORY F0717 CPU
+JOB F0718 condor/peak_matrix_raw.sub
+VARS F0718 task="tier3__row12" seed="45"
+CATEGORY F0718 CPU
+JOB F0719 condor/peak_matrix_raw.sub
+VARS F0719 task="tier3__row12" seed="46"
+CATEGORY F0719 CPU
+JOB F0720 condor/peak_matrix_raw.sub
+VARS F0720 task="tier3__row13" seed="42"
+CATEGORY F0720 CPU
+JOB F0721 condor/peak_matrix_raw.sub
+VARS F0721 task="tier3__row13" seed="43"
+CATEGORY F0721 CPU
+JOB F0722 condor/peak_matrix_raw.sub
+VARS F0722 task="tier3__row13" seed="44"
+CATEGORY F0722 CPU
+JOB F0723 condor/peak_matrix_raw.sub
+VARS F0723 task="tier3__row13" seed="45"
+CATEGORY F0723 CPU
+JOB F0724 condor/peak_matrix_raw.sub
+VARS F0724 task="tier3__row13" seed="46"
+CATEGORY F0724 CPU
+JOB F0725 condor/peak_matrix_raw.sub
+VARS F0725 task="tier3__row14" seed="42"
+CATEGORY F0725 CPU
+JOB F0726 condor/peak_matrix_raw.sub
+VARS F0726 task="tier3__row14" seed="43"
+CATEGORY F0726 CPU
+JOB F0727 condor/peak_matrix_raw.sub
+VARS F0727 task="tier3__row14" seed="44"
+CATEGORY F0727 CPU
+JOB F0728 condor/peak_matrix_raw.sub
+VARS F0728 task="tier3__row14" seed="45"
+CATEGORY F0728 CPU
+JOB F0729 condor/peak_matrix_raw.sub
+VARS F0729 task="tier3__row14" seed="46"
+CATEGORY F0729 CPU
+JOB F0730 condor/peak_matrix_raw.sub
+VARS F0730 task="tier3__row15" seed="42"
+CATEGORY F0730 CPU
+JOB F0731 condor/peak_matrix_raw.sub
+VARS F0731 task="tier3__row15" seed="43"
+CATEGORY F0731 CPU
+JOB F0732 condor/peak_matrix_raw.sub
+VARS F0732 task="tier3__row15" seed="44"
+CATEGORY F0732 CPU
+JOB F0733 condor/peak_matrix_raw.sub
+VARS F0733 task="tier3__row15" seed="45"
+CATEGORY F0733 CPU
+JOB F0734 condor/peak_matrix_raw.sub
+VARS F0734 task="tier3__row15" seed="46"
+CATEGORY F0734 CPU
+JOB F0735 condor/peak_matrix_raw.sub
+VARS F0735 task="tier3__row16" seed="42"
+CATEGORY F0735 CPU
+JOB F0736 condor/peak_matrix_raw.sub
+VARS F0736 task="tier3__row16" seed="43"
+CATEGORY F0736 CPU
+JOB F0737 condor/peak_matrix_raw.sub
+VARS F0737 task="tier3__row16" seed="44"
+CATEGORY F0737 CPU
+JOB F0738 condor/peak_matrix_raw.sub
+VARS F0738 task="tier3__row16" seed="45"
+CATEGORY F0738 CPU
+JOB F0739 condor/peak_matrix_raw.sub
+VARS F0739 task="tier3__row16" seed="46"
+CATEGORY F0739 CPU
+JOB F0740 condor/peak_matrix_raw.sub
+VARS F0740 task="tier3__row17" seed="42"
+CATEGORY F0740 CPU
+JOB F0741 condor/peak_matrix_raw.sub
+VARS F0741 task="tier3__row17" seed="43"
+CATEGORY F0741 CPU
+JOB F0742 condor/peak_matrix_raw.sub
+VARS F0742 task="tier3__row17" seed="44"
+CATEGORY F0742 CPU
+JOB F0743 condor/peak_matrix_raw.sub
+VARS F0743 task="tier3__row17" seed="45"
+CATEGORY F0743 CPU
+JOB F0744 condor/peak_matrix_raw.sub
+VARS F0744 task="tier3__row17" seed="46"
+CATEGORY F0744 CPU
+JOB F0745 condor/peak_matrix_raw.sub
+VARS F0745 task="tier3__row18" seed="42"
+CATEGORY F0745 CPU
+JOB F0746 condor/peak_matrix_raw.sub
+VARS F0746 task="tier3__row18" seed="43"
+CATEGORY F0746 CPU
+JOB F0747 condor/peak_matrix_raw.sub
+VARS F0747 task="tier3__row18" seed="44"
+CATEGORY F0747 CPU
+JOB F0748 condor/peak_matrix_raw.sub
+VARS F0748 task="tier3__row18" seed="45"
+CATEGORY F0748 CPU
+JOB F0749 condor/peak_matrix_raw.sub
+VARS F0749 task="tier3__row18" seed="46"
+CATEGORY F0749 CPU
+JOB F0750 condor/peak_matrix_raw.sub
+VARS F0750 task="tier3__row19" seed="42"
+CATEGORY F0750 CPU
+JOB F0751 condor/peak_matrix_raw.sub
+VARS F0751 task="tier3__row19" seed="43"
+CATEGORY F0751 CPU
+JOB F0752 condor/peak_matrix_raw.sub
+VARS F0752 task="tier3__row19" seed="44"
+CATEGORY F0752 CPU
+JOB F0753 condor/peak_matrix_raw.sub
+VARS F0753 task="tier3__row19" seed="45"
+CATEGORY F0753 CPU
+JOB F0754 condor/peak_matrix_raw.sub
+VARS F0754 task="tier3__row19" seed="46"
+CATEGORY F0754 CPU
+JOB F0755 condor/peak_matrix_raw.sub
+VARS F0755 task="tier3__row20" seed="42"
+CATEGORY F0755 CPU
+JOB F0756 condor/peak_matrix_raw.sub
+VARS F0756 task="tier3__row20" seed="43"
+CATEGORY F0756 CPU
+JOB F0757 condor/peak_matrix_raw.sub
+VARS F0757 task="tier3__row20" seed="44"
+CATEGORY F0757 CPU
+JOB F0758 condor/peak_matrix_raw.sub
+VARS F0758 task="tier3__row20" seed="45"
+CATEGORY F0758 CPU
+JOB F0759 condor/peak_matrix_raw.sub
+VARS F0759 task="tier3__row20" seed="46"
+CATEGORY F0759 CPU
+JOB F0760 condor/peak_matrix_raw.sub
+VARS F0760 task="tier3__row21" seed="42"
+CATEGORY F0760 CPU
+JOB F0761 condor/peak_matrix_raw.sub
+VARS F0761 task="tier3__row21" seed="43"
+CATEGORY F0761 CPU
+JOB F0762 condor/peak_matrix_raw.sub
+VARS F0762 task="tier3__row21" seed="44"
+CATEGORY F0762 CPU
+JOB F0763 condor/peak_matrix_raw.sub
+VARS F0763 task="tier3__row21" seed="45"
+CATEGORY F0763 CPU
+JOB F0764 condor/peak_matrix_raw.sub
+VARS F0764 task="tier3__row21" seed="46"
+CATEGORY F0764 CPU
+JOB F0765 condor/peak_matrix_raw.sub
+VARS F0765 task="tier3__row22" seed="42"
+CATEGORY F0765 CPU
+JOB F0766 condor/peak_matrix_raw.sub
+VARS F0766 task="tier3__row22" seed="43"
+CATEGORY F0766 CPU
+JOB F0767 condor/peak_matrix_raw.sub
+VARS F0767 task="tier3__row22" seed="44"
+CATEGORY F0767 CPU
+JOB F0768 condor/peak_matrix_raw.sub
+VARS F0768 task="tier3__row22" seed="45"
+CATEGORY F0768 CPU
+JOB F0769 condor/peak_matrix_raw.sub
+VARS F0769 task="tier3__row22" seed="46"
+CATEGORY F0769 CPU
+JOB F0770 condor/peak_matrix_raw.sub
+VARS F0770 task="tier3__row23" seed="42"
+CATEGORY F0770 CPU
+JOB F0771 condor/peak_matrix_raw.sub
+VARS F0771 task="tier3__row23" seed="43"
+CATEGORY F0771 CPU
+JOB F0772 condor/peak_matrix_raw.sub
+VARS F0772 task="tier3__row23" seed="44"
+CATEGORY F0772 CPU
+JOB F0773 condor/peak_matrix_raw.sub
+VARS F0773 task="tier3__row23" seed="45"
+CATEGORY F0773 CPU
+JOB F0774 condor/peak_matrix_raw.sub
+VARS F0774 task="tier3__row23" seed="46"
+CATEGORY F0774 CPU
+JOB F0775 condor/peak_matrix_raw.sub
+VARS F0775 task="tier3__row24" seed="42"
+CATEGORY F0775 CPU
+JOB F0776 condor/peak_matrix_raw.sub
+VARS F0776 task="tier3__row24" seed="43"
+CATEGORY F0776 CPU
+JOB F0777 condor/peak_matrix_raw.sub
+VARS F0777 task="tier3__row24" seed="44"
+CATEGORY F0777 CPU
+JOB F0778 condor/peak_matrix_raw.sub
+VARS F0778 task="tier3__row24" seed="45"
+CATEGORY F0778 CPU
+JOB F0779 condor/peak_matrix_raw.sub
+VARS F0779 task="tier3__row24" seed="46"
+CATEGORY F0779 CPU
+JOB F0780 condor/peak_matrix_raw.sub
+VARS F0780 task="tier3__row25" seed="42"
+CATEGORY F0780 CPU
+JOB F0781 condor/peak_matrix_raw.sub
+VARS F0781 task="tier3__row25" seed="43"
+CATEGORY F0781 CPU
+JOB F0782 condor/peak_matrix_raw.sub
+VARS F0782 task="tier3__row25" seed="44"
+CATEGORY F0782 CPU
+JOB F0783 condor/peak_matrix_raw.sub
+VARS F0783 task="tier3__row25" seed="45"
+CATEGORY F0783 CPU
+JOB F0784 condor/peak_matrix_raw.sub
+VARS F0784 task="tier3__row25" seed="46"
+CATEGORY F0784 CPU
+JOB F0785 condor/peak_matrix_raw.sub
+VARS F0785 task="tier3__row26" seed="42"
+CATEGORY F0785 CPU
+JOB F0786 condor/peak_matrix_raw.sub
+VARS F0786 task="tier3__row26" seed="43"
+CATEGORY F0786 CPU
+JOB F0787 condor/peak_matrix_raw.sub
+VARS F0787 task="tier3__row26" seed="44"
+CATEGORY F0787 CPU
+JOB F0788 condor/peak_matrix_raw.sub
+VARS F0788 task="tier3__row26" seed="45"
+CATEGORY F0788 CPU
+JOB F0789 condor/peak_matrix_raw.sub
+VARS F0789 task="tier3__row26" seed="46"
+CATEGORY F0789 CPU
+JOB F0790 condor/peak_matrix_raw.sub
+VARS F0790 task="tier3__row27" seed="42"
+CATEGORY F0790 CPU
+JOB F0791 condor/peak_matrix_raw.sub
+VARS F0791 task="tier3__row27" seed="43"
+CATEGORY F0791 CPU
+JOB F0792 condor/peak_matrix_raw.sub
+VARS F0792 task="tier3__row27" seed="44"
+CATEGORY F0792 CPU
+JOB F0793 condor/peak_matrix_raw.sub
+VARS F0793 task="tier3__row27" seed="45"
+CATEGORY F0793 CPU
+JOB F0794 condor/peak_matrix_raw.sub
+VARS F0794 task="tier3__row27" seed="46"
+CATEGORY F0794 CPU
+JOB F0795 condor/peak_matrix_raw.sub
+VARS F0795 task="tier3__row28" seed="42"
+CATEGORY F0795 CPU
+JOB F0796 condor/peak_matrix_raw.sub
+VARS F0796 task="tier3__row28" seed="43"
+CATEGORY F0796 CPU
+JOB F0797 condor/peak_matrix_raw.sub
+VARS F0797 task="tier3__row28" seed="44"
+CATEGORY F0797 CPU
+JOB F0798 condor/peak_matrix_raw.sub
+VARS F0798 task="tier3__row28" seed="45"
+CATEGORY F0798 CPU
+JOB F0799 condor/peak_matrix_raw.sub
+VARS F0799 task="tier3__row28" seed="46"
+CATEGORY F0799 CPU
+JOB F0800 condor/peak_matrix_raw.sub
+VARS F0800 task="tier3__row29" seed="42"
+CATEGORY F0800 CPU
+JOB F0801 condor/peak_matrix_raw.sub
+VARS F0801 task="tier3__row29" seed="43"
+CATEGORY F0801 CPU
+JOB F0802 condor/peak_matrix_raw.sub
+VARS F0802 task="tier3__row29" seed="44"
+CATEGORY F0802 CPU
+JOB F0803 condor/peak_matrix_raw.sub
+VARS F0803 task="tier3__row29" seed="45"
+CATEGORY F0803 CPU
+JOB F0804 condor/peak_matrix_raw.sub
+VARS F0804 task="tier3__row29" seed="46"
+CATEGORY F0804 CPU
+JOB F0805 condor/peak_matrix_raw.sub
+VARS F0805 task="tier3__row30" seed="42"
+CATEGORY F0805 CPU
+JOB F0806 condor/peak_matrix_raw.sub
+VARS F0806 task="tier3__row30" seed="43"
+CATEGORY F0806 CPU
+JOB F0807 condor/peak_matrix_raw.sub
+VARS F0807 task="tier3__row30" seed="44"
+CATEGORY F0807 CPU
+JOB F0808 condor/peak_matrix_raw.sub
+VARS F0808 task="tier3__row30" seed="45"
+CATEGORY F0808 CPU
+JOB F0809 condor/peak_matrix_raw.sub
+VARS F0809 task="tier3__row30" seed="46"
+CATEGORY F0809 CPU
+JOB F0810 condor/peak_matrix_raw.sub
+VARS F0810 task="tier3__row31" seed="42"
+CATEGORY F0810 CPU
+JOB F0811 condor/peak_matrix_raw.sub
+VARS F0811 task="tier3__row31" seed="43"
+CATEGORY F0811 CPU
+JOB F0812 condor/peak_matrix_raw.sub
+VARS F0812 task="tier3__row31" seed="44"
+CATEGORY F0812 CPU
+JOB F0813 condor/peak_matrix_raw.sub
+VARS F0813 task="tier3__row31" seed="45"
+CATEGORY F0813 CPU
+JOB F0814 condor/peak_matrix_raw.sub
+VARS F0814 task="tier3__row31" seed="46"
+CATEGORY F0814 CPU
+JOB F0815 condor/peak_matrix_raw.sub
+VARS F0815 task="tier3__row32" seed="42"
+CATEGORY F0815 CPU
+JOB F0816 condor/peak_matrix_raw.sub
+VARS F0816 task="tier3__row32" seed="43"
+CATEGORY F0816 CPU
+JOB F0817 condor/peak_matrix_raw.sub
+VARS F0817 task="tier3__row32" seed="44"
+CATEGORY F0817 CPU
+JOB F0818 condor/peak_matrix_raw.sub
+VARS F0818 task="tier3__row32" seed="45"
+CATEGORY F0818 CPU
+JOB F0819 condor/peak_matrix_raw.sub
+VARS F0819 task="tier3__row32" seed="46"
+CATEGORY F0819 CPU
+JOB F0820 condor/peak_matrix_raw.sub
+VARS F0820 task="tier3__row33" seed="42"
+CATEGORY F0820 CPU
+JOB F0821 condor/peak_matrix_raw.sub
+VARS F0821 task="tier3__row33" seed="43"
+CATEGORY F0821 CPU
+JOB F0822 condor/peak_matrix_raw.sub
+VARS F0822 task="tier3__row33" seed="44"
+CATEGORY F0822 CPU
+JOB F0823 condor/peak_matrix_raw.sub
+VARS F0823 task="tier3__row33" seed="45"
+CATEGORY F0823 CPU
+JOB F0824 condor/peak_matrix_raw.sub
+VARS F0824 task="tier3__row33" seed="46"
+CATEGORY F0824 CPU
+JOB F0825 condor/peak_matrix_raw.sub
+VARS F0825 task="tier3__row34" seed="42"
+CATEGORY F0825 CPU
+JOB F0826 condor/peak_matrix_raw.sub
+VARS F0826 task="tier3__row34" seed="43"
+CATEGORY F0826 CPU
+JOB F0827 condor/peak_matrix_raw.sub
+VARS F0827 task="tier3__row34" seed="44"
+CATEGORY F0827 CPU
+JOB F0828 condor/peak_matrix_raw.sub
+VARS F0828 task="tier3__row34" seed="45"
+CATEGORY F0828 CPU
+JOB F0829 condor/peak_matrix_raw.sub
+VARS F0829 task="tier3__row34" seed="46"
+CATEGORY F0829 CPU
+JOB F0830 condor/peak_matrix_raw.sub
+VARS F0830 task="tier3__row35" seed="42"
+CATEGORY F0830 CPU
+JOB F0831 condor/peak_matrix_raw.sub
+VARS F0831 task="tier3__row35" seed="43"
+CATEGORY F0831 CPU
+JOB F0832 condor/peak_matrix_raw.sub
+VARS F0832 task="tier3__row35" seed="44"
+CATEGORY F0832 CPU
+JOB F0833 condor/peak_matrix_raw.sub
+VARS F0833 task="tier3__row35" seed="45"
+CATEGORY F0833 CPU
+JOB F0834 condor/peak_matrix_raw.sub
+VARS F0834 task="tier3__row35" seed="46"
+CATEGORY F0834 CPU
+JOB F0835 condor/peak_matrix_raw.sub
+VARS F0835 task="tier3__row36" seed="42"
+CATEGORY F0835 CPU
+JOB F0836 condor/peak_matrix_raw.sub
+VARS F0836 task="tier3__row36" seed="43"
+CATEGORY F0836 CPU
+JOB F0837 condor/peak_matrix_raw.sub
+VARS F0837 task="tier3__row36" seed="44"
+CATEGORY F0837 CPU
+JOB F0838 condor/peak_matrix_raw.sub
+VARS F0838 task="tier3__row36" seed="45"
+CATEGORY F0838 CPU
+JOB F0839 condor/peak_matrix_raw.sub
+VARS F0839 task="tier3__row36" seed="46"
+CATEGORY F0839 CPU
+JOB F0840 condor/peak_matrix_raw.sub
+VARS F0840 task="tier3__row37" seed="42"
+CATEGORY F0840 CPU
+JOB F0841 condor/peak_matrix_raw.sub
+VARS F0841 task="tier3__row37" seed="43"
+CATEGORY F0841 CPU
+JOB F0842 condor/peak_matrix_raw.sub
+VARS F0842 task="tier3__row37" seed="44"
+CATEGORY F0842 CPU
+JOB F0843 condor/peak_matrix_raw.sub
+VARS F0843 task="tier3__row37" seed="45"
+CATEGORY F0843 CPU
+JOB F0844 condor/peak_matrix_raw.sub
+VARS F0844 task="tier3__row37" seed="46"
+CATEGORY F0844 CPU
+JOB F0845 condor/peak_matrix_raw.sub
+VARS F0845 task="tier3__row38" seed="42"
+CATEGORY F0845 CPU
+JOB F0846 condor/peak_matrix_raw.sub
+VARS F0846 task="tier3__row38" seed="43"
+CATEGORY F0846 CPU
+JOB F0847 condor/peak_matrix_raw.sub
+VARS F0847 task="tier3__row38" seed="44"
+CATEGORY F0847 CPU
+JOB F0848 condor/peak_matrix_raw.sub
+VARS F0848 task="tier3__row38" seed="45"
+CATEGORY F0848 CPU
+JOB F0849 condor/peak_matrix_raw.sub
+VARS F0849 task="tier3__row38" seed="46"
+CATEGORY F0849 CPU
+JOB F0850 condor/peak_matrix_raw.sub
+VARS F0850 task="tier3__row39" seed="42"
+CATEGORY F0850 CPU
+JOB F0851 condor/peak_matrix_raw.sub
+VARS F0851 task="tier3__row39" seed="43"
+CATEGORY F0851 CPU
+JOB F0852 condor/peak_matrix_raw.sub
+VARS F0852 task="tier3__row39" seed="44"
+CATEGORY F0852 CPU
+JOB F0853 condor/peak_matrix_raw.sub
+VARS F0853 task="tier3__row39" seed="45"
+CATEGORY F0853 CPU
+JOB F0854 condor/peak_matrix_raw.sub
+VARS F0854 task="tier3__row39" seed="46"
+CATEGORY F0854 CPU
+JOB F0855 condor/peak_matrix_raw.sub
+VARS F0855 task="tier3__row40" seed="42"
+CATEGORY F0855 CPU
+JOB F0856 condor/peak_matrix_raw.sub
+VARS F0856 task="tier3__row40" seed="43"
+CATEGORY F0856 CPU
+JOB F0857 condor/peak_matrix_raw.sub
+VARS F0857 task="tier3__row40" seed="44"
+CATEGORY F0857 CPU
+JOB F0858 condor/peak_matrix_raw.sub
+VARS F0858 task="tier3__row40" seed="45"
+CATEGORY F0858 CPU
+JOB F0859 condor/peak_matrix_raw.sub
+VARS F0859 task="tier3__row40" seed="46"
+CATEGORY F0859 CPU
+JOB F0860 condor/peak_matrix_raw.sub
+VARS F0860 task="tier3__row41" seed="42"
+CATEGORY F0860 CPU
+JOB F0861 condor/peak_matrix_raw.sub
+VARS F0861 task="tier3__row41" seed="43"
+CATEGORY F0861 CPU
+JOB F0862 condor/peak_matrix_raw.sub
+VARS F0862 task="tier3__row41" seed="44"
+CATEGORY F0862 CPU
+JOB F0863 condor/peak_matrix_raw.sub
+VARS F0863 task="tier3__row41" seed="45"
+CATEGORY F0863 CPU
+JOB F0864 condor/peak_matrix_raw.sub
+VARS F0864 task="tier3__row41" seed="46"
+CATEGORY F0864 CPU
+JOB F0865 condor/peak_matrix_raw.sub
+VARS F0865 task="tier3__row42" seed="42"
+CATEGORY F0865 CPU
+JOB F0866 condor/peak_matrix_raw.sub
+VARS F0866 task="tier3__row42" seed="43"
+CATEGORY F0866 CPU
+JOB F0867 condor/peak_matrix_raw.sub
+VARS F0867 task="tier3__row42" seed="44"
+CATEGORY F0867 CPU
+JOB F0868 condor/peak_matrix_raw.sub
+VARS F0868 task="tier3__row42" seed="45"
+CATEGORY F0868 CPU
+JOB F0869 condor/peak_matrix_raw.sub
+VARS F0869 task="tier3__row42" seed="46"
+CATEGORY F0869 CPU
+JOB F0870 condor/peak_matrix_raw.sub
+VARS F0870 task="tier3__row43" seed="42"
+CATEGORY F0870 CPU
+JOB F0871 condor/peak_matrix_raw.sub
+VARS F0871 task="tier3__row43" seed="43"
+CATEGORY F0871 CPU
+JOB F0872 condor/peak_matrix_raw.sub
+VARS F0872 task="tier3__row43" seed="44"
+CATEGORY F0872 CPU
+JOB F0873 condor/peak_matrix_raw.sub
+VARS F0873 task="tier3__row43" seed="45"
+CATEGORY F0873 CPU
+JOB F0874 condor/peak_matrix_raw.sub
+VARS F0874 task="tier3__row43" seed="46"
+CATEGORY F0874 CPU
+JOB F0875 condor/peak_matrix_raw.sub
+VARS F0875 task="tier3__row44" seed="42"
+CATEGORY F0875 CPU
+JOB F0876 condor/peak_matrix_raw.sub
+VARS F0876 task="tier3__row44" seed="43"
+CATEGORY F0876 CPU
+JOB F0877 condor/peak_matrix_raw.sub
+VARS F0877 task="tier3__row44" seed="44"
+CATEGORY F0877 CPU
+JOB F0878 condor/peak_matrix_raw.sub
+VARS F0878 task="tier3__row44" seed="45"
+CATEGORY F0878 CPU
+JOB F0879 condor/peak_matrix_raw.sub
+VARS F0879 task="tier3__row44" seed="46"
+CATEGORY F0879 CPU
+JOB F0880 condor/peak_matrix_raw.sub
+VARS F0880 task="tier3__row45" seed="42"
+CATEGORY F0880 CPU
+JOB F0881 condor/peak_matrix_raw.sub
+VARS F0881 task="tier3__row45" seed="43"
+CATEGORY F0881 CPU
+JOB F0882 condor/peak_matrix_raw.sub
+VARS F0882 task="tier3__row45" seed="44"
+CATEGORY F0882 CPU
+JOB F0883 condor/peak_matrix_raw.sub
+VARS F0883 task="tier3__row45" seed="45"
+CATEGORY F0883 CPU
+JOB F0884 condor/peak_matrix_raw.sub
+VARS F0884 task="tier3__row45" seed="46"
+CATEGORY F0884 CPU
+JOB F0885 condor/peak_matrix_raw.sub
+VARS F0885 task="tier3__row46" seed="42"
+CATEGORY F0885 CPU
+JOB F0886 condor/peak_matrix_raw.sub
+VARS F0886 task="tier3__row46" seed="43"
+CATEGORY F0886 CPU
+JOB F0887 condor/peak_matrix_raw.sub
+VARS F0887 task="tier3__row46" seed="44"
+CATEGORY F0887 CPU
+JOB F0888 condor/peak_matrix_raw.sub
+VARS F0888 task="tier3__row46" seed="45"
+CATEGORY F0888 CPU
+JOB F0889 condor/peak_matrix_raw.sub
+VARS F0889 task="tier3__row46" seed="46"
+CATEGORY F0889 CPU
+JOB F0890 condor/peak_matrix_raw.sub
+VARS F0890 task="tier3__row47" seed="42"
+CATEGORY F0890 CPU
+JOB F0891 condor/peak_matrix_raw.sub
+VARS F0891 task="tier3__row47" seed="43"
+CATEGORY F0891 CPU
+JOB F0892 condor/peak_matrix_raw.sub
+VARS F0892 task="tier3__row47" seed="44"
+CATEGORY F0892 CPU
+JOB F0893 condor/peak_matrix_raw.sub
+VARS F0893 task="tier3__row47" seed="45"
+CATEGORY F0893 CPU
+JOB F0894 condor/peak_matrix_raw.sub
+VARS F0894 task="tier3__row47" seed="46"
+CATEGORY F0894 CPU
+JOB FINAL condor/peak_matrix_raw_finalize.sub
+PARENT F0000 F0001 F0002 F0003 F0004 F0005 F0006 F0007 F0008 F0009 F0010 F0011 F0012 F0013 F0014 F0015 F0016 F0017 F0018 F0019 F0020 F0021 F0022 F0023 F0024 F0025 F0026 F0027 F0028 F0029 F0030 F0031 F0032 F0033 F0034 F0035 F0036 F0037 F0038 F0039 F0040 F0041 F0042 F0043 F0044 F0045 F0046 F0047 F0048 F0049 F0050 F0051 F0052 F0053 F0054 F0055 F0056 F0057 F0058 F0059 F0060 F0061 F0062 F0063 F0064 F0065 F0066 F0067 F0068 F0069 F0070 F0071 F0072 F0073 F0074 F0075 F0076 F0077 F0078 F0079 F0080 F0081 F0082 F0083 F0084 F0085 F0086 F0087 F0088 F0089 F0090 F0091 F0092 F0093 F0094 F0095 F0096 F0097 F0098 F0099 F0100 F0101 F0102 F0103 F0104 F0105 F0106 F0107 F0108 F0109 F0110 F0111 F0112 F0113 F0114 F0115 F0116 F0117 F0118 F0119 F0120 F0121 F0122 F0123 F0124 F0125 F0126 F0127 F0128 F0129 F0130 F0131 F0132 F0133 F0134 F0135 F0136 F0137 F0138 F0139 F0140 F0141 F0142 F0143 F0144 F0145 F0146 F0147 F0148 F0149 F0150 F0151 F0152 F0153 F0154 F0155 F0156 F0157 F0158 F0159 F0160 F0161 F0162 F0163 F0164 F0165 F0166 F0167 F0168 F0169 F0170 F0171 F0172 F0173 F0174 F0175 F0176 F0177 F0178 F0179 F0180 F0181 F0182 F0183 F0184 F0185 F0186 F0187 F0188 F0189 F0190 F0191 F0192 F0193 F0194 F0195 F0196 F0197 F0198 F0199 F0200 F0201 F0202 F0203 F0204 F0205 F0206 F0207 F0208 F0209 F0210 F0211 F0212 F0213 F0214 F0215 F0216 F0217 F0218 F0219 F0220 F0221 F0222 F0223 F0224 F0225 F0226 F0227 F0228 F0229 F0230 F0231 F0232 F0233 F0234 F0235 F0236 F0237 F0238 F0239 F0240 F0241 F0242 F0243 F0244 F0245 F0246 F0247 F0248 F0249 F0250 F0251 F0252 F0253 F0254 F0255 F0256 F0257 F0258 F0259 F0260 F0261 F0262 F0263 F0264 F0265 F0266 F0267 F0268 F0269 F0270 F0271 F0272 F0273 F0274 F0275 F0276 F0277 F0278 F0279 F0280 F0281 F0282 F0283 F0284 F0285 F0286 F0287 F0288 F0289 F0290 F0291 F0292 F0293 F0294 F0295 F0296 F0297 F0298 F0299 F0300 F0301 F0302 F0303 F0304 F0305 F0306 F0307 F0308 F0309 F0310 F0311 F0312 F0313 F0314 F0315 F0316 F0317 F0318 F0319 F0320 F0321 F0322 F0323 F0324 F0325 F0326 F0327 F0328 F0329 F0330 F0331 F0332 F0333 F0334 F0335 F0336 F0337 F0338 F0339 F0340 F0341 F0342 F0343 F0344 F0345 F0346 F0347 F0348 F0349 F0350 F0351 F0352 F0353 F0354 F0355 F0356 F0357 F0358 F0359 F0360 F0361 F0362 F0363 F0364 F0365 F0366 F0367 F0368 F0369 F0370 F0371 F0372 F0373 F0374 F0375 F0376 F0377 F0378 F0379 F0380 F0381 F0382 F0383 F0384 F0385 F0386 F0387 F0388 F0389 F0390 F0391 F0392 F0393 F0394 F0395 F0396 F0397 F0398 F0399 F0400 F0401 F0402 F0403 F0404 F0405 F0406 F0407 F0408 F0409 F0410 F0411 F0412 F0413 F0414 F0415 F0416 F0417 F0418 F0419 F0420 F0421 F0422 F0423 F0424 F0425 F0426 F0427 F0428 F0429 F0430 F0431 F0432 F0433 F0434 F0435 F0436 F0437 F0438 F0439 F0440 F0441 F0442 F0443 F0444 F0445 F0446 F0447 F0448 F0449 F0450 F0451 F0452 F0453 F0454 F0455 F0456 F0457 F0458 F0459 F0460 F0461 F0462 F0463 F0464 F0465 F0466 F0467 F0468 F0469 F0470 F0471 F0472 F0473 F0474 F0475 F0476 F0477 F0478 F0479 F0480 F0481 F0482 F0483 F0484 F0485 F0486 F0487 F0488 F0489 F0490 F0491 F0492 F0493 F0494 F0495 F0496 F0497 F0498 F0499 F0500 F0501 F0502 F0503 F0504 F0505 F0506 F0507 F0508 F0509 F0510 F0511 F0512 F0513 F0514 F0515 F0516 F0517 F0518 F0519 F0520 F0521 F0522 F0523 F0524 F0525 F0526 F0527 F0528 F0529 F0530 F0531 F0532 F0533 F0534 F0535 F0536 F0537 F0538 F0539 F0540 F0541 F0542 F0543 F0544 F0545 F0546 F0547 F0548 F0549 F0550 F0551 F0552 F0553 F0554 F0555 F0556 F0557 F0558 F0559 F0560 F0561 F0562 F0563 F0564 F0565 F0566 F0567 F0568 F0569 F0570 F0571 F0572 F0573 F0574 F0575 F0576 F0577 F0578 F0579 F0580 F0581 F0582 F0583 F0584 F0585 F0586 F0587 F0588 F0589 F0590 F0591 F0592 F0593 F0594 F0595 F0596 F0597 F0598 F0599 F0600 F0601 F0602 F0603 F0604 F0605 F0606 F0607 F0608 F0609 F0610 F0611 F0612 F0613 F0614 F0615 F0616 F0617 F0618 F0619 F0620 F0621 F0622 F0623 F0624 F0625 F0626 F0627 F0628 F0629 F0630 F0631 F0632 F0633 F0634 F0635 F0636 F0637 F0638 F0639 F0640 F0641 F0642 F0643 F0644 F0645 F0646 F0647 F0648 F0649 F0650 F0651 F0652 F0653 F0654 F0655 F0656 F0657 F0658 F0659 F0660 F0661 F0662 F0663 F0664 F0665 F0666 F0667 F0668 F0669 F0670 F0671 F0672 F0673 F0674 F0675 F0676 F0677 F0678 F0679 F0680 F0681 F0682 F0683 F0684 F0685 F0686 F0687 F0688 F0689 F0690 F0691 F0692 F0693 F0694 F0695 F0696 F0697 F0698 F0699 F0700 F0701 F0702 F0703 F0704 F0705 F0706 F0707 F0708 F0709 F0710 F0711 F0712 F0713 F0714 F0715 F0716 F0717 F0718 F0719 F0720 F0721 F0722 F0723 F0724 F0725 F0726 F0727 F0728 F0729 F0730 F0731 F0732 F0733 F0734 F0735 F0736 F0737 F0738 F0739 F0740 F0741 F0742 F0743 F0744 F0745 F0746 F0747 F0748 F0749 F0750 F0751 F0752 F0753 F0754 F0755 F0756 F0757 F0758 F0759 F0760 F0761 F0762 F0763 F0764 F0765 F0766 F0767 F0768 F0769 F0770 F0771 F0772 F0773 F0774 F0775 F0776 F0777 F0778 F0779 F0780 F0781 F0782 F0783 F0784 F0785 F0786 F0787 F0788 F0789 F0790 F0791 F0792 F0793 F0794 F0795 F0796 F0797 F0798 F0799 F0800 F0801 F0802 F0803 F0804 F0805 F0806 F0807 F0808 F0809 F0810 F0811 F0812 F0813 F0814 F0815 F0816 F0817 F0818 F0819 F0820 F0821 F0822 F0823 F0824 F0825 F0826 F0827 F0828 F0829 F0830 F0831 F0832 F0833 F0834 F0835 F0836 F0837 F0838 F0839 F0840 F0841 F0842 F0843 F0844 F0845 F0846 F0847 F0848 F0849 F0850 F0851 F0852 F0853 F0854 F0855 F0856 F0857 F0858 F0859 F0860 F0861 F0862 F0863 F0864 F0865 F0866 F0867 F0868 F0869 F0870 F0871 F0872 F0873 F0874 F0875 F0876 F0877 F0878 F0879 F0880 F0881 F0882 F0883 F0884 F0885 F0886 F0887 F0888 F0889 F0890 F0891 F0892 F0893 F0894 CHILD FINAL
+MAXJOBS CPU 40
