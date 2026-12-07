@@ -1,0 +1,32 @@
+JOB FIT00 condor/peak_log_raw_brightness.sub
+VARS FIT00 task="tier1__row04" seed="42"
+JOB FIT01 condor/peak_log_raw_brightness.sub
+VARS FIT01 task="tier1__row04" seed="43"
+JOB FIT02 condor/peak_log_raw_brightness.sub
+VARS FIT02 task="tier1__row04" seed="44"
+JOB FIT03 condor/peak_log_raw_brightness.sub
+VARS FIT03 task="tier1__row05" seed="42"
+JOB FIT04 condor/peak_log_raw_brightness.sub
+VARS FIT04 task="tier1__row05" seed="43"
+JOB FIT05 condor/peak_log_raw_brightness.sub
+VARS FIT05 task="tier1__row05" seed="44"
+JOB FIT06 condor/peak_log_raw_brightness.sub
+VARS FIT06 task="tier1__row06" seed="42"
+JOB FIT07 condor/peak_log_raw_brightness.sub
+VARS FIT07 task="tier1__row06" seed="43"
+JOB FIT08 condor/peak_log_raw_brightness.sub
+VARS FIT08 task="tier1__row06" seed="44"
+JOB FIT09 condor/peak_log_raw_brightness.sub
+VARS FIT09 task="tier1__row07" seed="42"
+JOB FIT10 condor/peak_log_raw_brightness.sub
+VARS FIT10 task="tier1__row07" seed="43"
+JOB FIT11 condor/peak_log_raw_brightness.sub
+VARS FIT11 task="tier1__row07" seed="44"
+JOB FIT12 condor/peak_log_raw_brightness.sub
+VARS FIT12 task="tier1__row08" seed="42"
+JOB FIT13 condor/peak_log_raw_brightness.sub
+VARS FIT13 task="tier1__row08" seed="43"
+JOB FIT14 condor/peak_log_raw_brightness.sub
+VARS FIT14 task="tier1__row08" seed="44"
+JOB FINAL condor/peak_log_raw_brightness_finalize.sub
+PARENT FIT00 FIT01 FIT02 FIT03 FIT04 FIT05 FIT06 FIT07 FIT08 FIT09 FIT10 FIT11 FIT12 FIT13 FIT14 CHILD FINAL

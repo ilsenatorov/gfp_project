@@ -1,3 +1,5 @@
+> **Superseded: incorrect target transformation for the intended comparison.** This run used brightness directly. A matched rerun using **log10(brightness)** is being prepared; see [corrected report](../peak_log_raw_brightness_seed42_44/REPORT.md). Do not use the conclusions below for the log-scale comparison.
+
 # Does fluorescence scaling affect transfer?
 
 Status: complete — 15/15 MLP fits, seeds 42–44.
