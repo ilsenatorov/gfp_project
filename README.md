@@ -6,6 +6,8 @@ live in the linked reports.
 
 ## Latest results and data statistics
 
+- **[Does fluorescence scaling explain WT transfer?](results/peak_rank_normalized_seed42_44/REPORT.md)** — matched rank-normalized MLP targets, 2,508 training sequences, three seeds.
+
 - **[Calibrated black-dot panel](results/additional_proteins_audit/REPORT.md):** 264 designed variants and audit results.
 
 - **[Classification + regression report](results/classification_regression_overview/REPORT.md)**

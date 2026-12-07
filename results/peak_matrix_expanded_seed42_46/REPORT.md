@@ -1,5 +1,7 @@
 # RQ1 expanded: ten test groups and Minis combinations
 
+[Follow-up: rank-normalized targets versus matched fluorescence baselines](../peak_rank_normalized_seed42_44/REPORT.md) — single sources, smallest budget, seeds 42–44.
+
 **[Completed 13-column matrices: all landscapes and black dots from cgre, amac and pplu](black_dot_all_species/REPORT.md)** — includes separate species and pooled black-dot scores using the same fitted models.
 
 Status: complete.

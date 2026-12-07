@@ -17,6 +17,8 @@ for training or acquisition.
 
 ### Results navigation
 
+- **[RQ1: rank-normalized training targets](../results/peak_rank_normalized_seed42_44/REPORT.md):** matched single-source MLP comparison against existing fluorescence targets; smallest budget, seeds 42–44.
+
 - **[Audit of the calibrated black-dot panel](../results/additional_proteins_audit/REPORT.md):** 264 designed amac/cgre/pplu variants, their WT-distance composition and scale checks; use `predictions.csv:rescaled` as experimental fitness.
 
 - **[Complete classification + regression evidence report](../results/classification_regression_overview/REPORT.md):** unified rationale, architectures, matched results, failure frequencies and final decision across floor hurdles, broader GMM gates and separate KDE-valley experts.

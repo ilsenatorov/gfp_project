@@ -5,6 +5,7 @@
 ## Folder layout
 
 - `raw/aa/`: original supplied/published AA tables and protein references.
+- [raw/aa/unscaled/](raw/aa/unscaled/README.md): five peak/Minis tables containing both unscaled `brightness` and calibrated `2018_gates`; filter manually added WT controls before analysis.
 - `raw/nt/`: original supplied nucleotide tables.
 - `processed/aa/`: cleaned, calibrated AA datasets and the historical model-ready cache.
 - `processed/nt/`: reserved for derived nucleotide tables; currently empty of datasets.

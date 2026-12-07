@@ -1,5 +1,7 @@
 # Equal-budget MLP landscape matrices
 
+[Fluorescence-scale ablation: rank-normalized single-source MLP](../peak_rank_normalized_seed42_44/REPORT.md) — 2,508 train, three matched seeds.
+
 **[Completed expanded matrices: 13 test columns, including all-species black dots](../peak_matrix_expanded_seed42_46/black_dot_all_species/REPORT.md)** — 179 training settings, five seeds each, with Spearman, Pearson and R² figures and tables.
 
 **[Expanded RQ1 design and ten-column matrices](../peak_matrix_expanded_seed42_46/REPORT.md)** — complete. Includes Minis combinations and mixtures without WT. The original matrices remain below.

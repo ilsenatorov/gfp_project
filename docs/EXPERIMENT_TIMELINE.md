@@ -6,6 +6,11 @@ use the [experiment catalog](EXPERIMENT_CATALOG.md).
 
 ## Latest activity
 
+### 7 December 2026 — RQ1 fluorescence-scale ablation
+
+- [Rank-normalized versus fluorescence-target MLP](../results/peak_rank_normalized_seed42_44/REPORT.md): nine single-source rows, 2,508 train / 836 validation, seeds 42–44; identical frozen tests and reused matched baselines.
+- [New raw AA tables](../data/raw/aa/unscaled/README.md): unscaled `brightness`, calibrated `2018_gates`, and explicit WT-control filtering.
+
 ### 27 November 2026 — completed benchmarks and data-statistics figures published
 
 - [Training-size saturation: species and artificial peaks](TRAINING_SIZE_SATURATION.md): both complete, 280 within-species fits + 220 peak-to-natural-cgreGFP fits, two models, five seeds.

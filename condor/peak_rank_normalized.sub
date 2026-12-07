@@ -1,0 +1,13 @@
+universe = vanilla
+initialdir = /nethome/akolchina/gfp_project
+executable = /nethome/akolchina/miniconda3/envs/combi/bin/python
+arguments = -m scripts.peak_rank_normalized run --task $(task) --seed $(seed)
+should_transfer_files = NO
+request_cpus = 1
+request_memory = 8GB
+request_gpus = 0
+environment = "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1"
+output = /data/users/akolchina/gfp_project/peak_rank_normalized_seed42_44/condor/$(task)_$(seed).out
+error = /data/users/akolchina/gfp_project/peak_rank_normalized_seed42_44/condor/$(task)_$(seed).err
+log = /data/users/akolchina/gfp_project/peak_rank_normalized_seed42_44/condor/jobs.log
+queue
