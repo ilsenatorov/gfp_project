@@ -4,9 +4,9 @@ Status: complete — 15/15 MLP fits, seeds 42–44.
 
 ## Design
 
-2,508 training and 836 validation sequences per source. Same frozen splits and MLP settings as the baseline. Training/validation use the uploaded **unscaled `brightness` directly (no logarithm or rank normalization)**. Test labels stay unchanged; Spearman evaluates ranking, so it does not require matching numerical units. Manually added WT controls are excluded.
+2,508 training and 836 validation sequences per source. Same frozen splits and MLP settings as the baseline. For artificial peaks and Minis, training/validation use the uploaded **unscaled `brightness` directly (no logarithm or rank normalization)**. Test labels stay unchanged; Spearman evaluates ranking, so it does not require matching numerical units. Manually added WT controls are excluded.
 
-Only the four artificial peaks and pooled Minis have raw fits. **cgre WT is an unchanged baseline reference, not a raw-WT rerun.** This limits claims about scaling as the cause of the WT advantage.
+**cgre WT is already on its original (raw) scale, as confirmed by the data owner.** Its matched existing fits are reused. The four artificial peaks and pooled Minis were refitted using unscaled brightness. Rows and columns both contain cgre WT, four peaks and pooled Minis (6×6). The cgre WT difference is zero because its training labels are unchanged. Existing WT targets retain their original numerical representation; no additional transform is applied.
 
 ![Raw Spearman](raw_spearman.png)
 
@@ -25,9 +25,9 @@ Target peak itself and Minis are excluded when selecting the best other artifici
 
 ## Interpretation
 
-**Target scaling affects predictive ranking under this training protocol. Raw labels improve average transfer, but WT remains ahead on cgre132 and cgre4111. The raw cgre132-to-cgre9708 advantage over WT is only about 0.005 and is not decisive evidence.**
+**Target scaling affects predictive ranking under this training protocol. Raw labels improve average transfer, but do not remove the WT advantage consistently: WT remains ahead on cgre132 and cgre4111. The raw cgre132-to-cgre9708 advantage over WT is only about 0.005 and should not be treated as decisive.**
 
-Across 21 off-diagonal source/test comparisons (including Minis), mean raw-minus-baseline Spearman is +0.052; range -0.069 to +0.175.
+Across 25 off-diagonal source/test comparisons (including Minis), mean raw-minus-baseline Spearman is +0.055; range -0.069 to +0.175.
 
 WT beats the best other artificial source on 3/4 peaks with baseline labels and 2/4 with raw training labels. This is a fixed-training-protocol sensitivity experiment: changing target scale also changes MSE gradients and optimization. Three seeds do not establish a general causal explanation or statistical significance.
 
