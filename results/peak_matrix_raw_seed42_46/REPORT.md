@@ -2,7 +2,7 @@
 
 Status: complete.
 
-log10(brightness) for peaks and Minis in train, validation and test; other labels unchanged; identical record IDs and manifests.
+log10(brightness) for peaks and Minis in train, validation and test; other labels unchanged; original record IDs and manifests retained; added rows use new frozen manifests.
 
 Original report: [scaled RQ1](../peak_matrix_expanded_seed42_46/REPORT.md).
 
@@ -11,12 +11,12 @@ MLP, seeds 42–46. No new architecture or hyperparameter search. Existing sourc
 | Matrix | Train per row | Validation per row | Rows |
 |---|---:|---:|---:|
 | 1 | 2,508 | 836 | 68 |
-| 2 | 5,068 | 1,689 | 63 |
-| 3 | 7,899 | 2,634 | 48 |
+| 2 | 5,068* | 1,689* | 65 |
+| 3 | 7,899 | 2,634 | 56 |
 
 ## Source combinations
 
-- All combinations of WT, four artificial peaks and pooled Minis; matrices 1/2/3 start with singles/pairs/triples.
+- All combinations of WT, four artificial peaks and pooled Minis; the original matrices 1/2/3 start with singles/pairs/triples. Matrix 2 now also includes cgre1338 and cgre4111 singles; matrix 3 includes all eight feasible pairs.
 - Minis are one allocation group, with random records sampled from the pooled 11 Minis. Counts per individual Mini are saved.
 - Both WT + four peaks + Minis and four peaks + Minis occur among the combinations; each also has a version adding cgre black dots.
 - cgreGFP, avGFP, amacGFP and ppluGFP single-species controls appear first in every matrix.
@@ -50,6 +50,27 @@ Cross-species encoding uses the existing reference alignment projected onto 235 
 [Previous five-column matrices](../peak_combination_matrix_seed42_46/REPORT.md)
 
 
+## Slurm extension: additional singles and feasible pairs
+
+50 additional MLP fits completed through Slurm (10 rows × seeds 42–46). The 895 original task/seed evaluations are retained, giving 945 total. Architecture, hyperparameters, raw-log labels, and all ten held-out tests are unchanged.
+
+Matrix 2 adds **cgre1338** at 5,068 train / 1,689 validation and **cgre4111*** at **4,928 train / 1,643 validation**, its full available frozen splits. The starred cgre4111 row is an explicitly approved unequal-budget exception and is labeled in every matrix 2 figure. No test records are borrowed and no records are duplicated to fill a budget.
+
+Matrix 3 adds the following pairs, each meeting **7,899 train / 2,634 validation** independently:
+
+- cgreGFP + cgre132
+- cgreGFP + cgre1338
+- cgreGFP + cgre4111
+- cgreGFP + cgre9708
+- cgreGFP + Minis
+- cgre132 + cgre1338
+- cgre1338 + cgre4111
+- cgre1338 + Minis
+
+All 15 pairs of the six original source groups were checked; seven fail at least one budget and are excluded. Minis remain one pooled allocation group. Sampling retains capped equal allocation with shortage redistribution.
+
+[Extension protocol](extension_protocol.json) · [Pair eligibility and capacities](extension_eligibility.csv) · [Extension counts](extension_sample_counts.csv) · [Extension split audit](extension_split_audit.csv) · [Training QC](extension_training_qc.csv) · [Slurm provenance](extension_slurm.json)
+
 ## Matrices
 
 ### Matrix 1
@@ -72,7 +93,7 @@ Cross-species encoding uses the existing reference alignment projected onto 235 
 
 ## Raw minus scaled: rows containing peaks or Minis
 
-Test IDs are identical. Peak/Minis test labels also change; Pearson and R² differences therefore combine training and evaluation-scale effects. No claim of statistical significance is made from the heatmaps.
+These differences cover only the original matched raw/scaled rows; the added rows have no scaled counterpart and are excluded. Test IDs are identical. Peak/Minis test labels also change; Pearson and R² differences therefore combine training and evaluation-scale effects. No claim of statistical significance is made from the heatmaps.
 
 ### Matrix 1: differences
 

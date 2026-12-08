@@ -6,6 +6,7 @@ live in the linked reports.
 
 ## Latest results and data statistics
 
+- **[RQ1 matrices on log10 raw brightness](results/peak_matrix_raw_seed42_46/REPORT.md)** — five seeds; matrix 2 includes cgre1338 and cgre4111 (marked available-size exception), and matrix 3 includes eight feasible pairs. Slurm extension: 50 additional fits.
 - **[Does fluorescence scaling explain WT transfer?](results/peak_rank_normalized_seed42_44/REPORT.md)** — matched rank-normalized MLP targets, 2,508 training sequences, three seeds.
 - **[Raw brightness versus scaled fluorescence](results/peak_raw_brightness_seed42_44/REPORT.md)** — completed matched MLP comparison; three seeds, Spearman heatmaps and paired differences.
 

@@ -1,0 +1,512 @@
+{
+  "tasks": {
+    "tier2__added__cgre1338": {
+      "kind": "combination",
+      "sources": [
+        "cgre1338"
+      ],
+      "source_groups": [
+        "cgre1338"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 5068,
+      "n_validation": 1689,
+      "tier": 2,
+      "label": "cgre1338",
+      "budget_exception": false
+    },
+    "tier2__added__cgre4111": {
+      "kind": "combination",
+      "sources": [
+        "cgre4111"
+      ],
+      "source_groups": [
+        "cgre4111"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 4928,
+      "n_validation": 1643,
+      "tier": 2,
+      "label": "cgre4111 [n=4,928; val=1,643]*",
+      "budget_exception": true
+    },
+    "tier3__added__cgreGFP__cgre132": {
+      "kind": "combination",
+      "sources": [
+        "cgreGFP",
+        "cgre132"
+      ],
+      "source_groups": [
+        "cgreGFP",
+        "cgre132"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgreGFP + cgre132",
+      "budget_exception": false
+    },
+    "tier3__added__cgreGFP__cgre1338": {
+      "kind": "combination",
+      "sources": [
+        "cgreGFP",
+        "cgre1338"
+      ],
+      "source_groups": [
+        "cgreGFP",
+        "cgre1338"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgreGFP + cgre1338",
+      "budget_exception": false
+    },
+    "tier3__added__cgreGFP__cgre4111": {
+      "kind": "combination",
+      "sources": [
+        "cgreGFP",
+        "cgre4111"
+      ],
+      "source_groups": [
+        "cgreGFP",
+        "cgre4111"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgreGFP + cgre4111",
+      "budget_exception": false
+    },
+    "tier3__added__cgreGFP__cgre9708": {
+      "kind": "combination",
+      "sources": [
+        "cgreGFP",
+        "cgre9708"
+      ],
+      "source_groups": [
+        "cgreGFP",
+        "cgre9708"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgreGFP + cgre9708",
+      "budget_exception": false
+    },
+    "tier3__added__cgreGFP__Minis": {
+      "kind": "combination",
+      "sources": [
+        "cgreGFP",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "source_groups": [
+        "cgreGFP",
+        "Minis"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgreGFP + Minis",
+      "budget_exception": false
+    },
+    "tier3__added__cgre132__cgre1338": {
+      "kind": "combination",
+      "sources": [
+        "cgre132",
+        "cgre1338"
+      ],
+      "source_groups": [
+        "cgre132",
+        "cgre1338"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgre132 + cgre1338",
+      "budget_exception": false
+    },
+    "tier3__added__cgre1338__cgre4111": {
+      "kind": "combination",
+      "sources": [
+        "cgre1338",
+        "cgre4111"
+      ],
+      "source_groups": [
+        "cgre1338",
+        "cgre4111"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgre1338 + cgre4111",
+      "budget_exception": false
+    },
+    "tier3__added__cgre1338__Minis": {
+      "kind": "combination",
+      "sources": [
+        "cgre1338",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "source_groups": [
+        "cgre1338",
+        "Minis"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985",
+        "cgre_black_dots",
+        "amacGFP",
+        "avGFP",
+        "ppluGFP"
+      ],
+      "n_train": 7899,
+      "n_validation": 2634,
+      "tier": 3,
+      "label": "cgre1338 + Minis",
+      "budget_exception": false
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "models": [
+    "mlp_small"
+  ],
+  "tiers": {
+    "1": {
+      "n_train": 2508,
+      "n_validation": 836,
+      "n_rows": 68
+    },
+    "2": {
+      "n_train": 5068,
+      "n_validation": 1689,
+      "n_rows": 63
+    },
+    "3": {
+      "n_train": 7899,
+      "n_validation": 2634,
+      "n_rows": 48
+    }
+  },
+  "mlp_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "cnn_settings": {
+    "epochs": 120,
+    "min_epochs": 60,
+    "patience": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "manifests": {
+    "subsets/tier2__added__cgre1338/42.csv": "849d4316ee45db2a040f02963f6079d7940d43cbde7357694842626344391817",
+    "subsets/tier2__added__cgre1338/43.csv": "16a6bfc10cf13d05ba5dd7a93cb08fc59416606f47a7dcd48a63d00032c20b3d",
+    "subsets/tier2__added__cgre1338/44.csv": "857068cebcb703a9faa5fc4019d3586ee94d98f01119cb93ac102bbef11fc470",
+    "subsets/tier2__added__cgre1338/45.csv": "566dc69f932bf384d45a12f2901c18e8677f4c202557e9d20c5b23bdf8bedc27",
+    "subsets/tier2__added__cgre1338/46.csv": "541680d7d3abc0d76e11969ae2fe2844693d30b2594c34894d35fd65511d1b38",
+    "subsets/tier2__added__cgre4111/42.csv": "066ef1e96343770bbe8f64a439f292ed3bd392d9eeed8e25a483f276a56de2a7",
+    "subsets/tier2__added__cgre4111/43.csv": "2d03fe4b9213612361bf71a6c22252e23069262eae934a3e921753fbc66e139c",
+    "subsets/tier2__added__cgre4111/44.csv": "b81ba879dc2a99e1dc01ce9fe9c2d349263056d063b944f4765c167131d59f0b",
+    "subsets/tier2__added__cgre4111/45.csv": "5b4655627ec9a074fd020b70cdf9eb7597d3f96d477b9d95844acf81e677a9b0",
+    "subsets/tier2__added__cgre4111/46.csv": "6eaaa50b916e5250449691509f1cef95ec16165cd80f128f9fccbb19815c7b66",
+    "subsets/tier3__added__cgreGFP__cgre132/42.csv": "9ae9b0506becd5df2a1fd4eb3f807e42a5406f0e49a977cc23f55397ca3fa0b8",
+    "subsets/tier3__added__cgreGFP__cgre132/43.csv": "b896b68b50976846ec1b84336a60b4c2395705c01fa705bde8757e6f8050915a",
+    "subsets/tier3__added__cgreGFP__cgre132/44.csv": "8165db80f881557f4f48fa7853f723f8ea24deea76f83e8e44a3317eda4c63c7",
+    "subsets/tier3__added__cgreGFP__cgre132/45.csv": "476b3d536d3651095de2d774989e1bf3cd7ab3b679f5196f7b22620afde35f2f",
+    "subsets/tier3__added__cgreGFP__cgre132/46.csv": "bae1843bc35639a80a29e02e6b438529cf23e9cd2d7a2f74b679c3d989d80253",
+    "subsets/tier3__added__cgreGFP__cgre1338/42.csv": "867d8075fc023954332043d8d4eb3e97bef23636dcf5925c0e323e8551aecc0a",
+    "subsets/tier3__added__cgreGFP__cgre1338/43.csv": "64e533c98c24ecc048d76ae29a8cb8d020e610cf73b5e5fc76f7b81e9d6bd1b8",
+    "subsets/tier3__added__cgreGFP__cgre1338/44.csv": "bfbbd6b6089a5df3e055224ae762758f5044f176e242ec07ab6c8c0351f168ad",
+    "subsets/tier3__added__cgreGFP__cgre1338/45.csv": "6fa04f59729e395466c306b1231ab4e0f9c4c599fa2535dfd0507087ba599f4d",
+    "subsets/tier3__added__cgreGFP__cgre1338/46.csv": "c6d4b2aaae54a3629a747891dd5fb4f161799ca2052b9a2736d7c9b6626aa305",
+    "subsets/tier3__added__cgreGFP__cgre4111/42.csv": "d32fc0ece7161941ec281f8d5549fee25dbbed0a19cd803a20ce5aed81abbd71",
+    "subsets/tier3__added__cgreGFP__cgre4111/43.csv": "98dee26c37a71eed52ca541e66fb5b1923f9553cab07b4232f2faf5c0ecc2183",
+    "subsets/tier3__added__cgreGFP__cgre4111/44.csv": "5b729bb9e0f118b53e79bca4c452b8523c126f1d4228c6eb7e3c22709310e108",
+    "subsets/tier3__added__cgreGFP__cgre4111/45.csv": "983d28d3dde109809b9d7e7b007aaddf240c9dcd90fce1b53d5cc28a88b11fb2",
+    "subsets/tier3__added__cgreGFP__cgre4111/46.csv": "0dd5de08efe73861ddf5b567ea9d48b588d9bf6b56fc9bccd59728dbecf9f4cd",
+    "subsets/tier3__added__cgreGFP__cgre9708/42.csv": "d5a2275e76b3c6fc1dd5927b8babc837735853900fa911934ed7766b68f8d51f",
+    "subsets/tier3__added__cgreGFP__cgre9708/43.csv": "58c7e19d2b9e9308d5230d10cadf432d4a965eee1cbd3121412f5942755a7a92",
+    "subsets/tier3__added__cgreGFP__cgre9708/44.csv": "f8bed317d36b0b0024a8efed6aff7e4b455839c8cad787b11cf92fe5531d8248",
+    "subsets/tier3__added__cgreGFP__cgre9708/45.csv": "1279b68602718fce08866ca6b943a36e752b62c761338d76f7e1110bdbcc293f",
+    "subsets/tier3__added__cgreGFP__cgre9708/46.csv": "be897d3cc9f088398abd469ecd8c1314a74b43164eba4ecbcf6d79d9a78f635b",
+    "subsets/tier3__added__cgreGFP__Minis/42.csv": "6cd972279717ecc88058c7672bffe4d04dac8ef6309e573c743a860e8e806c17",
+    "subsets/tier3__added__cgreGFP__Minis/43.csv": "48aca09d8f61f609467b9c402261d2d828425ba327ae62d66cb281833f0b1809",
+    "subsets/tier3__added__cgreGFP__Minis/44.csv": "23b8d5b2a6bb02b8ae71c5a090aa21432cd7bd67cace96f70b3e7fc0bf178070",
+    "subsets/tier3__added__cgreGFP__Minis/45.csv": "651e46d44f0570ba4778fd623782057c3796d5fd43d7fdc1763a01d8a5c46ba7",
+    "subsets/tier3__added__cgreGFP__Minis/46.csv": "368f155fae287c63cff17f349cd24eae15efb04f9d496ddf32ec705264260791",
+    "subsets/tier3__added__cgre132__cgre1338/42.csv": "a6364826172790374949651bf0a89a3341ba64ea1f1294dfb8e1f62625d58590",
+    "subsets/tier3__added__cgre132__cgre1338/43.csv": "8aa7dc1dfb8df84d2e979c82a688c00c0210c63aae8287f64e79760e858be552",
+    "subsets/tier3__added__cgre132__cgre1338/44.csv": "9875c794bead9ced293c20baec3730d7459d797ed60ebab2fe543cfe91e09ea8",
+    "subsets/tier3__added__cgre132__cgre1338/45.csv": "db9998626b6a70cd7819641d6994d61cc4f2470461a210cfc8152fa7ece7b073",
+    "subsets/tier3__added__cgre132__cgre1338/46.csv": "34928a7c2c0eeb622bebe99866d4bc752ed62e07f5fdda60769b3fa39283bbac",
+    "subsets/tier3__added__cgre1338__cgre4111/42.csv": "6770fe4850aa221ef8bfbbe43f0aa1b4f3b780ffa7fc5d6bc2fb3c07df3d3af8",
+    "subsets/tier3__added__cgre1338__cgre4111/43.csv": "105e3af8f1ab60478c53ca0c97f325d78a935425765cc9eff5d30a0154d7f5ed",
+    "subsets/tier3__added__cgre1338__cgre4111/44.csv": "eab6c7e6471a7f698dafc63d57cf49f6de6434673cb1cc2ce3bae5bc110d4a16",
+    "subsets/tier3__added__cgre1338__cgre4111/45.csv": "fd5f420165fd9bc22318abdb59c5f6a3cefb07157be67343a2c38bb8cba191d1",
+    "subsets/tier3__added__cgre1338__cgre4111/46.csv": "3ba692ae80ed8caf84f22f9689bfd0faaadec5a8c8cdccd6e637836f62d90f5b",
+    "subsets/tier3__added__cgre1338__Minis/42.csv": "c7a84b6331937e44baefd9f64c0be95a4e3945c1bf5b0dcfda298eed3d384ec7",
+    "subsets/tier3__added__cgre1338__Minis/43.csv": "c062ce9f330ada18e79d87a513a2d0f81dc07d37a516ac3b8884c1ec89050813",
+    "subsets/tier3__added__cgre1338__Minis/44.csv": "7dc19fed9e0f7fda90d7703e435ef978ec8ac62c22f172572b608fe9649436eb",
+    "subsets/tier3__added__cgre1338__Minis/45.csv": "6ad3a1757f2be17969f5324a8aac25639a74df2fabba5a9968aa1e459903814a",
+    "subsets/tier3__added__cgre1338__Minis/46.csv": "15bac3ba89d4339dfbf3d2d27540b9f4f1a23bbba75dbc68ee053a1e4b88cf13"
+  },
+  "dataset_sha256": "761b7c777850b2be32db604f8f4f8c1a5b2e1d2f25ebbcd4f0e1103c56b3c754",
+  "tests_sha256": "d068ab3394ab2b1bb36ef6ddfef2172821355cbcc4bc6a605366bc906e9b287c",
+  "alignment_sha256": "0c68b47b4f5b9247d8cc0218662217fbcb2c511a29f561ccb0197ffbab2f73e0",
+  "source_hashes": {
+    "scripts/peak_minis_transfer_selected_aa.py": "d5b9222bec510af2414da7ab23536aff46a345ff6aab093a53080f8e6b0f3525",
+    "scripts/peak_minis_transfer.py": "258f3853fa9d189be4faef85829251d3688eeea538e3fbfd4df8a5f338b547e2",
+    "scripts/peak_minis_transfer_cpu_models.py": "aea2956575dbd6ddefa1c4763cd37d00f8ba416e1a5a0a446ef2a4be7b56e352",
+    "scripts/peak_selection_training.py": "157d5bd05e1f56dbed78cc15ec0314125ae4eb1288b94c65141c623f9b91456d",
+    "scripts/train_aubin.py": "f0bceb13df70d1bb6e5c075bc38039a552dc15f8d5ad2abbba9364f203b9c6c5",
+    "scripts/transfer_benchmark/models.py": "3b56f505baa4b675ad365ec04d0c53eae7604a8e826fe682db3d0f808fb3512e",
+    "scripts/aubin_model.py": "0b7e22c90f8c54c85e70b92dd7f603499e54043c86e69b0e0ec93ac1b0c703a4",
+    "scripts/baseline_models.py": "daa1275494e0f726612f820864644a2e1fc69e53fa0578ed55b148023f2fdefe",
+    "scripts/regression_metrics.py": "01460f1e41cb8809ff44f08536832a3ac1cc94088f0365df8d3f41e29cf9893c",
+    "scripts/peak_matrix_expanded.py": "863de492758dc228327beac502f58e3b410e349f7614f2cc64791f0d6d24a4a0",
+    "scripts/peak_matrix_raw.py": "9763e6d47344cd570ff0b087499f51a57066cf1cfc0041ff0aedcbf4e9768067",
+    "scripts/peak_matrix_raw_extension.py": "cf1beed7aa11147703648521efb1da29e115b1533163a74719695625dd91f049"
+  },
+  "parent_protocol_sha256": "becf604e1f5ca7c92665bb0760a20b21fa7294d15c504c96bd796eff8b1be936",
+  "policy": "Frozen original splits and labels; sampling without replacement; capped equal allocation. Matrix 2 cgre4111 uses all 4,928 train / 1,643 validation records by explicit user approval. Matrix 3 pairs must meet both original budgets; no test records are borrowed."
+}

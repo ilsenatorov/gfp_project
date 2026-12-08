@@ -1,0 +1,18 @@
+tier,sources,train_available,validation_available,train_required,validation_required,included,reason
+2,cgre1338,5360,1787,5068,1689,True,meets both budgets
+2,cgre4111,4928,1643,5068,1689,True,user-approved available-size exception
+3,cgreGFP + cgre132,17269,5756,7899,2634,True,meets both budgets
+3,cgreGFP + cgre1338,20069,6690,7899,2634,True,meets both budgets
+3,cgreGFP + cgre4111,19637,6546,7899,2634,True,meets both budgets
+3,cgreGFP + cgre9708,17217,5739,7899,2634,True,meets both budgets
+3,cgreGFP + Minis,17540,5848,7899,2634,True,meets both budgets
+3,cgre132 + cgre1338,7920,2640,7899,2634,True,meets both budgets
+3,cgre132 + cgre4111,7488,2496,7899,2634,False,insufficient train and/or validation records
+3,cgre132 + cgre9708,5068,1689,7899,2634,False,insufficient train and/or validation records
+3,cgre132 + Minis,5391,1798,7899,2634,False,insufficient train and/or validation records
+3,cgre1338 + cgre4111,10288,3430,7899,2634,True,meets both budgets
+3,cgre1338 + cgre9708,7868,2623,7899,2634,False,insufficient train and/or validation records
+3,cgre1338 + Minis,8191,2732,7899,2634,True,meets both budgets
+3,cgre4111 + cgre9708,7436,2479,7899,2634,False,insufficient train and/or validation records
+3,cgre4111 + Minis,7759,2588,7899,2634,False,insufficient train and/or validation records
+3,cgre9708 + Minis,5339,1781,7899,2634,False,insufficient train and/or validation records
