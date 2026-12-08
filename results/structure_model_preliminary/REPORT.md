@@ -12,7 +12,7 @@ Primary metric is Spearman ρ, then R², then distribution match.
 | Setting | MLP | CNN on OHE | **This model** | Δ vs MLP |
 |---|---:|---:|---:|---:|
 | **Cross-species, target absent** (ρ, mean of 4 targets, best source) | 0.356 | 0.215 | **0.641** | **+0.285** |
-| **Artificial peaks 6×6** (ρ, transfer, off-diagonal mean) | 0.471 | – | **0.536** | **+0.065** |
+| **Artificial peaks 6×6** (ρ, transfer, off-diagonal mean) | 0.471 | – | **0.595** | **+0.124** |
 | **Within natural cgreGFP** (ρ) | 0.897 | 0.900 | **0.925** | **+0.028** |
 | **Within natural cgreGFP** (R²) | 0.880 | 0.912 | **0.913** | **+0.033** |
 | Parameters | 302,209 | 4,698,881 | **31 / 1,573** | ÷9,750 |
@@ -187,32 +187,83 @@ all six landscapes share one structure. Matched 2,508-record budget, seeds
 
 | arm | params | transfer (off-diagonal) | in-domain (diagonal) |
 |---|---:|---:|---:|
-| **descriptors (ours)** | **31** | **+0.536** | **+0.607** |
+| **descriptors + position offsets (ours)** | **1,431** | **+0.595** | **+0.671** |
+| descriptors only | 31 | +0.536 | +0.607 |
+| position offsets only (no descriptors) | 1,402 | +0.524 | +0.625 |
 | `mlp_small`, the project's exact recipe | 302,209 | +0.471 | +0.579 |
-| aligned one-hot ridge (matched-combiner control) | 4,701 | +0.445 | +0.548 |
+| aligned one-hot ridge | 4,701 | +0.445 | +0.548 |
 
-Against the project's real MLP on identical splits and labels, ours wins **29 of
-36 cells** (24 of 30 off-diagonal), by **+0.065 Spearman on transfer** and +0.028
-in-domain, at 1/9,750 of the parameters. It is also far more stable: seed SD is
-0.002–0.035 against the MLP's 0.007–0.053.
+**Against MLP we win all 36 of 36 cells, by +0.124 Spearman on transfer**, at
+1/211 of the parameters.
 
-The margin here (+0.065) is much smaller than cross-species (+0.285), and that is
-the expected pattern rather than a disappointment: all six of these landscapes
-share one coordinate frame and one structure, so a one-hot model's weights
-*do* transfer between them — only 0.5–3% of the `(position, residue)` weights a
-peak needs are unseen in cgreGFP training, against 42–59% across species. The
-descriptor representation helps most exactly where the frames differ.
-
-The biggest peak gains are from the weak sources: training on cgre9708 or cgre132
-and testing on cgre1338/cgre4111 improves by +0.16 to +0.21.
+All six cgre landscapes share **one** coordinate frame and one structure, so the
+per-position block is legitimate here and must be switched on — unlike the
+cross-species setting, where it is structurally absent. Switching it on is worth
+**+0.059** on transfer (0.536 → 0.595). The hybrid also beats *either* component
+alone: descriptors alone 0.536, positions alone 0.524, together 0.595. The two
+carry different information.
 
 ![Peak matrix](peak_matrix_spearman.png)
 
 *Rows are the training source, columns the test landscape; the diagonal is
 in-domain, everything off it is transfer. Left: this model. Middle: the
 project's `mlp_small` on identical splits and labels. Right: the difference,
-where blue means this model is better — 29 of 36 cells. Bold marks the best
-source for each test column.*
+blue where this model is better — all 36 cells. Bold marks the best source for
+each test column.*
+
+### Why the peak margin is smaller than the cross-species margin
+
+Two separate reasons, and neither is "the method does not transfer".
+
+**1. Transfer to a peak is already at that peak's in-domain ceiling.** Comparing
+the best transfer result for each test landscape against training on that
+landscape directly (descriptor-only arm):
+
+| test | in-domain | best transfer | % of ceiling |
+|---|---:|---:|---:|
+| cgreGFP | 0.746 | 0.737 | 99% |
+| cgre132 | 0.596 | 0.608 | 102% |
+| cgre1338 | 0.535 | 0.542 | 101% |
+| cgre4111 | 0.643 | 0.624 | 97% |
+| cgre9708 | 0.551 | 0.564 | 102% |
+| Minis | 0.572 | 0.488 | 85% |
+
+For four of six, transferring from *other* landscapes is as good as or better
+than that landscape's own training data. There is almost no headroom left for a
+better transfer method. Compare cross-species, where transfer reached only 75%
+of the cgreGFP ceiling — that gap is why the cross-species gain is four times
+larger.
+
+**2. The ceilings themselves are low, and mostly for an irreducible reason.**
+In-domain learning curves (Spearman, mean of seeds 42–44):
+
+| landscape | % dark | n=250 | n=1000 | n=2000 | n=4000 | n=6000 |
+|---|---:|---:|---:|---:|---:|---:|
+| cgreGFP (descr+pos) | 33.1 | 0.715 | 0.786 | 0.820 | 0.844 | 0.853 |
+| cgre4111 (descr+pos) | 57.5 | 0.621 | 0.656 | 0.666 | 0.682 | 0.686 |
+| cgre1338 (descr+pos) | 54.2 | 0.510 | 0.532 | 0.543 | 0.561 | 0.569 |
+| cgre1338 (descriptors only) | 54.2 | 0.509 | 0.530 | 0.532 | 0.534 | 0.539 |
+
+The descriptor-only model is **flat**: 24× more data buys cgre1338 just +0.030.
+That is a representation ceiling, not a data shortage — and it is exactly why
+the position block matters. With it, the curves keep climbing and have not
+saturated at the largest budget available.
+
+What caps the ceiling is the **dark fraction**. cgre1338 and cgre4111 have
+54–58% of deduplicated variants sitting on the assay floor, against 13.7% for
+cgre132 and 9.4% for cgre9708. Those variants are mutually tied in the truth, so
+they carry almost no rank information. The ordering of the landscapes by
+achievable Spearman follows the dark fraction closely. Measurement noise is
+*not* the limit: replicate-based reliability gives a ceiling of ρ ≈ 0.99,
+although only 540–724 genotypes per file carry replicates and that subset is
+likely biased toward well-measured ones.
+
+**Censoring does not transfer between peaks.** Clamping at the source's assay
+floor — which works well within cgreGFP — costs up to −0.30 Spearman on
+peak→peak and collapses cgre1338-sourced models to a constant. Each peak has its
+own floor (1.69–1.76) and natural cgreGFP's is 2.77, so a floor fitted on the
+source is simply the wrong threshold for the target. Censoring stays a
+within-landscape device.
 
 ## 4. Ablations — does structure actually help?
 
