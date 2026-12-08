@@ -1,0 +1,365 @@
+{
+  "descriptor_names": [
+    "rel_sasa",
+    "n_contacts_8",
+    "n_contacts_10",
+    "dist_chromophore",
+    "dist_centroid",
+    "bfactor_z",
+    "ss_helix",
+    "ss_strand",
+    "ss_coil",
+    "is_chromophore",
+    "ddg",
+    "ddg_missing",
+    "blosum62",
+    "d_hydropathy",
+    "d_volume",
+    "d_charge",
+    "d_flexibility",
+    "mut_proline",
+    "mut_glycine",
+    "wt_glycine",
+    "d_aromatic"
+  ],
+  "groups": {
+    "structure": [
+      "rel_sasa",
+      "n_contacts_8",
+      "n_contacts_10",
+      "dist_chromophore",
+      "dist_centroid",
+      "bfactor_z",
+      "ss_helix",
+      "ss_strand",
+      "ss_coil",
+      "is_chromophore"
+    ],
+    "stability": [
+      "ddg",
+      "ddg_missing"
+    ],
+    "chemistry": [
+      "blosum62",
+      "d_hydropathy",
+      "d_volume",
+      "d_charge",
+      "d_flexibility",
+      "mut_proline",
+      "mut_glycine",
+      "wt_glycine",
+      "d_aromatic"
+    ]
+  },
+  "dimension": 21,
+  "global_scaling": {
+    "rel_sasa": [
+      0.23284316716480752,
+      0.22433140285384778
+    ],
+    "n_contacts_8": [
+      10.212860310421286,
+      3.1593192347482097
+    ],
+    "n_contacts_10": [
+      17.35920177383592,
+      5.45426648287017
+    ],
+    "dist_chromophore": [
+      16.9588751740649,
+      5.356471925181164
+    ],
+    "dist_centroid": [
+      16.21897873191702,
+      5.062251043511134
+    ],
+    "ddg": [
+      1.234134247619188,
+      1.2364523688273534
+    ],
+    "d_hydropathy": [
+      -0.09333644532617577,
+      4.28026038395918
+    ],
+    "d_volume": [
+      6.949025557241221,
+      58.18283488269523
+    ],
+    "d_charge": [
+      0.03215077605321508,
+      0.6938531493966759
+    ],
+    "d_flexibility": [
+      -0.016752246469833126,
+      0.11204343045965436
+    ],
+    "blosum62": [
+      -1.4222196288948536,
+      1.513135753633056
+    ]
+  },
+  "ddg_clip": [
+    -5.0,
+    30.0
+  ],
+  "ddg": {
+    "entries": 5041,
+    "empty_predictions": 45,
+    "quarantined": [
+      {
+        "gene": "amacGFP",
+        "native": "I65F",
+        "reason": "wild-type residue contradicts the reference"
+      },
+      {
+        "gene": "amacGFP",
+        "native": "I65L",
+        "reason": "wild-type residue contradicts the reference"
+      },
+      {
+        "gene": "amacGFP",
+        "native": "I65M",
+        "reason": "wild-type residue contradicts the reference"
+      },
+      {
+        "gene": "amacGFP",
+        "native": "I65N",
+        "reason": "wild-type residue contradicts the reference"
+      },
+      {
+        "gene": "amacGFP",
+        "native": "I65S",
+        "reason": "wild-type residue contradicts the reference"
+      },
+      {
+        "gene": "amacGFP",
+        "native": "I65T",
+        "reason": "wild-type residue contradicts the reference"
+      },
+      {
+        "gene": "amacGFP",
+        "native": "I65V",
+        "reason": "wild-type residue contradicts the reference"
+      }
+    ]
+  },
+  "structures": {
+    "cgreGFP": {
+      "gene": "cgreGFP",
+      "source": "cgreGFP__2hpw.pdb",
+      "length": 235,
+      "covered": 231,
+      "missing_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "chromophore_indices": [
+        67,
+        68,
+        69
+      ],
+      "expected_substitutions": [],
+      "raw_bfactor_median": 11.76,
+      "rel_sasa_range": [
+        0.0,
+        0.9208016525805751
+      ],
+      "secondary_structure_counts": {
+        "helix": 16,
+        "strand": 117,
+        "coil": 98
+      },
+      "feature_names": [
+        "rel_sasa",
+        "n_contacts_8",
+        "n_contacts_10",
+        "dist_chromophore",
+        "dist_centroid",
+        "bfactor_z",
+        "ss_helix",
+        "ss_strand",
+        "ss_coil",
+        "is_chromophore"
+      ]
+    },
+    "amacGFP": {
+      "gene": "amacGFP",
+      "source": "amacGFP__7lg4.pdb",
+      "length": 238,
+      "covered": 227,
+      "missing_indices": [
+        0,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "chromophore_indices": [
+        64,
+        65,
+        66
+      ],
+      "expected_substitutions": [],
+      "raw_bfactor_median": 17.762857142857143,
+      "rel_sasa_range": [
+        0.0,
+        0.907029393709184
+      ],
+      "secondary_structure_counts": {
+        "helix": 16,
+        "strand": 126,
+        "coil": 85
+      },
+      "feature_names": [
+        "rel_sasa",
+        "n_contacts_8",
+        "n_contacts_10",
+        "dist_chromophore",
+        "dist_centroid",
+        "bfactor_z",
+        "ss_helix",
+        "ss_strand",
+        "ss_coil",
+        "is_chromophore"
+      ]
+    },
+    "ppluGFP": {
+      "gene": "ppluGFP",
+      "source": "ppluGFP2__2g3o_monomer.pdb",
+      "length": 222,
+      "covered": 214,
+      "missing_indices": [
+        0,
+        1,
+        185,
+        186,
+        218,
+        219,
+        220,
+        221
+      ],
+      "chromophore_indices": [
+        56,
+        57,
+        58
+      ],
+      "expected_substitutions": [],
+      "raw_bfactor_median": 39.191785714285714,
+      "rel_sasa_range": [
+        0.0,
+        0.988737627070561
+      ],
+      "secondary_structure_counts": {
+        "helix": 9,
+        "strand": 122,
+        "coil": 83
+      },
+      "feature_names": [
+        "rel_sasa",
+        "n_contacts_8",
+        "n_contacts_10",
+        "dist_chromophore",
+        "dist_centroid",
+        "bfactor_z",
+        "ss_helix",
+        "ss_strand",
+        "ss_coil",
+        "is_chromophore"
+      ]
+    },
+    "avGFP": {
+      "gene": "avGFP",
+      "source": "avGFP__2wur.pdb",
+      "length": 238,
+      "covered": 230,
+      "missing_indices": [
+        0,
+        1,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "chromophore_indices": [
+        64,
+        65,
+        66
+      ],
+      "expected_substitutions": [
+        [
+          79,
+          "Q",
+          "R"
+        ],
+        [
+          166,
+          "I",
+          "T"
+        ]
+      ],
+      "raw_bfactor_median": 8.125333333333334,
+      "rel_sasa_range": [
+        0.0,
+        0.9481881465745019
+      ],
+      "secondary_structure_counts": {
+        "helix": 14,
+        "strand": 124,
+        "coil": 92
+      },
+      "feature_names": [
+        "rel_sasa",
+        "n_contacts_8",
+        "n_contacts_10",
+        "dist_chromophore",
+        "dist_centroid",
+        "bfactor_z",
+        "ss_helix",
+        "ss_strand",
+        "ss_coil",
+        "is_chromophore"
+      ]
+    }
+  },
+  "shapes": {
+    "cgreGFP": [
+      235,
+      20,
+      21
+    ],
+    "amacGFP": [
+      238,
+      20,
+      21
+    ],
+    "ppluGFP": [
+      222,
+      20,
+      21
+    ],
+    "avGFP": [
+      238,
+      20,
+      21
+    ]
+  },
+  "mask_true": {
+    "cgreGFP": 4389,
+    "amacGFP": 4313,
+    "ppluGFP": 4066,
+    "avGFP": 4370
+  },
+  "excluded_features": {
+    "esm2_650M_zero_shot": "Spearman -0.014 on 1,169 cgreGFP single mutants; cache verified against an independent recomputation"
+  }
+}

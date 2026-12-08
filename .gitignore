@@ -4,6 +4,16 @@ data/processed/aa/baseline_v1/
 # Keep compact, publication-facing summaries and figures in Git. Model weights,
 # predictions, logs, split files, and per-run artifacts remain local.
 results/*
+!results/structure_model_preliminary/
+results/structure_model_preliminary/*
+!results/structure_model_preliminary/REPORT.md
+!results/structure_model_preliminary/*.csv
+!results/structure_model_preliminary/*.json
+!results/structure_model_preliminary/*.txt
+!results/structure_model_preliminary/*.png
+!results/structure_model_preliminary/*.pdf
+!results/structure_model_preliminary/*.svg
+
 !results/amac_active_learning_seed42_44/
 results/amac_active_learning_seed42_44/*
 !results/amac_active_learning_seed42_44/protocol.json

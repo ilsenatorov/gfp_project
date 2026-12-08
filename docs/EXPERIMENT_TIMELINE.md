@@ -6,6 +6,10 @@ use the [experiment catalog](EXPERIMENT_CATALOG.md).
 
 ## Latest activity
 
+### 8 December 2026 — structure-aware mutation-descriptor model
+
+- [Structure-aware mutation-descriptor model](../results/structure_model_preliminary/REPORT.md): a 31-parameter model on protein-agnostic mutation descriptors (experimental structures, Rosetta ddG, chemistry) with a jointly fitted censored saturating link. Beats MLP by **+0.285 Spearman** and CNN by **+0.426** on the frozen four-protein leave-one-out protocol, best in all 28 target-by-source combinations; beats MLP by +0.065 on the 6x6 artificial-peak matrix; reaches 0.925 Spearman / 0.913 R2 within natural cgreGFP against CNN's 0.900 / 0.912. Preliminary: only the cross-species arm runs on a frozen protocol.
+
 ### 7 December 2026 — RQ1 fluorescence-scale ablation
 
 - [Rank-normalized versus fluorescence-target MLP](../results/peak_rank_normalized_seed42_44/REPORT.md): nine single-source rows, 2,508 train / 836 validation, seeds 42–44; identical frozen tests and reused matched baselines.
