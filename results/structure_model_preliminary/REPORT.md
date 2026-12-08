@@ -66,6 +66,42 @@ The 29 descriptors, in three groups (full list in `descriptor_manifest.json`):
 | **Stability** (2) | Rosetta ddG for the substitution, plus a missingness indicator | upstream `ddG_predictions.csv` |
 | **Chemistry** (9) | BLOSUM62, Δ hydropathy, Δ volume, Δ charge, Δ flexibility, Δ aromaticity, proline/glycine flags | computed |
 
+### What the saturating link actually is
+
+```
+score      = b + w . SUM_i z_i                      (unbounded, latent)
+brightness = max(floor, lo + span * sigmoid(score))
+```
+
+`lo` and `span` are fitted; `floor` is not fitted — it is the assay's detection
+limit, taken as the minimum training label.
+
+The functional form is not a convenience. For a two-state protein the folded
+fraction is `1 / (1 + exp(-dG/RT))`, a logistic function of stability, and only
+folded protein fluoresces, so `brightness = background + full_brightness x
+folded_fraction` has exactly this shape. `score` then stands in for stability in
+arbitrary units, which fits the finding that the strongest single descriptor is
+Rosetta ddG (rho = 0.598 alone). Mutations add up in *energy*; the curve turns
+energy into brightness. In fitness-landscape terms this is **global epistasis**:
+much of the apparent interaction between mutations is an artefact of a monotone
+nonlinearity rather than biochemical interaction (Sarkisyan et al. 2016 on the
+avGFP landscape; Otwinowski, McCandlish & Plotkin 2018; MAVE-NN, Tareen et al.
+2022).
+
+Fitted on natural cgreGFP: `floor` 2.771, `lo` -12.85, `span` 17.37, so the
+curve runs to `lo + span` = **4.52** — against a measured wild type of 4.497 and
+a data maximum of 4.603. The model recovers the assay's bright ceiling without
+being told it.
+
+Two honest qualifications. The data occupy [2.77, 4.60] while the fitted curve
+spans [-12.85, 4.52], so only its upper part is used and everything with
+`score < ~2` is pushed onto the floor by the clamp: in practice this behaves as
+a ramp with two stops rather than a symmetric S. And the thermodynamic reading
+*motivates* the form without being demonstrated here — `score` is on an
+arbitrary scale and was never checked against real stabilities. The upstream
+repository ships DSC/DSF melting temperatures for cgre, amac, pplu and av, so
+that check is available and has not been done.
+
 Two blocks switch on context:
 
 | Block | When | Why |
