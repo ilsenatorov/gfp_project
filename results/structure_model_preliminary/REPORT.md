@@ -73,6 +73,31 @@ Two blocks switch on context:
 | per-`(position, residue)` offsets, ridge-shrunk toward the descriptor prediction | only when train and test share a coordinate frame | This is the capacity that makes one-hot models fail across proteins. Structurally zeroed off-frame. |
 | censored saturating link, fitted **jointly** with `w` | always helps in-frame; neutral-to-harmful across frames | Reproduces the assay floor and the bright ceiling. |
 
+## What the model assumes — read this before quoting the numbers
+
+The cross-species comparison is **zero-shot in labels, not zero-shot in
+structure.** The target protein contributes no training or validation label and
+never selects a checkpoint — that is identical to the published protocol and is
+what makes the comparison fair. But the model *does* use the target protein's
+own structure and its Rosetta ddG table to build descriptors at prediction time.
+The MLP and CNN baselines get sequence only.
+
+That is the intended claim — "structure-informed beats sequence-only at
+cross-protein transfer" — and it is a fair comparison in the sense that all
+methods see the same *labels*. It is not a claim that the model needs nothing
+about a new protein. To apply it to a fifth GFP you would need:
+
+| Input | Cost | If unavailable |
+|---|---|---|
+| a structure | minutes, AlphaFold DB or a fold | an AlphaFold model works; the cgreGFP ProteinMPNN run already used `AF-D7PM05` rather than the crystal |
+| Rosetta ddG | hours of compute | drop it: the `− ddG` ablation row still beats every published baseline (0.637 / 0.482 / 0.550 / 0.657) |
+| nothing else | — | no MSA, no language model, no labels |
+
+So the practical requirement for a new protein is **one structure**, and the
+model degrades gracefully without ddG. Worth testing before relying on it: every
+structure here is an experimental crystal, and whether AlphaFold models give the
+same transfer quality is **not yet measured**.
+
 ## Why one-hot models cannot transfer (measured)
 
 Fraction of `(position, residue)` weights a test variant needs that received **no
