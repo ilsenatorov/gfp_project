@@ -5,6 +5,12 @@ Status: complete. Every number below is reproduced by
 `scripts/peak_characterization/run_transfer.py`; the CSVs they write are in
 this folder.
 
+**[Interactive explorer](https://claude.ai/artifact/24t9hP8zcKnw4T7GcRWBxJ)** —
+switch the model, the matching rule, the metric and the distance measure and
+watch every table and chart below recompute. A standalone copy that opens in
+any browser without a server is [peak_explorer.html](peak_explorer.html) in
+this folder.
+
 Until now the only number describing the relationship between two landscapes
 has been the Hamming distance between their wild types. This report replaces
 that single number with a measured description of each landscape — its shape,

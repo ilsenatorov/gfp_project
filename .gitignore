@@ -21,6 +21,7 @@ results/peak_characterization/*
 !results/peak_characterization/*.json
 !results/peak_characterization/*.png
 !results/peak_characterization/*.pdf
+!results/peak_characterization/*.html
 
 !results/amac_active_learning_seed42_44/
 results/amac_active_learning_seed42_44/*
