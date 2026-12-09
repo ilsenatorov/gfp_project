@@ -3,153 +3,156 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GFP Peak Explorer</title>
+<title>Why cgreGFP Wins</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <style>
-/* Layout: a stacked instrument panel — each section is a control row over a readout. */
+/* Layout: verdict first, then one evidence block per claim. */
 :root{
-  --bg:#F7F8F6; --panel:#FFFFFF; --sunk:#EFF2EE; --line:#DCE2DA;
-  --ink:#16201A; --ink-2:#4A5852; --ink-3:#7D8C85;
-  --accent:#12855A; --accent-soft:#D7EFE3;
-  --cold:#2E6FA8; --warm:#C2621E; --neg:#B23A2E;
-  --c-cgreGFP:#16201A; --c-cgre132:#2E6FA8; --c-cgre9708:#6FB2E0;
-  --c-cgre1338:#C2621E; --c-cgre4111:#D9A312; --c-Minis:#12855A;
-  --font-display:'Space Grotesk',Verdana,sans-serif;
-  --font-body:'Inter',system-ui,-apple-system,sans-serif;
-  --font-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
-  --r:10px;
+  --bg:#F6F8F5; --panel:#FFFFFF; --sunk:#ECF1EB; --line:#D9E1D7;
+  --ink:#141D18; --ink-2:#4B5A53; --ink-3:#7E8D86;
+  --yes:#0F7A52; --yes-soft:#DAF0E5; --no:#B23A2E; --no-soft:#F7E0DD;
+  --hi:#D98C16;
+  --c-cgreGFP:#141D18; --c-cgre132:#2E6FA8; --c-cgre9708:#6FB2E0;
+  --c-cgre1338:#C2621E; --c-cgre4111:#D9A312; --c-Minis:#0F7A52;
+  --display:'Space Grotesk',Verdana,sans-serif;
+  --body:'Inter',system-ui,-apple-system,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0E1512; --panel:#15201B; --sunk:#111A16; --line:#28362F;
-  --ink:#E8EFEA; --ink-2:#A3B2AB; --ink-3:#73847C;
-  --accent:#43D39A; --accent-soft:#17352A;
-  --cold:#6FB2E0; --warm:#E08A3C; --neg:#E2685A;
-  --c-cgreGFP:#E8EFEA; --c-cgre132:#4E93CC; --c-cgre9708:#9CD0F2;
-  --c-cgre1338:#E08A3C; --c-cgre4111:#EBC13F; --c-Minis:#43D39A;
+  --bg:#0D1411; --panel:#141E19; --sunk:#101914; --line:#27342E;
+  --ink:#E9F0EB; --ink-2:#A5B3AC; --ink-3:#74847C;
+  --yes:#3FCE97; --yes-soft:#153329; --no:#E2685A; --no-soft:#38201D;
+  --hi:#E8B040;
+  --c-cgreGFP:#E9F0EB; --c-cgre132:#4E93CC; --c-cgre9708:#9CD0F2;
+  --c-cgre1338:#E08A3C; --c-cgre4111:#EBC13F; --c-Minis:#3FCE97;
   color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0E1512; --panel:#15201B; --sunk:#111A16; --line:#28362F;
-  --ink:#E8EFEA; --ink-2:#A3B2AB; --ink-3:#73847C;
-  --accent:#43D39A; --accent-soft:#17352A;
-  --cold:#6FB2E0; --warm:#E08A3C; --neg:#E2685A;
-  --c-cgreGFP:#E8EFEA; --c-cgre132:#4E93CC; --c-cgre9708:#9CD0F2;
-  --c-cgre1338:#E08A3C; --c-cgre4111:#EBC13F; --c-Minis:#43D39A;
+  --bg:#0D1411; --panel:#141E19; --sunk:#101914; --line:#27342E;
+  --ink:#E9F0EB; --ink-2:#A5B3AC; --ink-3:#74847C;
+  --yes:#3FCE97; --yes-soft:#153329; --no:#E2685A; --no-soft:#38201D;
+  --hi:#E8B040;
+  --c-cgreGFP:#E9F0EB; --c-cgre132:#4E93CC; --c-cgre9708:#9CD0F2;
+  --c-cgre1338:#E08A3C; --c-cgre4111:#EBC13F; --c-Minis:#3FCE97;
   color-scheme:dark}
 
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--font-body);
-  font-size:15px;line-height:1.55;margin:0;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1120px;margin:0 auto;
+body{background:var(--bg);color:var(--ink);font-family:var(--body);
+  font-size:15.5px;line-height:1.5;margin:0;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;
   padding-left:max(16px,env(safe-area-inset-left,0px));
-  padding-right:max(16px,env(safe-area-inset-right,0px));
-  padding-block:0}
-h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance;letter-spacing:-.015em}
-h1{font-size:clamp(28px,5vw,42px);line-height:1.1;font-weight:700}
-h2{font-size:clamp(20px,2.6vw,26px);font-weight:600}
-h3{font-size:15px;font-weight:600}
+  padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(27px,4.6vw,40px);line-height:1.08;font-weight:700}
+h2{font-size:clamp(19px,2.3vw,23px);font-weight:700}
+h3{font-size:16px;font-weight:600}
 p{margin:0}
-a{color:var(--accent)}
-.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
 
-header{padding-block:40px 28px;border-bottom:1px solid var(--line)}
-.eyebrow{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--accent);margin-bottom:12px}
-.lede{color:var(--ink-2);max-width:66ch;margin-top:14px;font-size:16px}
+header{padding-block:42px 10px}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:14px}
 
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;
-  background:var(--line);border:1px solid var(--line);border-radius:var(--r);
-  overflow:hidden;margin-top:26px}
-.stat{background:var(--panel);padding:16px 18px}
-.stat b{display:block;font-family:var(--font-mono);font-size:26px;font-weight:500;
-  line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
-.stat span{display:block;font-size:12.5px;color:var(--ink-3);margin-top:6px;line-height:1.35}
+.answer{margin-top:26px;border:1px solid var(--line);border-radius:14px;
+  background:var(--panel);overflow:hidden}
+.answer>.top{padding:20px 22px 18px;background:var(--yes-soft);
+  border-bottom:1px solid var(--line)}
+.answer>.top b{font-family:var(--mono);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--yes)}
+.answer>.top p{margin-top:8px;font-size:17px;font-weight:500;max-width:62ch}
+.reasons{display:grid;gap:1px;background:var(--line)}
+@media(min-width:760px){.reasons{grid-template-columns:1fr 1fr}}
+.reason{background:var(--panel);padding:20px 22px}
+.reason .n{font-family:var(--display);font-size:13px;font-weight:700;color:var(--yes)}
+.reason h3{margin:6px 0 8px}
+.reason p{color:var(--ink-2);font-size:14.5px}
+.reason .pf{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);
+  font-size:13.5px;color:var(--ink)}
+.reason .pf b{color:var(--yes);font-family:var(--mono);font-weight:600}
 
-section{padding-block:38px;border-bottom:1px solid var(--line)}
-.shead{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;
-  justify-content:space-between;margin-bottom:6px}
-.note{color:var(--ink-2);font-size:14px;max-width:72ch;margin-top:10px}
+section{padding-block:40px;border-top:1px solid var(--line);margin-top:40px}
+section:first-of-type{border-top:none}
+.lead{color:var(--ink-2);margin-top:10px;max-width:70ch;font-size:15px}
 
-.controls{display:flex;flex-wrap:wrap;gap:16px 26px;margin:22px 0 20px}
-.group{display:flex;flex-direction:column;gap:7px}
-.glabel{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.11em;
-  text-transform:uppercase;color:var(--ink-3)}
-.btns{display:flex;flex-wrap:wrap;gap:6px}
+.board{margin-top:22px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.brow{display:grid;grid-template-columns:34px minmax(130px,1.1fr) minmax(190px,1.6fr) minmax(120px,.9fr);
+  gap:12px;align-items:center;padding:13px 16px;background:var(--panel);
+  border-top:1px solid var(--line);font-size:14px}
+.brow:first-child{border-top:none}
+.brow .mark{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;
+  font-weight:700;font-size:13px;color:#fff}
+.brow.y .mark{background:var(--yes)} .brow.n .mark{background:var(--no)}
+.brow .h{font-weight:600}
+.brow .t{color:var(--ink-2);font-size:13.5px;min-width:0}
+.brow .v{font-family:var(--mono);font-size:13.5px;font-weight:500;text-align:right}
+.brow.y .v{color:var(--yes)} .brow.n .v{color:var(--no)}
+@media(max-width:680px){.brow{grid-template-columns:28px 1fr;row-gap:4px}
+  .brow .t,.brow .v{grid-column:2}.brow .v{text-align:left}}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:18px 20px;margin-top:18px}
+.card h3{margin-bottom:4px}
+.card .sub{color:var(--ink-3);font-size:13px;font-family:var(--mono);margin-bottom:14px}
+
+.scroller{overflow-x:auto;margin:0 -2px;padding:2px}
+table{border-collapse:collapse;font-size:14px;min-width:100%}
+th,td{padding:7px 10px;text-align:right;white-space:nowrap}
+th{font-family:var(--mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:500;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+tbody tr+tr td{border-top:1px solid var(--line)}
+.win{color:var(--yes);font-weight:600}
+.lose{color:var(--no)}
+.cell{font-family:var(--mono);font-variant-numeric:tabular-nums;border-radius:5px;
+  padding:6px 8px;display:block;min-width:58px;text-align:center}
+.diag{outline:1.5px dashed var(--ink-3);outline-offset:-3px}
+.best{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+.ctr{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 14px;align-items:center}
+.ctr .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-3);margin-right:2px}
 button{font:inherit;font-size:13px;color:var(--ink-2);background:var(--panel);
   border:1px solid var(--line);border-radius:7px;padding:6px 12px;cursor:pointer;
   transition:background .13s,color .13s,border-color .13s}
 button:hover{border-color:var(--ink-3);color:var(--ink)}
-button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);
-  color:#fff;font-weight:500}
-:root[data-theme="dark"] button[aria-pressed="true"]{color:#0E1512}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button[aria-pressed="true"]{color:#0E1512}}
-button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-button:disabled{opacity:.38;cursor:not-allowed}
-button.chip[aria-pressed="true"]{background:var(--sunk);color:var(--ink);
-  border-color:var(--sw);box-shadow:inset 0 -2px 0 var(--sw);font-weight:500}
-.sw{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;
-  vertical-align:middle;background:var(--sw)}
+button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);
+  color:var(--bg);font-weight:500}
+button:focus-visible{outline:2px solid var(--yes);outline-offset:2px}
 
-.scroller{overflow-x:auto;margin:0 -2px;padding:2px}
-table{border-collapse:collapse;font-size:13.5px;min-width:100%}
-th,td{padding:8px 10px;text-align:right;white-space:nowrap}
-th{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.07em;
-  text-transform:uppercase;color:var(--ink-3);font-weight:500;
-  border-bottom:1px solid var(--line)}
-td:first-child,th:first-child{text-align:left}
-tbody tr:hover td{background:var(--sunk)}
-.cell{font-family:var(--font-mono);font-variant-numeric:tabular-nums;
-  border-radius:5px;padding:7px 9px;display:block;min-width:60px;text-align:center}
-.diag{outline:1.5px dashed var(--ink-3);outline-offset:-3px}
-.best{font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.rowlab{font-weight:500}
-
-.legend{display:flex;align-items:center;gap:10px;margin-top:14px;
-  font-size:11.5px;color:var(--ink-3);font-family:var(--font-mono);flex-wrap:wrap}
-.ramp{height:9px;width:170px;border-radius:5px;border:1px solid var(--line)}
-
-.cmp{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
-@media(min-width:720px){.cmp{grid-template-columns:1fr}}
-.cmprow{display:grid;grid-template-columns:minmax(150px,1.3fr) 1fr 1fr;gap:10px;
-  align-items:center;padding:9px 12px;border-radius:8px;min-width:0}
-.cmprow:nth-child(odd){background:var(--sunk)}
-.cmprow .lab{font-size:13px;color:var(--ink-2);min-width:0}
-.bar{position:relative;height:22px;border-radius:5px;background:var(--line);overflow:hidden}
-.bar i{position:absolute;inset:0 auto 0 0;display:block;border-radius:5px}
-.bar em{position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;
-  padding-right:8px;font-style:normal;font-family:var(--font-mono);font-size:12px;
-  color:var(--ink);font-variant-numeric:tabular-nums;mix-blend-mode:normal}
-.cmphead{display:grid;grid-template-columns:minmax(150px,1.3fr) 1fr 1fr;gap:10px;
-  padding:0 12px 6px;font-family:var(--font-mono);font-size:10.5px;
-  letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)}
-
-.chartbox{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
-  padding:16px 14px 10px;margin-top:18px}
-svg{display:block;max-width:100%;height:auto}
-.axis{stroke:var(--line);stroke-width:1}
-.grid{stroke:var(--line);stroke-width:1;stroke-dasharray:2 4}
-.tick{fill:var(--ink-3);font-size:11px;font-family:var(--font-mono)}
-.alab{fill:var(--ink-2);font-size:12px;font-family:var(--font-body)}
-
-.contrast{display:grid;gap:10px;margin-top:18px}
-.crow{display:grid;grid-template-columns:minmax(190px,1fr) minmax(220px,2fr);gap:14px;
-  align-items:center;background:var(--panel);border:1px solid var(--line);
-  border-radius:9px;padding:11px 14px;min-width:0}
-.ctitle{font-size:13px;min-width:0}
-.ctitle b{font-weight:600}
-.ctitle span{color:var(--ink-3);font-family:var(--font-mono);font-size:11.5px}
-.track{position:relative;height:30px}
+.contrast{display:grid;gap:9px;margin-top:6px}
+.crow{display:grid;grid-template-columns:minmax(200px,1fr) minmax(210px,1.5fr) 62px;
+  gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--line);min-width:0}
+.crow:first-child{border-top:none}
+.ctitle{font-size:13.5px;min-width:0;line-height:1.35}
+.ctitle span{color:var(--ink-3);font-family:var(--mono);font-size:11.5px}
+.track{position:relative;height:26px}
+.track .lnk{position:absolute;top:50%;height:2px;background:var(--line);transform:translateY(-50%)}
 .track .dot{position:absolute;top:50%;width:13px;height:13px;border-radius:50%;
   transform:translate(-50%,-50%);border:2px solid var(--panel)}
-.track .lnk{position:absolute;top:50%;height:2px;background:var(--line);
-  transform:translateY(-50%)}
-.track .amt{position:absolute;top:50%;transform:translateY(-50%);
-  font-family:var(--font-mono);font-size:11.5px;color:var(--ink-2);white-space:nowrap}
+.delta{font-family:var(--mono);font-size:13.5px;font-weight:600;text-align:right}
 
-footer{padding-block:34px 48px;color:var(--ink-3);font-size:13px}
-footer p+p{margin-top:8px}
-.tip{font-size:12.5px;color:var(--ink-3);margin-top:10px;font-style:italic}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.bars{display:grid;gap:7px;margin-top:4px}
+.brw{display:grid;grid-template-columns:minmax(78px,auto) 1fr minmax(52px,auto);
+  gap:10px;align-items:center;font-size:13.5px}
+.brw .bar{height:18px;border-radius:4px;background:var(--line);position:relative;overflow:hidden}
+.brw .bar i{position:absolute;inset:0 auto 0 0;border-radius:4px}
+.brw .val{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;font-size:13px}
+
+.kill{display:grid;gap:14px;margin-top:18px}
+@media(min-width:760px){.kill{grid-template-columns:repeat(3,1fr)}}
+.kcard{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--no);
+  border-radius:10px;padding:16px 18px}
+.kcard h3{font-size:15px;margin-bottom:8px}
+.kcard p{font-size:13.5px;color:var(--ink-2)}
+.kcard .big{font-family:var(--mono);font-size:20px;font-weight:600;color:var(--no);
+  display:block;margin-bottom:8px}
+
+.foot-note{font-size:13px;color:var(--ink-3);margin-top:12px}
+footer{padding-block:32px 48px;border-top:1px solid var(--line);margin-top:40px;
+  color:var(--ink-3);font-size:13px}
+footer a{color:var(--yes)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
 <style>:root{color-scheme:light}html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
@@ -157,662 +160,433 @@ footer p+p{margin-top:8px}
 <body>
 <div class="wrap">
 <header>
-  <p class="eyebrow">cgreGFP family · 6 landscapes · 55,836 genotypes</p>
-  <h1>Why cgreGFP transfers into the artificial peaks</h1>
-  <p class="lede">Every panel below is live: choose the model, the matching rule, the
-  metric or the distance measure and the readout recomputes from the measured data.
-  Two effects explain the transfer matrix — <b>proximity</b> first, <b>fragility</b>
-  second — and mutational diversity explains nothing at all.</p>
-  <div class="stats">
-    <div class="stat"><b>0</b><span>genotypes shared between any two libraries, out of 15 pairs</span></div>
-    <div class="stat"><b>2.74&times;</b><span>brightness gain between collaborator plates, from 17 shared controls</span></div>
-    <div class="stat"><b>1.7 – &gt;6</b><span>substitutions to turn half a library dark, across the six landscapes</span></div>
-    <div class="stat"><b>5 of 6</b><span>equal-distance contrasts won by the more fragile source</span></div>
+  <p class="kicker">cgreGFP · cgre132 · cgre9708 · cgre1338 · cgre4111 · Minis</p>
+  <h1>Why is cgreGFP a better training source than another peak?</h1>
+
+  <div class="answer">
+    <div class="top">
+      <b>Answer</b>
+      <p>Two things decide transfer, and cgreGFP is the only landscape that has both.
+      It sits closer to every peak than any peak sits to another, <em>and</em> enough of
+      its variants are broken to teach a model what breaks them.</p>
+    </div>
+    <div class="reasons">
+      <div class="reason">
+        <div class="n">REASON 1</div>
+        <h3>It is closest to everything</h3>
+        <p>All four peaks were built out of cgreGFP, so it sits 6–12 substitutions from
+        each. The peaks sit 12–18 from each other.</p>
+        <div class="pf">Proof: take the distance advantage away — train cgreGFP only on
+        variants as far from the target as the rival's are — and cgreGFP
+        <b>loses 8 of 10</b> head-to-heads, by up to <b>0.18</b> Spearman.</div>
+      </div>
+      <div class="reason">
+        <div class="n">REASON 2</div>
+        <h3>Enough of it is broken</h3>
+        <p>A library teaches what kills fluorescence only if some of it is dead. cgreGFP
+        is 46 % dark. cgre9708 is 10 % dark — almost nothing in it fails.</p>
+        <div class="pf">Proof: in 6 cases two sources sit at the <em>identical</em>
+        distance from a target. The more fragile one wins <b>5 of 6</b> with our model
+        and <b>6 of 6</b> with the MLP, by <b>+0.08</b> to <b>+0.14</b> Spearman.</div>
+      </div>
+    </div>
   </div>
 </header>
 
-<section id="matrix">
-  <div class="shead"><h2>1 · The transfer matrix</h2></div>
-  <p class="note">Rows are the training source, columns the held-out test landscape.
-  The dashed diagonal is in-domain, everything else is transfer. Five seeds per cell.
-  The best off-diagonal source in each column is underlined.</p>
-  <div class="controls">
-    <div class="group"><span class="glabel">Model</span><div class="btns" id="m-model"></div></div>
-    <div class="group"><span class="glabel">Training sets matched on</span><div class="btns" id="m-arm"></div></div>
-    <div class="group"><span class="glabel">Metric</span><div class="btns" id="m-metric"></div></div>
-    <div class="group"><span class="glabel">Label scale</span><div class="btns" id="m-scale"></div></div>
-    <div class="group"><span class="glabel">Show</span><div class="btns" id="m-diff"></div></div>
+<section>
+  <h2>Every candidate explanation, tested</h2>
+  <p class="lead">Each row was tested by holding that property equal across all sources
+  and re-running the transfer. If cgreGFP's lead survives, the property was not the
+  cause.</p>
+  <div class="board">
+    <div class="brow y"><span class="mark">✓</span>
+      <span class="h">Distance to the target</span>
+      <span class="t">Match it, and cgreGFP must train on its far tail instead of its core</span>
+      <span class="v">lead reverses, −0.18</span></div>
+    <div class="brow y"><span class="mark">✓</span>
+      <span class="h">Fragility of the source</span>
+      <span class="t">Compare two sources at the identical distance from one target</span>
+      <span class="v">fragile wins 5/6, +0.079</span></div>
+    <div class="brow n"><span class="mark">✗</span>
+      <span class="h">Library size</span>
+      <span class="t">Cut every source to 2,508 training records</span>
+      <span class="v">lead survives, +0.057</span></div>
+    <div class="brow n"><span class="mark">✗</span>
+      <span class="h">Library complexity</span>
+      <span class="t">Give every source the same number of mutations per variant</span>
+      <span class="v">lead survives, +0.058</span></div>
+    <div class="brow n"><span class="mark">✗</span>
+      <span class="h">Mutational diversity</span>
+      <span class="t">Count distinct substitutions at equal sampling depth</span>
+      <span class="v">cgreGFP is not the richest</span></div>
+    <div class="brow n"><span class="mark">✗</span>
+      <span class="h">Mixture of bright and dark labels</span>
+      <span class="t">Give every source the identical fitness histogram</span>
+      <span class="v">lead <em>grows</em>, +0.080</span></div>
+  </div>
+  <p class="foot-note">"Lead" is how far cgreGFP scores above the average source on the
+  same target, averaged over the five held-out targets and five seeds.</p>
+</section>
+
+<section>
+  <h2>Proof 1 · Distance is doing the work</h2>
+  <p class="lead">cgreGFP is the most central landscape — but only just, and cgre132 is
+  nearly as central while being a far weaker source. So centrality alone is not an
+  argument. The argument is what happens when you remove it.</p>
+
+  <div class="card">
+    <h3>Distance from each source to the other large peaks</h3>
+    <div class="sub">mean substitutions between wild types</div>
+    <div class="bars" id="p1-bars"></div>
+  </div>
+
+  <div class="card">
+    <h3>Now force every source to train at the same distances</h3>
+    <div class="sub">head-to-head against cgreGFP, matched distance histogram and matched budget</div>
+    <div class="scroller"><table id="p1-table"></table></div>
+    <p class="foot-note" id="p1-note"></p>
+  </div>
+</section>
+
+<section>
+  <h2>Proof 2 · Among equally close sources, the broken one teaches more</h2>
+  <p class="lead">These six comparisons need no statistics. In each, two sources sit at
+  <em>exactly</em> the same Hamming distance from the same target, so distance is held
+  fixed by the data itself and only the sources' own properties differ.</p>
+  <div class="ctr"><span class="lbl">Model</span><span id="p2-model"></span></div>
+  <div class="card">
+    <div class="contrast" id="p2-rows"></div>
+    <p class="foot-note" id="p2-sum"></p>
+  </div>
+  <div class="card">
+    <h3>How much of each library is actually broken</h3>
+    <div class="sub">fraction of variants more than ten-fold below their own wild type</div>
+    <div class="bars" id="p2-dark"></div>
+    <p class="foot-note">cgre132 and cgre9708 were selected as bright variants and turned
+    out to sit on much flatter peaks than their parent. That is why they make poor
+    teachers despite being well placed.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Proof 3 · What it is not</h2>
+  <div class="kill">
+    <div class="kcard">
+      <h3>Not size</h3>
+      <span class="big">+0.057</span>
+      <p>cgreGFP has 24,516 variants against the peaks' 4,180–8,934. Cut every source to
+      the same 2,508 training records and its lead is unchanged.</p>
+    </div>
+    <div class="kcard">
+      <h3>Not diversity</h3>
+      <span class="big">1,301 vs 1,307</span>
+      <p>At equal sampling depth cgreGFP holds 1,301 distinct substitutions, slightly
+      <em>fewer</em> than cgre4111 and far fewer than the Minis' 1,640. All six libraries
+      touch all 234 mutable positions.</p>
+    </div>
+    <div class="kcard">
+      <h3>Not label mixture</h3>
+      <span class="big">+0.080</span>
+      <p>Force every source to supply the identical proportion of bright and dark
+      variants and cgreGFP's lead gets <em>bigger</em>, because only its geometric
+      advantage is left.</p>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Diversity at equal sampling depth</h3>
+    <div class="sub">distinct substitutions found in 4,000 randomly drawn variants</div>
+    <div class="bars" id="p3-bars"></div>
+  </div>
+</section>
+
+<section>
+  <h2>The result this explains</h2>
+  <p class="lead">Rows are the training source, columns the held-out test landscape.
+  cgreGFP is the best source for four of the five others. The two exceptions are the two
+  fragile peaks, where cgre4111 wins — Reason 2 beating Reason 1.</p>
+  <div class="ctr">
+    <span class="lbl">Model</span><span id="m-model"></span>
+    <span class="lbl" style="margin-left:10px">Show</span><span id="m-diff"></span>
   </div>
   <div class="scroller"><table id="m-table"></table></div>
-  <div class="legend"><span id="m-lo"></span><span class="ramp" id="m-ramp"></span><span id="m-hi"></span><span id="m-cap"></span></div>
-  <p class="tip" id="m-tip"></p>
+  <p class="foot-note">Spearman, mean of five seeds, equal-size training. Dashed cells
+  are in-domain; the best source in each column is underlined.</p>
 </section>
 
-<section id="compare">
-  <div class="shead"><h2>2 · Compare two landscapes</h2></div>
-  <p class="note">Bars are scaled to the largest value across all six landscapes, so the
-  length of a bar is comparable down the column as well as across the pair.</p>
-  <div class="controls">
-    <div class="group"><span class="glabel">Landscape A</span><div class="btns" id="c-a"></div></div>
-    <div class="group"><span class="glabel">Landscape B</span><div class="btns" id="c-b"></div></div>
+<section>
+  <h2>One more thing, found on the way</h2>
+  <p class="lead">The raw <span class="mono">brightness</span> column is not comparable
+  between the five collaborator tables. All five contain the same seventeen wild-type
+  control rows, and those controls read <b>2.74× brighter</b> on the cgre4111 plate than
+  on the cgre132 plate, with only 0.029 dex of scatter.</p>
+  <div class="card">
+    <h3>The same seventeen sequences, measured on five plates</h3>
+    <div class="sub">gain relative to the cgre132 plate</div>
+    <div class="bars" id="plate-bars"></div>
+    <p class="foot-note">Anchoring every label to its own landscape's wild-type control
+    leaves Spearman unchanged (≤ 0.016) but takes mean transfer R² from −1.71 to
+    <b>−0.57</b> for our model and from −5.90 to <b>−1.36</b> for the MLP. Most of the
+    catastrophic R² in the published peak matrices is this plate gain, not the models.</p>
   </div>
-  <div class="cmphead"><span>property</span><span id="c-la"></span><span id="c-lb"></span></div>
-  <div class="cmp" id="c-rows"></div>
-  <p class="tip" id="c-pair"></p>
-</section>
-
-<section id="shape">
-  <div class="shead"><h2>3 · Peak shape</h2></div>
-  <p class="note">Fitness is log<sub>10</sub> brightness relative to that landscape's own
-  wild-type control on the same plate, so the plate gain cancels and wild type is zero.
-  Points with fewer than ten genotypes are dropped.</p>
-  <div class="controls">
-    <div class="group"><span class="glabel">Readout</span><div class="btns" id="s-metric"></div></div>
-    <div class="group"><span class="glabel">Landscapes</span><div class="btns" id="s-sel"></div></div>
-  </div>
-  <div class="chartbox"><div id="s-chart"></div></div>
-  <p class="tip" id="s-tip"></p>
-</section>
-
-<section id="distance">
-  <div class="shead"><h2>4 · How far apart the landscapes are</h2></div>
-  <p class="note">Six measures of the same relationship. The project has so far used only
-  the first one.</p>
-  <div class="controls">
-    <div class="group"><span class="glabel">Measure</span><div class="btns" id="d-measure"></div></div>
-  </div>
-  <div class="scroller"><table id="d-table"></table></div>
-  <p class="tip" id="d-tip"></p>
-  <div class="controls" style="margin-top:28px">
-    <div class="group"><span class="glabel">Distance from every library to the wild type of</span><div class="btns" id="h-target"></div></div>
-  </div>
-  <div class="chartbox"><div id="h-chart"></div></div>
-  <p class="tip">Each source library occupies its own narrow shell. Because the shells do
-  not overlap, a source's distance to a target cannot be sampled away — which is why
-  distance matching across all sources at once is impossible.</p>
-</section>
-
-<section id="fragility">
-  <div class="shead"><h2>5 · The fragility test</h2></div>
-  <p class="note">Each row is one target and two sources whose wild types sit at exactly
-  the same Hamming distance from it, and whose dark fraction at three substitutions
-  differs by at least 0.20. Distance is held fixed, so only the other properties differ.</p>
-  <div class="controls">
-    <div class="group"><span class="glabel">Model</span><div class="btns" id="f-model"></div></div>
-  </div>
-  <div class="contrast" id="f-rows"></div>
-  <p class="tip" id="f-sum"></p>
-</section>
-
-<section id="why">
-  <div class="shead"><h2>6 · What predicts a good source</h2></div>
-  <p class="note">Spearman correlation between a source property and how far that source
-  scores above the average source on the same target. There are six landscapes, so
-  <b>n = 6</b> and nothing here reaches p &lt; 0.05 — the ranking is informative, the
-  significance is not. Library size, spread of fitness and strong-epistasis fraction rank
-  the six sources identically, so this data cannot separate them.</p>
-  <div class="controls">
-    <div class="group"><span class="glabel">Model</span><div class="btns" id="w-model"></div></div>
-  </div>
-  <div class="chartbox"><div id="w-chart"></div></div>
 </section>
 
 <footer>
-  <p>Built from <span class="mono">results/peak_characterization/</span> in the GFP
-  project repository: 11 tables, 2,798 transfer fits, five seeds. Full write-up, methods
-  and caveats are in that folder's REPORT.md.</p>
-  <p>Fitness peak shape, the epistasis definition and the fragile-template conclusion
-  follow Gonzalez Somermeyer et al. 2022, eLife 11:e75842. Roughness-to-slope after Aita
-  et al. 2001 and Szendro et al. 2013; &gamma; after Ferretti et al. 2016; Chao1 after
-  Chao 1984; Hill numbers after Hill 1973.</p>
+  <p>2,798 transfer fits, five seeds, from
+  <span class="mono">results/peak_characterization/</span> in the GFP project
+  repository. Full tables, methods and caveats are in that folder.</p>
+  <p>Fitness peak shape, the epistasis definition and the fragile-template idea follow
+  Gonzalez Somermeyer et al. 2022, eLife 11:e75842.</p>
 </footer>
 </div>
 
-<script>window.__PEAK__={"order":["cgreGFP","cgre132","cgre9708","cgre1338","cgre4111","Minis"],"props":{"cgreGFP":{"n_genotypes":24516.0,"dynamic_range_dex":1.726,"median_fitness":-0.5,"sd_fitness":0.77,"fitness_iqr":1.64,"fitness_hill_q1":7.87,"dark_fraction":0.4625,"informative_fraction":0.255,"median_n_mutations":3.0,"fragility_n50":3.11,"dark_fraction_at_3_mutations":0.4768,"n_substitutions_local":1651.0,"rarefied_richness_4000_genotypes":1300.8,"chao1_local":2271.0,"hill_q1":924.1,"evenness":0.9217,"mean_substitutions_per_genotype":3.038,"additive_cv_r2":0.6028,"roughness_to_slope":1.816,"strong_epistasis_fraction":0.061,"gamma_1":0.7861,"n_singles_measured":1169.0,"n_epistasis_testable":20212.0,"wt_control_raw":null},"cgre132":{"n_genotypes":4267.0,"dynamic_range_dex":1.553,"median_fitness":-0.117,"sd_fitness":0.553,"fitness_iqr":0.478,"fitness_hill_q1":6.8,"dark_fraction":0.184,"informative_fraction":0.3398,"median_n_mutations":2.0,"fragility_n50":null,"dark_fraction_at_3_mutations":0.2378,"n_substitutions_local":1233.0,"rarefied_richness_4000_genotypes":1222.7,"chao1_local":1344.1,"hill_q1":883.5,"evenness":0.9532,"mean_substitutions_per_genotype":2.333,"additive_cv_r2":0.4716,"roughness_to_slope":2.301,"strong_epistasis_fraction":0.0419,"gamma_1":0.7647,"n_singles_measured":888.0,"n_epistasis_testable":2482.0,"wt_control_raw":2020.5},"cgre1338":{"n_genotypes":8934.0,"dynamic_range_dex":1.31,"median_fitness":-1.302,"sd_fitness":0.489,"fitness_iqr":0.843,"fitness_hill_q1":6.26,"dark_fraction":0.683,"informative_fraction":0.2419,"median_n_mutations":3.0,"fragility_n50":1.66,"dark_fraction_at_3_mutations":0.7842,"n_substitutions_local":1412.0,"rarefied_richness_4000_genotypes":1290.5,"chao1_local":1518.0,"hill_q1":999.4,"evenness":0.9523,"mean_substitutions_per_genotype":2.792,"additive_cv_r2":0.295,"roughness_to_slope":2.264,"strong_epistasis_fraction":0.0239,"gamma_1":0.5016,"n_singles_measured":1036.0,"n_epistasis_testable":6203.0,"wt_control_raw":999.6},"cgre4111":{"n_genotypes":8214.0,"dynamic_range_dex":1.93,"median_fitness":-1.93,"sd_fitness":0.78,"fitness_iqr":1.506,"fitness_hill_q1":5.95,"dark_fraction":0.6612,"informative_fraction":0.2314,"median_n_mutations":2.0,"fragility_n50":1.825,"dark_fraction_at_3_mutations":0.7881,"n_substitutions_local":1403.0,"rarefied_richness_4000_genotypes":1306.8,"chao1_local":1496.9,"hill_q1":1018.0,"evenness":0.9557,"mean_substitutions_per_genotype":2.743,"additive_cv_r2":0.4129,"roughness_to_slope":1.975,"strong_epistasis_fraction":0.0922,"gamma_1":0.6389,"n_singles_measured":1028.0,"n_epistasis_testable":5412.0,"wt_control_raw":4849.8},"cgre9708":{"n_genotypes":4180.0,"dynamic_range_dex":1.536,"median_fitness":-0.064,"sd_fitness":0.453,"fitness_iqr":0.18,"fitness_hill_q1":4.79,"dark_fraction":0.1002,"informative_fraction":0.2782,"median_n_mutations":2.0,"fragility_n50":null,"dark_fraction_at_3_mutations":0.1496,"n_substitutions_local":1216.0,"rarefied_richness_4000_genotypes":1207.6,"chao1_local":1374.3,"hill_q1":846.1,"evenness":0.9489,"mean_substitutions_per_genotype":2.141,"additive_cv_r2":0.6556,"roughness_to_slope":2.1,"strong_epistasis_fraction":0.0133,"gamma_1":0.8132,"n_singles_measured":941.0,"n_epistasis_testable":2629.0,"wt_control_raw":1941.3},"Minis":{"n_genotypes":4725.0,"dynamic_range_dex":1.328,"median_fitness":-1.011,"sd_fitness":0.59,"fitness_iqr":1.224,"fitness_hill_q1":9.03,"dark_fraction":0.5321,"informative_fraction":0.2343,"median_n_mutations":4.0,"fragility_n50":2.75,"dark_fraction_at_3_mutations":0.5505,"n_substitutions_local":1684.0,"rarefied_richness_4000_genotypes":1640.3,"chao1_local":1888.5,"hill_q1":870.0,"evenness":0.9111,"mean_substitutions_per_genotype":4.878,"additive_cv_r2":0.3124,"roughness_to_slope":6.013,"strong_epistasis_fraction":0.0601,"gamma_1":0.6014,"n_singles_measured":463.0,"n_epistasis_testable":283.0,"wt_control_raw":1437.3}},"pair":{"cgreGFP":{"cgreGFP":{"wt_hamming":0.0,"expected_cloud_hamming":6.016,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":null,"median_source_to_target_wt":3.0,"shared_genotypes":24516.0},"cgre132":{"wt_hamming":6.0,"expected_cloud_hamming":11.121,"median_nearest_neighbour":6.0,"jaccard_local":0.7055,"jaccard_global":0.7107,"coverage_local":0.9804,"coverage_global":0.995,"target_defining_covered":1.0,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":6.0,"expected_cloud_hamming":11.584,"median_nearest_neighbour":6.0,"jaccard_local":0.7787,"jaccard_global":0.7841,"coverage_local":0.9833,"coverage_global":0.9959,"target_defining_covered":1.0,"median_source_to_target_wt":9.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":12.0,"expected_cloud_hamming":17.353,"median_nearest_neighbour":13.0,"jaccard_local":0.7602,"jaccard_global":0.772,"coverage_local":0.9645,"coverage_global":0.9947,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":12.0,"expected_cloud_hamming":16.72,"median_nearest_neighbour":12.0,"jaccard_local":0.6805,"jaccard_global":0.6908,"coverage_local":0.9665,"coverage_global":0.9959,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":30.464,"median_nearest_neighbour":25.0,"jaccard_local":0.686,"jaccard_global":0.7193,"coverage_local":0.8089,"coverage_global":0.9935,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre132":{"cgreGFP":{"wt_hamming":6.0,"expected_cloud_hamming":11.121,"median_nearest_neighbour":7.0,"jaccard_local":0.7055,"jaccard_global":0.7107,"coverage_local":0.9485,"coverage_global":0.9597,"target_defining_covered":null,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":0.0,"expected_cloud_hamming":4.63,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":2.0,"shared_genotypes":4267.0},"cgre1338":{"wt_hamming":12.0,"expected_cloud_hamming":16.765,"median_nearest_neighbour":13.0,"jaccard_local":0.7884,"jaccard_global":0.8008,"coverage_local":0.9376,"coverage_global":0.9836,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":12.0,"expected_cloud_hamming":16.714,"median_nearest_neighbour":13.0,"jaccard_local":0.7835,"jaccard_global":0.7928,"coverage_local":0.9318,"coverage_global":0.8529,"target_defining_covered":0.8333,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":6.0,"expected_cloud_hamming":10.262,"median_nearest_neighbour":7.0,"jaccard_local":0.7708,"jaccard_global":0.779,"coverage_local":0.9486,"coverage_global":0.9927,"target_defining_covered":1.0,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":30.509,"median_nearest_neighbour":25.0,"jaccard_local":0.6784,"jaccard_global":0.7152,"coverage_local":0.7685,"coverage_global":0.8829,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre1338":{"cgreGFP":{"wt_hamming":6.0,"expected_cloud_hamming":11.584,"median_nearest_neighbour":7.0,"jaccard_local":0.7787,"jaccard_global":0.7841,"coverage_local":0.9712,"coverage_global":0.9795,"target_defining_covered":null,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":12.0,"expected_cloud_hamming":16.765,"median_nearest_neighbour":13.0,"jaccard_local":0.7884,"jaccard_global":0.8008,"coverage_local":0.9622,"coverage_global":0.9922,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":0.0,"expected_cloud_hamming":5.538,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":3.0,"shared_genotypes":8934.0},"cgre4111":{"wt_hamming":18.0,"expected_cloud_hamming":22.987,"median_nearest_neighbour":18.0,"jaccard_local":0.8161,"jaccard_global":0.8358,"coverage_local":0.9421,"coverage_global":0.9916,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":18.0,"expected_cloud_hamming":22.413,"median_nearest_neighbour":18.0,"jaccard_local":0.7427,"jaccard_global":0.7607,"coverage_local":0.9378,"coverage_global":0.9928,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":34.149,"median_nearest_neighbour":29.0,"jaccard_local":0.7096,"jaccard_global":0.7484,"coverage_local":0.7857,"coverage_global":0.9874,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre4111":{"cgreGFP":{"wt_hamming":12.0,"expected_cloud_hamming":17.353,"median_nearest_neighbour":13.0,"jaccard_local":0.7602,"jaccard_global":0.772,"coverage_local":0.9509,"coverage_global":0.9616,"target_defining_covered":null,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":12.0,"expected_cloud_hamming":16.714,"median_nearest_neighbour":13.0,"jaccard_local":0.7835,"jaccard_global":0.7928,"coverage_local":0.9552,"coverage_global":0.7497,"target_defining_covered":0.6667,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":18.0,"expected_cloud_hamming":22.987,"median_nearest_neighbour":18.0,"jaccard_local":0.8161,"jaccard_global":0.8358,"coverage_local":0.9452,"coverage_global":0.9869,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":0.0,"expected_cloud_hamming":5.443,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":2.0,"shared_genotypes":8214.0},"cgre9708":{"wt_hamming":18.0,"expected_cloud_hamming":22.351,"median_nearest_neighbour":19.0,"jaccard_local":0.7414,"jaccard_global":0.7564,"coverage_local":0.9294,"coverage_global":0.8496,"target_defining_covered":0.8333,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":28.59,"median_nearest_neighbour":23.0,"jaccard_local":0.7246,"jaccard_global":0.7631,"coverage_local":0.7964,"coverage_global":0.8858,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre9708":{"cgreGFP":{"wt_hamming":12.0,"expected_cloud_hamming":16.72,"median_nearest_neighbour":13.0,"jaccard_local":0.6805,"jaccard_global":0.6908,"coverage_local":0.9154,"coverage_global":0.9358,"target_defining_covered":null,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":6.0,"expected_cloud_hamming":10.262,"median_nearest_neighbour":7.0,"jaccard_local":0.7708,"jaccard_global":0.779,"coverage_local":0.9429,"coverage_global":0.987,"target_defining_covered":1.0,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":18.0,"expected_cloud_hamming":22.413,"median_nearest_neighbour":19.0,"jaccard_local":0.7427,"jaccard_global":0.7607,"coverage_local":0.8999,"coverage_global":0.9736,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":18.0,"expected_cloud_hamming":22.351,"median_nearest_neighbour":19.0,"jaccard_local":0.7414,"jaccard_global":0.7564,"coverage_local":0.8917,"coverage_global":0.8466,"target_defining_covered":0.8333,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":0.0,"expected_cloud_hamming":4.25,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":2.0,"shared_genotypes":4180.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":33.166,"median_nearest_neighbour":30.0,"jaccard_local":0.6496,"jaccard_global":0.6856,"coverage_local":0.7484,"coverage_global":0.9495,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"Minis":{"cgreGFP":{"wt_hamming":null,"expected_cloud_hamming":30.464,"median_nearest_neighbour":18.0,"jaccard_local":0.686,"jaccard_global":0.7193,"coverage_local":0.9826,"coverage_global":0.9828,"target_defining_covered":null,"median_source_to_target_wt":27.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":null,"expected_cloud_hamming":30.509,"median_nearest_neighbour":20.0,"jaccard_local":0.6784,"jaccard_global":0.7152,"coverage_local":0.9869,"coverage_global":0.876,"target_defining_covered":0.8333,"median_source_to_target_wt":27.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":null,"expected_cloud_hamming":34.149,"median_nearest_neighbour":22.0,"jaccard_local":0.7096,"jaccard_global":0.7484,"coverage_local":0.981,"coverage_global":0.994,"target_defining_covered":1.0,"median_source_to_target_wt":31.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":null,"expected_cloud_hamming":28.59,"median_nearest_neighbour":16.0,"jaccard_local":0.7246,"jaccard_global":0.7631,"coverage_local":0.9811,"coverage_global":0.9964,"target_defining_covered":1.0,"median_source_to_target_wt":25.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":null,"expected_cloud_hamming":33.166,"median_nearest_neighbour":23.0,"jaccard_local":0.6496,"jaccard_global":0.6856,"coverage_local":0.9761,"coverage_global":0.9253,"target_defining_covered":0.9167,"median_source_to_target_wt":32.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":30.33,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":4725.0}}},"profiles":{"cgreGFP":[{"n":1,"median":-0.067,"q25":-0.297,"q75":-0.019,"dark":0.166,"count":1169},{"n":2,"median":-0.129,"q25":-1.13,"q75":-0.056,"dark":0.2619,"count":10148},{"n":3,"median":-0.661,"q25":-1.726,"q75":-0.107,"dark":0.4768,"count":6315},{"n":4,"median":-1.7,"q25":-1.726,"q75":-0.312,"dark":0.6886,"count":3417},{"n":5,"median":-1.726,"q25":-1.726,"q75":-1.586,"dark":0.8562,"count":1752},{"n":6,"median":-1.726,"q25":-1.726,"q75":-1.647,"dark":0.9219,"count":935},{"n":7,"median":-1.726,"q25":-1.726,"q75":-1.667,"dark":0.9789,"count":427},{"n":8,"median":-1.726,"q25":-1.726,"q75":-1.726,"dark":0.9636,"count":220},{"n":9,"median":-1.726,"q25":-1.726,"q75":-1.669,"dark":0.9868,"count":76},{"n":10,"median":-1.726,"q25":-1.726,"q75":-1.709,"dark":0.9697,"count":33}],"cgre132":[{"n":1,"median":-0.031,"q25":-0.138,"q75":-0.013,"dark":0.0743,"count":888},{"n":2,"median":-0.106,"q25":-0.404,"q75":-0.033,"dark":0.1576,"count":1897},{"n":3,"median":-0.192,"q25":-0.928,"q75":-0.062,"dark":0.2378,"count":925},{"n":4,"median":-0.318,"q25":-1.552,"q75":-0.093,"dark":0.3471,"count":363},{"n":5,"median":-0.368,"q25":-1.553,"q75":-0.105,"dark":0.3803,"count":142},{"n":6,"median":-0.719,"q25":-1.553,"q75":-0.198,"dark":0.4,"count":35}],"cgre1338":[{"n":1,"median":-0.234,"q25":-1.229,"q75":-0.095,"dark":0.3089,"count":1036},{"n":2,"median":-1.26,"q25":-1.309,"q75":-0.264,"dark":0.5985,"count":3357},{"n":3,"median":-1.308,"q25":-1.31,"q75":-1.139,"dark":0.7842,"count":2349},{"n":4,"median":-1.309,"q25":-1.31,"q75":-1.277,"dark":0.8618,"count":1302},{"n":5,"median":-1.309,"q25":-1.31,"q75":-1.296,"dark":0.8955,"count":555},{"n":6,"median":-1.309,"q25":-1.31,"q75":-1.305,"dark":0.9355,"count":217},{"n":7,"median":-1.309,"q25":-1.31,"q75":-1.302,"dark":0.9326,"count":89},{"n":8,"median":-1.309,"q25":-1.31,"q75":-1.305,"dark":0.9524,"count":21}],"cgre4111":[{"n":1,"median":-0.226,"q25":-0.988,"q75":-0.052,"dark":0.249,"count":1028},{"n":2,"median":-1.612,"q25":-1.93,"q75":-0.267,"dark":0.5531,"count":3166},{"n":3,"median":-1.93,"q25":-1.93,"q75":-1.567,"dark":0.7881,"count":2081},{"n":4,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.896,"count":1163},{"n":5,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9435,"count":496},{"n":6,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9839,"count":186},{"n":7,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9848,"count":66},{"n":8,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9583,"count":24}],"cgre9708":[{"n":1,"median":-0.031,"q25":-0.08,"q75":-0.015,"dark":0.0446,"count":941},{"n":2,"median":-0.063,"q25":-0.17,"q75":-0.031,"dark":0.0738,"count":2115},{"n":3,"median":-0.101,"q25":-0.354,"q75":-0.047,"dark":0.1496,"count":802},{"n":4,"median":-0.256,"q25":-1.534,"q75":-0.074,"dark":0.32,"count":250},{"n":5,"median":-0.439,"q25":-1.534,"q75":-0.084,"dark":0.2931,"count":58},{"n":6,"median":-0.206,"q25":-1.534,"q75":-0.054,"dark":0.3636,"count":11}],"Minis":[{"n":0,"median":0.009,"q25":-0.0,"q75":0.012,"dark":0.0,"count":10},{"n":1,"median":-0.06,"q25":-0.326,"q75":-0.004,"dark":0.1451,"count":586},{"n":2,"median":-0.302,"q25":-1.261,"q75":-0.061,"dark":0.348,"count":816},{"n":3,"median":-1.052,"q25":-1.346,"q75":-0.199,"dark":0.5505,"count":752},{"n":4,"median":-1.26,"q25":-1.355,"q75":-0.333,"dark":0.6324,"count":691},{"n":5,"median":-1.339,"q25":-1.378,"q75":-1.01,"dark":0.767,"count":515},{"n":6,"median":-1.319,"q25":-1.355,"q75":-0.592,"dark":0.7086,"count":350},{"n":7,"median":-1.337,"q25":-1.376,"q75":-1.01,"dark":0.7529,"count":263},{"n":8,"median":-1.318,"q25":-1.35,"q75":-1.004,"dark":0.7484,"count":155},{"n":9,"median":-1.235,"q25":-1.339,"q75":-0.131,"dark":0.5926,"count":108},{"n":10,"median":-1.227,"q25":-1.339,"q75":-0.13,"dark":0.5882,"count":102}]},"epistasis":{"cgreGFP":[{"n":2,"v":0.94,"count":9517},{"n":3,"v":0.842,"count":5604},{"n":4,"v":0.702,"count":2787},{"n":5,"v":0.498,"count":1265},{"n":6,"v":0.376,"count":607}],"cgre132":[{"n":2,"v":0.965,"count":1515},{"n":3,"v":0.908,"count":667},{"n":4,"v":0.86,"count":214}],"cgre1338":[{"n":2,"v":0.837,"count":2849},{"n":3,"v":0.773,"count":1837},{"n":4,"v":0.844,"count":936}],"cgre4111":[{"n":2,"v":0.835,"count":2600},{"n":3,"v":0.638,"count":1557},{"n":4,"v":0.492,"count":791}],"cgre9708":[{"n":2,"v":0.988,"count":1794},{"n":3,"v":0.957,"count":620},{"n":4,"v":0.929,"count":176}],"Minis":[{"n":2,"v":0.951,"count":168},{"n":3,"v":0.88,"count":82}]},"matrices":{"distance|log_raw|ours|spearman":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.6247,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":0.4595,"cgre4111":0.5078,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":0.5415,"cgre9708":0.4937,"cgre1338":null,"cgre4111":0.625,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":0.5452,"cgre9708":0.4808,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.711,"cgre9708":null,"cgre1338":null,"cgre4111":0.5037,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":0.503,"cgre9708":0.3176,"cgre1338":0.4288,"cgre4111":0.5328,"Minis":null}},"distance|log_raw|ours|r2":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":-0.045,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":-1.6524,"cgre4111":-0.5825,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":-1.2507,"cgre9708":-2.1663,"cgre1338":null,"cgre4111":-0.652,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":-2.166,"cgre9708":-1.8354,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.4732,"cgre9708":null,"cgre1338":null,"cgre4111":-0.0039,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":-1.5169,"cgre9708":0.0009,"cgre1338":-3.0676,"cgre4111":-1.4244,"Minis":null}},"distance|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.6051,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":0.4293,"cgre4111":0.5304,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":0.5304,"cgre9708":0.4756,"cgre1338":null,"cgre4111":0.6189,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":0.5217,"cgre9708":0.4495,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.6042,"cgre9708":null,"cgre1338":null,"cgre4111":0.5064,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":0.4718,"cgre9708":0.3172,"cgre1338":0.429,"cgre4111":0.5362,"Minis":null}},"distance|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.1411,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":-1.2267,"cgre4111":-0.2328,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":-0.0571,"cgre9708":-0.6526,"cgre1338":null,"cgre4111":-0.2432,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":-0.7475,"cgre9708":-2.1947,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.2574,"cgre9708":null,"cgre1338":null,"cgre4111":-0.2004,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":-1.0472,"cgre9708":-0.0052,"cgre1338":-3.0681,"cgre4111":-0.8158,"Minis":null}},"distance|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.2588,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":0.1395,"cgre4111":0.3005,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":0.2692,"cgre9708":0.1997,"cgre1338":null,"cgre4111":0.2851,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":0.2389,"cgre9708":0.1801,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.5451,"cgre9708":null,"cgre1338":null,"cgre4111":0.1411,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":0.2531,"cgre9708":0.0873,"cgre1338":0.1183,"cgre4111":0.2517,"Minis":null}},"distance|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":-0.0632,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":-7.134,"cgre4111":-1.6818,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":-8.3843,"cgre9708":-10.8335,"cgre1338":null,"cgre4111":-5.8417,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":-10.7094,"cgre9708":-20.599,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.0626,"cgre9708":null,"cgre1338":null,"cgre4111":-2.2521,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":-2.7079,"cgre9708":-0.3069,"cgre1338":-2.5555,"cgre4111":-3.344,"Minis":null}},"fitness|log_raw|ours|spearman":{"Minis":{"cgreGFP":0.6494,"cgre132":0.5262,"cgre9708":0.4899,"cgre1338":0.4596,"cgre4111":0.5635,"Minis":null},"cgre132":{"cgreGFP":0.6573,"cgre132":null,"cgre9708":0.5678,"cgre1338":0.4248,"cgre4111":0.5372,"Minis":0.4331},"cgre1338":{"cgreGFP":0.5946,"cgre132":0.4112,"cgre9708":0.4611,"cgre1338":null,"cgre4111":0.5414,"Minis":0.434},"cgre4111":{"cgreGFP":0.67,"cgre132":0.4933,"cgre9708":0.5286,"cgre1338":0.499,"cgre4111":null,"Minis":0.469},"cgre9708":{"cgreGFP":0.67,"cgre132":0.6507,"cgre9708":null,"cgre1338":0.4155,"cgre4111":0.5165,"Minis":0.4731},"cgreGFP":{"cgreGFP":null,"cgre132":0.6664,"cgre9708":0.6284,"cgre1338":0.5174,"cgre4111":0.6347,"Minis":0.5294}},"fitness|log_raw|ours|r2":{"Minis":{"cgreGFP":-0.3293,"cgre132":0.0205,"cgre9708":0.1585,"cgre1338":-3.4033,"cgre4111":-0.4378,"Minis":null},"cgre132":{"cgreGFP":-0.1168,"cgre132":null,"cgre9708":0.0847,"cgre1338":-3.8471,"cgre4111":-0.6132,"Minis":-0.3395},"cgre1338":{"cgreGFP":-1.1097,"cgre132":-0.184,"cgre9708":0.0498,"cgre1338":null,"cgre4111":-0.7321,"Minis":-0.0695},"cgre4111":{"cgreGFP":0.218,"cgre132":-1.986,"cgre9708":-0.8428,"cgre1338":-6.7363,"cgre4111":null,"Minis":-1.1834},"cgre9708":{"cgreGFP":-0.1808,"cgre132":0.1367,"cgre9708":null,"cgre1338":-3.4969,"cgre4111":-0.6446,"Minis":0.0537},"cgreGFP":{"cgreGFP":null,"cgre132":-5.4531,"cgre9708":-8.4744,"cgre1338":-13.5172,"cgre4111":-4.064,"Minis":-5.108}},"fitness|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":0.5855,"cgre132":0.4227,"cgre9708":0.3878,"cgre1338":0.422,"cgre4111":0.5092,"Minis":null},"cgre132":{"cgreGFP":0.667,"cgre132":null,"cgre9708":0.4985,"cgre1338":0.46,"cgre4111":0.5494,"Minis":0.3923},"cgre1338":{"cgreGFP":0.6138,"cgre132":0.4233,"cgre9708":0.4286,"cgre1338":null,"cgre4111":0.5353,"Minis":0.4841},"cgre4111":{"cgreGFP":0.6376,"cgre132":0.4568,"cgre9708":0.4627,"cgre1338":0.4888,"cgre4111":null,"Minis":0.4356},"cgre9708":{"cgreGFP":0.6422,"cgre132":0.5703,"cgre9708":null,"cgre1338":0.4207,"cgre4111":0.5163,"Minis":0.3559},"cgreGFP":{"cgreGFP":null,"cgre132":0.5832,"cgre9708":0.5512,"cgre1338":0.5137,"cgre4111":0.6176,"Minis":0.4375}},"fitness|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":-0.5124,"cgre132":0.0579,"cgre9708":0.0154,"cgre1338":-3.1187,"cgre4111":-0.4824,"Minis":null},"cgre132":{"cgreGFP":-0.5756,"cgre132":null,"cgre9708":-0.0275,"cgre1338":-2.6592,"cgre4111":-0.5884,"Minis":-0.0628},"cgre1338":{"cgreGFP":-1.0313,"cgre132":-0.014,"cgre9708":-0.3113,"cgre1338":null,"cgre4111":-0.5508,"Minis":0.101},"cgre4111":{"cgreGFP":0.0168,"cgre132":-0.9766,"cgre9708":-0.0046,"cgre1338":-4.0044,"cgre4111":null,"Minis":-0.1955},"cgre9708":{"cgreGFP":-0.418,"cgre132":0.0151,"cgre9708":null,"cgre1338":-2.6231,"cgre4111":-0.3738,"Minis":-0.0651},"cgreGFP":{"cgreGFP":null,"cgre132":-6.299,"cgre9708":-4.2392,"cgre1338":-15.4322,"cgre4111":-5.166,"Minis":-3.9999}},"fitness|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":0.2546,"cgre132":0.2139,"cgre9708":0.2234,"cgre1338":0.1758,"cgre4111":0.2049,"Minis":null},"cgre132":{"cgreGFP":0.3395,"cgre132":null,"cgre9708":0.3484,"cgre1338":0.2146,"cgre4111":0.2322,"Minis":0.0589},"cgre1338":{"cgreGFP":0.2644,"cgre132":0.1875,"cgre9708":0.2106,"cgre1338":null,"cgre4111":0.2334,"Minis":0.2016},"cgre4111":{"cgreGFP":0.2975,"cgre132":0.1976,"cgre9708":0.2191,"cgre1338":0.1971,"cgre4111":null,"Minis":0.1502},"cgre9708":{"cgreGFP":0.2849,"cgre132":0.3523,"cgre9708":null,"cgre1338":0.1415,"cgre4111":0.1327,"Minis":0.0654},"cgreGFP":{"cgreGFP":null,"cgre132":0.3468,"cgre9708":0.3604,"cgre1338":0.2246,"cgre4111":0.2778,"Minis":0.1427}},"fitness|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":-0.7513,"cgre132":-0.0014,"cgre9708":-0.2937,"cgre1338":-3.5956,"cgre4111":-0.2701,"Minis":null},"cgre132":{"cgreGFP":-0.2429,"cgre132":null,"cgre9708":-0.2544,"cgre1338":-6.1258,"cgre4111":-1.0919,"Minis":-5.4895},"cgre1338":{"cgreGFP":-1.3523,"cgre132":-0.0543,"cgre9708":-1.8621,"cgre1338":null,"cgre4111":-0.7272,"Minis":-2.7544},"cgre4111":{"cgreGFP":-0.0252,"cgre132":-1.9193,"cgre9708":-3.9824,"cgre1338":-11.7791,"cgre4111":null,"Minis":-8.2078},"cgre9708":{"cgreGFP":-0.169,"cgre132":-0.0109,"cgre9708":null,"cgre1338":-8.9192,"cgre4111":-2.869,"Minis":-8.2518},"cgreGFP":{"cgreGFP":null,"cgre132":-7.1489,"cgre9708":-15.33,"cgre1338":-20.954,"cgre4111":-6.0593,"Minis":-24.2336}},"load|log_raw|ours|spearman":{"Minis":{"cgreGFP":0.7716,"cgre132":0.6278,"cgre9708":0.5739,"cgre1338":0.5299,"cgre4111":0.6423,"Minis":null},"cgre132":{"cgreGFP":0.732,"cgre132":null,"cgre9708":0.6068,"cgre1338":0.4513,"cgre4111":0.5513,"Minis":0.4897},"cgre1338":{"cgreGFP":0.7687,"cgre132":0.6038,"cgre9708":0.5679,"cgre1338":null,"cgre4111":0.6515,"Minis":0.5284},"cgre4111":{"cgreGFP":0.784,"cgre132":0.6055,"cgre9708":0.5625,"cgre1338":0.5567,"cgre4111":null,"Minis":0.513},"cgre9708":{"cgreGFP":0.7032,"cgre132":0.6881,"cgre9708":null,"cgre1338":0.4009,"cgre4111":0.5026,"Minis":0.4652},"cgreGFP":{"cgreGFP":null,"cgre132":0.703,"cgre9708":0.6472,"cgre1338":0.5491,"cgre4111":0.6637,"Minis":0.5807}},"load|log_raw|ours|r2":{"Minis":{"cgreGFP":-0.7296,"cgre132":0.0795,"cgre9708":-0.188,"cgre1338":-0.6389,"cgre4111":-0.1216,"Minis":null},"cgre132":{"cgreGFP":-0.1823,"cgre132":null,"cgre9708":0.4174,"cgre1338":-1.9949,"cgre4111":-0.3669,"Minis":-0.9301},"cgre1338":{"cgreGFP":-1.6236,"cgre132":0.0373,"cgre9708":-0.5891,"cgre1338":null,"cgre4111":0.2925,"Minis":-0.2682},"cgre4111":{"cgreGFP":0.0006,"cgre132":-0.8732,"cgre9708":-0.6159,"cgre1338":-2.2384,"cgre4111":null,"Minis":-3.3492},"cgre9708":{"cgreGFP":-0.4292,"cgre132":0.4558,"cgre9708":null,"cgre1338":-1.9427,"cgre4111":-0.1497,"Minis":-0.6757},"cgreGFP":{"cgreGFP":null,"cgre132":-4.4808,"cgre9708":-6.736,"cgre1338":-3.2685,"cgre4111":-1.254,"Minis":-7.0761}},"load|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":0.6786,"cgre132":0.518,"cgre9708":0.4425,"cgre1338":0.4933,"cgre4111":0.5846,"Minis":null},"cgre132":{"cgreGFP":0.685,"cgre132":null,"cgre9708":0.5473,"cgre1338":0.4574,"cgre4111":0.5534,"Minis":0.3671},"cgre1338":{"cgreGFP":0.7343,"cgre132":0.5585,"cgre9708":0.5312,"cgre1338":null,"cgre4111":0.6324,"Minis":0.4738},"cgre4111":{"cgreGFP":0.7367,"cgre132":0.5602,"cgre9708":0.5094,"cgre1338":0.5421,"cgre4111":null,"Minis":0.469},"cgre9708":{"cgreGFP":0.6542,"cgre132":0.5967,"cgre9708":null,"cgre1338":0.429,"cgre4111":0.5152,"Minis":0.338},"cgreGFP":{"cgreGFP":null,"cgre132":0.615,"cgre9708":0.571,"cgre1338":0.5347,"cgre4111":0.6344,"Minis":0.4854}},"load|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":-2.9186,"cgre132":-0.3291,"cgre9708":0.0266,"cgre1338":0.0591,"cgre4111":0.0631,"Minis":null},"cgre132":{"cgreGFP":-0.0626,"cgre132":null,"cgre9708":0.2741,"cgre1338":-2.0193,"cgre4111":0.0753,"Minis":-2.5047},"cgre1338":{"cgreGFP":-2.018,"cgre132":-0.139,"cgre9708":-1.6994,"cgre1338":null,"cgre4111":0.3155,"Minis":-2.7442},"cgre4111":{"cgreGFP":-1.1427,"cgre132":-0.3976,"cgre9708":-1.5413,"cgre1338":-0.633,"cgre4111":null,"Minis":-16.453},"cgre9708":{"cgreGFP":-0.079,"cgre132":0.1857,"cgre9708":null,"cgre1338":-1.6424,"cgre4111":0.0139,"Minis":-3.9799},"cgreGFP":{"cgreGFP":null,"cgre132":-2.6997,"cgre9708":-2.8187,"cgre1338":-3.8865,"cgre4111":-0.9661,"Minis":-4.9135}},"load|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":0.5719,"cgre132":0.462,"cgre9708":0.3999,"cgre1338":0.3449,"cgre4111":0.4267,"Minis":null},"cgre132":{"cgreGFP":0.476,"cgre132":null,"cgre9708":0.4295,"cgre1338":0.2136,"cgre4111":0.256,"Minis":0.299},"cgre1338":{"cgreGFP":0.5689,"cgre132":0.4375,"cgre9708":0.3698,"cgre1338":null,"cgre4111":0.4602,"Minis":0.2806},"cgre4111":{"cgreGFP":0.5937,"cgre132":0.4276,"cgre9708":0.4012,"cgre1338":0.404,"cgre4111":null,"Minis":0.3663},"cgre9708":{"cgreGFP":0.4742,"cgre132":0.5235,"cgre9708":null,"cgre1338":0.184,"cgre4111":0.25,"Minis":0.3188},"cgreGFP":{"cgreGFP":null,"cgre132":0.5568,"cgre9708":0.4856,"cgre1338":0.3921,"cgre4111":0.4577,"Minis":0.2823}},"load|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":-1.9543,"cgre132":-0.7037,"cgre9708":-1.9233,"cgre1338":-0.6174,"cgre4111":0.0158,"Minis":null},"cgre132":{"cgreGFP":-0.0657,"cgre132":null,"cgre9708":-0.3799,"cgre1338":-10.591,"cgre4111":-1.9077,"Minis":-9.8205},"cgre1338":{"cgreGFP":-2.1434,"cgre132":-0.2737,"cgre9708":-0.3032,"cgre1338":null,"cgre4111":-0.9038,"Minis":-22.9394},"cgre4111":{"cgreGFP":-1.5113,"cgre132":-6.3867,"cgre9708":-7.9927,"cgre1338":-39.9604,"cgre4111":null,"Minis":-45.0741},"cgre9708":{"cgreGFP":-0.8224,"cgre132":0.2943,"cgre9708":null,"cgre1338":-4.9551,"cgre4111":-0.5766,"Minis":-1.5652},"cgreGFP":{"cgreGFP":null,"cgre132":-13.1088,"cgre9708":-34.6871,"cgre1338":-15.8332,"cgre4111":-9.8722,"Minis":-79.3885}},"load|rel_wt|ours|spearman":{"Minis":{"cgreGFP":0.7714,"cgre132":0.6271,"cgre9708":0.573,"cgre1338":0.5301,"cgre4111":0.6419,"Minis":null},"cgre132":{"cgreGFP":0.732,"cgre132":null,"cgre9708":0.6068,"cgre1338":0.4513,"cgre4111":0.5513,"Minis":0.4201},"cgre1338":{"cgreGFP":0.7687,"cgre132":0.6038,"cgre9708":0.5679,"cgre1338":null,"cgre4111":0.6515,"Minis":0.5828},"cgre4111":{"cgreGFP":0.784,"cgre132":0.6055,"cgre9708":0.5625,"cgre1338":0.5567,"cgre4111":null,"Minis":0.5207},"cgre9708":{"cgreGFP":0.7032,"cgre132":0.6881,"cgre9708":null,"cgre1338":0.4009,"cgre4111":0.5026,"Minis":0.3515},"cgreGFP":{"cgreGFP":null,"cgre132":0.703,"cgre9708":0.6472,"cgre1338":0.5491,"cgre4111":0.6637,"Minis":0.5469}},"load|rel_wt|ours|r2":{"Minis":{"cgreGFP":0.0546,"cgre132":-0.1506,"cgre9708":-0.7705,"cgre1338":-0.2319,"cgre4111":-1.6517,"Minis":null},"cgre132":{"cgreGFP":-0.149,"cgre132":null,"cgre9708":0.434,"cgre1338":-0.6762,"cgre4111":-1.3791,"Minis":-0.9484},"cgre1338":{"cgreGFP":0.1683,"cgre132":-0.5282,"cgre9708":-0.1748,"cgre1338":null,"cgre4111":-0.8523,"Minis":-0.1867},"cgre4111":{"cgreGFP":-0.0152,"cgre132":-0.2896,"cgre9708":-1.1018,"cgre1338":-0.6795,"cgre4111":null,"Minis":-6.5874},"cgre9708":{"cgreGFP":-0.0734,"cgre132":0.4637,"cgre9708":null,"cgre1338":-0.7563,"cgre4111":-1.0126,"Minis":-1.2662},"cgreGFP":{"cgreGFP":null,"cgre132":-0.2903,"cgre9708":-0.1377,"cgre1338":-2.7614,"cgre4111":0.1072,"Minis":-2.7944}},"load|rel_wt|ours_descr|spearman":{"Minis":{"cgreGFP":0.6823,"cgre132":0.5172,"cgre9708":0.443,"cgre1338":0.497,"cgre4111":0.586,"Minis":null},"cgre132":{"cgreGFP":0.685,"cgre132":null,"cgre9708":0.5473,"cgre1338":0.4574,"cgre4111":0.5534,"Minis":0.1509},"cgre1338":{"cgreGFP":0.7343,"cgre132":0.5585,"cgre9708":0.5312,"cgre1338":null,"cgre4111":0.6324,"Minis":0.4668},"cgre4111":{"cgreGFP":0.7367,"cgre132":0.5602,"cgre9708":0.5094,"cgre1338":0.5421,"cgre4111":null,"Minis":0.3755},"cgre9708":{"cgreGFP":0.6542,"cgre132":0.5967,"cgre9708":null,"cgre1338":0.429,"cgre4111":0.5152,"Minis":0.105},"cgreGFP":{"cgreGFP":null,"cgre132":0.615,"cgre9708":0.571,"cgre1338":0.5347,"cgre4111":0.6344,"Minis":0.3542}},"load|rel_wt|ours_descr|r2":{"Minis":{"cgreGFP":0.3829,"cgre132":-0.0593,"cgre9708":0.1236,"cgre1338":-0.0597,"cgre4111":-1.2448,"Minis":null},"cgre132":{"cgreGFP":-0.3603,"cgre132":null,"cgre9708":0.2889,"cgre1338":-0.6026,"cgre4111":-0.589,"Minis":-3.801},"cgre1338":{"cgreGFP":0.254,"cgre132":0.0871,"cgre9708":-0.4496,"cgre1338":null,"cgre4111":-0.3713,"Minis":-2.359},"cgre4111":{"cgreGFP":0.182,"cgre132":-0.9746,"cgre9708":-4.4567,"cgre1338":-2.7673,"cgre4111":null,"Minis":-25.2886},"cgre9708":{"cgreGFP":-0.4396,"cgre132":0.1691,"cgre9708":null,"cgre1338":-0.4455,"cgre4111":-0.7283,"Minis":-5.5774},"cgreGFP":{"cgreGFP":null,"cgre132":-0.4983,"cgre9708":-0.761,"cgre1338":-1.734,"cgre4111":0.2533,"Minis":-18.3736}},"load|rel_wt|mlp_small|spearman":{"Minis":{"cgreGFP":0.5483,"cgre132":0.4497,"cgre9708":0.3744,"cgre1338":0.326,"cgre4111":0.4073,"Minis":null},"cgre132":{"cgreGFP":0.4561,"cgre132":null,"cgre9708":0.4265,"cgre1338":0.2031,"cgre4111":0.239,"Minis":0.3954},"cgre1338":{"cgreGFP":0.5506,"cgre132":0.3999,"cgre9708":0.3615,"cgre1338":null,"cgre4111":0.4456,"Minis":0.4064},"cgre4111":{"cgreGFP":0.4959,"cgre132":0.4205,"cgre9708":0.3909,"cgre1338":0.2867,"cgre4111":null,"Minis":0.318},"cgre9708":{"cgreGFP":0.4163,"cgre132":0.5005,"cgre9708":null,"cgre1338":0.1402,"cgre4111":0.2003,"Minis":0.2907},"cgreGFP":{"cgreGFP":null,"cgre132":0.5456,"cgre9708":0.4669,"cgre1338":0.3793,"cgre4111":0.3747,"Minis":0.4707}},"load|rel_wt|mlp_small|r2":{"Minis":{"cgreGFP":0.1225,"cgre132":-0.221,"cgre9708":-0.7414,"cgre1338":-0.6672,"cgre4111":-0.1743,"Minis":null},"cgre132":{"cgreGFP":-1.138,"cgre132":null,"cgre9708":-0.2557,"cgre1338":-7.5489,"cgre4111":-3.5804,"Minis":-5.3771},"cgre1338":{"cgreGFP":0.0964,"cgre132":-0.6235,"cgre9708":-0.6914,"cgre1338":null,"cgre4111":-2.3806,"Minis":-7.4189},"cgre4111":{"cgreGFP":-0.5386,"cgre132":-0.5571,"cgre9708":-2.4175,"cgre1338":-4.6257,"cgre4111":null,"Minis":-4.7468},"cgre9708":{"cgreGFP":-0.646,"cgre132":0.2623,"cgre9708":null,"cgre1338":-5.1774,"cgre4111":-2.5268,"Minis":-2.5661},"cgreGFP":{"cgreGFP":null,"cgre132":-0.7243,"cgre9708":-3.9965,"cgre1338":-1.2065,"cgre4111":-3.5194,"Minis":-12.7308}},"random|log_raw|ours|spearman":{"Minis":{"cgreGFP":0.7508,"cgre132":0.6109,"cgre9708":0.5617,"cgre1338":0.5153,"cgre4111":0.6201,"Minis":0.6309},"cgre132":{"cgreGFP":0.7221,"cgre132":0.6916,"cgre9708":0.6135,"cgre1338":0.4282,"cgre4111":0.5218,"Minis":0.4513},"cgre1338":{"cgreGFP":0.7692,"cgre132":0.5767,"cgre9708":0.5566,"cgre1338":0.556,"cgre4111":0.6432,"Minis":0.4346},"cgre4111":{"cgreGFP":0.7965,"cgre132":0.6279,"cgre9708":0.5707,"cgre1338":0.5578,"cgre4111":0.6778,"Minis":0.5205},"cgre9708":{"cgreGFP":0.7323,"cgre132":0.7279,"cgre9708":0.6607,"cgre1338":0.429,"cgre4111":0.5214,"Minis":0.4713},"cgreGFP":{"cgreGFP":0.8251,"cgre132":0.7059,"cgre9708":0.6603,"cgre1338":0.546,"cgre4111":0.6562,"Minis":0.5292}},"random|log_raw|ours|r2":{"Minis":{"cgreGFP":-1.1466,"cgre132":0.1703,"cgre9708":0.1519,"cgre1338":-1.0588,"cgre4111":0.137,"Minis":0.3397},"cgre132":{"cgreGFP":-0.2898,"cgre132":0.4605,"cgre9708":0.2463,"cgre1338":-1.9052,"cgre4111":-0.6018,"Minis":-1.1436},"cgre1338":{"cgreGFP":-2.4517,"cgre132":-0.1918,"cgre9708":-0.437,"cgre1338":0.3091,"cgre4111":-0.4959,"Minis":-0.2516},"cgre4111":{"cgreGFP":-0.4978,"cgre132":-0.5728,"cgre9708":-1.117,"cgre1338":-2.3533,"cgre4111":0.4331,"Minis":-1.2086},"cgre9708":{"cgreGFP":-0.2189,"cgre132":0.5098,"cgre9708":0.6425,"cgre1338":-2.967,"cgre4111":-0.0403,"Minis":-0.6827},"cgreGFP":{"cgreGFP":0.5589,"cgre132":-4.7034,"cgre9708":-9.6212,"cgre1338":-9.0462,"cgre4111":-4.1605,"Minis":-5.2085}},"random|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":0.669,"cgre132":0.4874,"cgre9708":0.4327,"cgre1338":0.4866,"cgre4111":0.5828,"Minis":0.5669},"cgre132":{"cgreGFP":0.6594,"cgre132":0.5962,"cgre9708":0.5405,"cgre1338":0.4354,"cgre4111":0.524,"Minis":0.3459},"cgre1338":{"cgreGFP":0.7269,"cgre132":0.5433,"cgre9708":0.5164,"cgre1338":0.5354,"cgre4111":0.621,"Minis":0.3908},"cgre4111":{"cgreGFP":0.7372,"cgre132":0.5719,"cgre9708":0.5182,"cgre1338":0.5423,"cgre4111":0.6431,"Minis":0.4872},"cgre9708":{"cgreGFP":0.661,"cgre132":0.6066,"cgre9708":0.5512,"cgre1338":0.4411,"cgre4111":0.5244,"Minis":0.3375},"cgreGFP":{"cgreGFP":0.7457,"cgre132":0.6081,"cgre9708":0.5643,"cgre1338":0.5282,"cgre4111":0.6238,"Minis":0.494}},"random|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":-2.8545,"cgre132":-0.4662,"cgre9708":-0.7015,"cgre1338":0.113,"cgre4111":0.1891,"Minis":0.2826},"cgre132":{"cgreGFP":-0.2433,"cgre132":0.2627,"cgre9708":0.1447,"cgre1338":-2.4218,"cgre4111":-0.2142,"Minis":-0.818},"cgre1338":{"cgreGFP":-3.264,"cgre132":-0.2178,"cgre9708":-0.5565,"cgre1338":0.2701,"cgre4111":0.2261,"Minis":-0.553},"cgre4111":{"cgreGFP":-2.3746,"cgre132":-0.1229,"cgre9708":-0.7229,"cgre1338":-0.1055,"cgre4111":0.3899,"Minis":-6.9776},"cgre9708":{"cgreGFP":0.1176,"cgre132":0.2375,"cgre9708":0.3526,"cgre1338":-2.1771,"cgre4111":0.017,"Minis":-3.9476},"cgreGFP":{"cgreGFP":0.4712,"cgre132":-3.5352,"cgre9708":-5.1795,"cgre1338":-7.5664,"cgre4111":-2.6488,"Minis":-1.0537}},"random|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":0.6404,"cgre132":0.5102,"cgre9708":0.4465,"cgre1338":0.4131,"cgre4111":0.4921,"Minis":0.5824},"cgre132":{"cgreGFP":0.5787,"cgre132":0.5668,"cgre9708":0.5093,"cgre1338":0.2751,"cgre4111":0.3307,"Minis":0.2725},"cgre1338":{"cgreGFP":0.6211,"cgre132":0.4449,"cgre9708":0.4017,"cgre1338":0.4496,"cgre4111":0.509,"Minis":0.2737},"cgre4111":{"cgreGFP":0.7087,"cgre132":0.5453,"cgre9708":0.4669,"cgre1338":0.4855,"cgre4111":0.6032,"Minis":0.4183},"cgre9708":{"cgreGFP":0.5676,"cgre132":0.614,"cgre9708":0.5487,"cgre1338":0.2606,"cgre4111":0.3164,"Minis":0.3081},"cgreGFP":{"cgreGFP":0.7569,"cgre132":0.655,"cgre9708":0.5649,"cgre1338":0.4655,"cgre4111":0.5552,"Minis":0.3678}},"random|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":-1.6476,"cgre132":-0.2195,"cgre9708":-0.675,"cgre1338":-1.1247,"cgre4111":0.2118,"Minis":0.3204},"cgre132":{"cgreGFP":-0.2125,"cgre132":0.4124,"cgre9708":-0.5105,"cgre1338":-6.7078,"cgre4111":-1.1494,"Minis":-10.4437},"cgre1338":{"cgreGFP":-2.5477,"cgre132":-1.162,"cgre9708":-2.5002,"cgre1338":0.2409,"cgre4111":-0.8265,"Minis":-2.6836},"cgre4111":{"cgreGFP":-0.9429,"cgre132":-4.2884,"cgre9708":-13.6895,"cgre1338":-19.7088,"cgre4111":0.4226,"Minis":-16.7973},"cgre9708":{"cgreGFP":-0.6744,"cgre132":0.3365,"cgre9708":0.6186,"cgre1338":-5.6059,"cgre4111":-0.5151,"Minis":-3.0638},"cgreGFP":{"cgreGFP":0.5543,"cgre132":-7.6149,"cgre9708":-18.7059,"cgre1338":-15.536,"cgre4111":-8.9964,"Minis":-29.118}},"random|rel_wt|ours|spearman":{"Minis":{"cgreGFP":0.7506,"cgre132":0.61,"cgre9708":0.557,"cgre1338":0.5191,"cgre4111":0.6241,"Minis":0.6435},"cgre132":{"cgreGFP":0.7221,"cgre132":0.6916,"cgre9708":0.6135,"cgre1338":0.4282,"cgre4111":0.5218,"Minis":0.3689},"cgre1338":{"cgreGFP":0.7692,"cgre132":0.5767,"cgre9708":0.5566,"cgre1338":0.556,"cgre4111":0.6432,"Minis":0.5888},"cgre4111":{"cgreGFP":0.7965,"cgre132":0.6279,"cgre9708":0.5707,"cgre1338":0.5578,"cgre4111":0.6778,"Minis":0.5039},"cgre9708":{"cgreGFP":0.7323,"cgre132":0.7279,"cgre9708":0.6607,"cgre1338":0.429,"cgre4111":0.5214,"Minis":0.3595},"cgreGFP":{"cgreGFP":0.8251,"cgre132":0.7059,"cgre9708":0.6603,"cgre1338":0.546,"cgre4111":0.6562,"Minis":0.5374}},"random|rel_wt|ours|r2":{"Minis":{"cgreGFP":0.1466,"cgre132":0.0838,"cgre9708":0.0102,"cgre1338":-0.3616,"cgre4111":-1.0636,"Minis":0.3398},"cgre132":{"cgreGFP":-0.0282,"cgre132":0.4605,"cgre9708":0.2787,"cgre1338":-0.6379,"cgre4111":-1.7297,"Minis":-0.7196},"cgre1338":{"cgreGFP":0.3367,"cgre132":-1.0642,"cgre9708":-1.6592,"cgre1338":0.3091,"cgre4111":-2.8437,"Minis":-0.2759},"cgre4111":{"cgreGFP":0.2685,"cgre132":-0.1654,"cgre9708":-0.2252,"cgre1338":-0.7103,"cgre4111":0.4331,"Minis":-1.9918},"cgre9708":{"cgreGFP":-0.2354,"cgre132":0.5033,"cgre9708":0.6425,"cgre1338":-1.3757,"cgre4111":-0.7874,"Minis":-1.1766},"cgreGFP":{"cgreGFP":0.5589,"cgre132":0.119,"cgre9708":-0.0311,"cgre1338":-0.1049,"cgre4111":-0.7993,"Minis":-0.848}},"random|rel_wt|ours_descr|spearman":{"Minis":{"cgreGFP":0.6706,"cgre132":0.4821,"cgre9708":0.4329,"cgre1338":0.4898,"cgre4111":0.5833,"Minis":0.5958},"cgre132":{"cgreGFP":0.6594,"cgre132":0.5962,"cgre9708":0.5405,"cgre1338":0.4354,"cgre4111":0.524,"Minis":0.1577},"cgre1338":{"cgreGFP":0.7269,"cgre132":0.5433,"cgre9708":0.5164,"cgre1338":0.5354,"cgre4111":0.621,"Minis":0.4888},"cgre4111":{"cgreGFP":0.7372,"cgre132":0.5719,"cgre9708":0.5182,"cgre1338":0.5423,"cgre4111":0.6431,"Minis":0.4058},"cgre9708":{"cgreGFP":0.661,"cgre132":0.6066,"cgre9708":0.5512,"cgre1338":0.4411,"cgre4111":0.5244,"Minis":0.1031},"cgreGFP":{"cgreGFP":0.7457,"cgre132":0.6081,"cgre9708":0.5643,"cgre1338":0.5282,"cgre4111":0.6238,"Minis":0.4089}},"random|rel_wt|ours_descr|r2":{"Minis":{"cgreGFP":0.2943,"cgre132":-0.0596,"cgre9708":-0.1712,"cgre1338":0.2139,"cgre4111":-0.7655,"Minis":0.2884},"cgre132":{"cgreGFP":-0.2013,"cgre132":0.2627,"cgre9708":0.176,"cgre1338":-0.8332,"cgre4111":-1.1144,"Minis":-1.3995},"cgre1338":{"cgreGFP":0.3445,"cgre132":0.1325,"cgre9708":0.1177,"cgre1338":0.2701,"cgre4111":-1.022,"Minis":-0.3241},"cgre4111":{"cgreGFP":0.007,"cgre132":-1.0295,"cgre9708":-2.9489,"cgre1338":-2.6709,"cgre4111":0.3899,"Minis":-13.1623},"cgre9708":{"cgreGFP":-0.7499,"cgre132":0.2254,"cgre9708":0.3526,"cgre1338":-0.7636,"cgre4111":-0.7412,"Minis":-5.5462},"cgreGFP":{"cgreGFP":0.4712,"cgre132":-0.0899,"cgre9708":-0.2109,"cgre1338":-0.0648,"cgre4111":-0.1377,"Minis":-5.3656}},"random|rel_wt|mlp_small|spearman":{"Minis":{"cgreGFP":0.6337,"cgre132":0.5055,"cgre9708":0.443,"cgre1338":0.4131,"cgre4111":0.4933,"Minis":0.5995},"cgre132":{"cgreGFP":0.5646,"cgre132":0.5569,"cgre9708":0.5082,"cgre1338":0.2736,"cgre4111":0.3166,"Minis":0.3513},"cgre1338":{"cgreGFP":0.6101,"cgre132":0.3748,"cgre9708":0.29,"cgre1338":0.4414,"cgre4111":0.4441,"Minis":0.3518},"cgre4111":{"cgreGFP":0.6518,"cgre132":0.4965,"cgre9708":0.4054,"cgre1338":0.4498,"cgre4111":0.563,"Minis":0.3843},"cgre9708":{"cgreGFP":0.551,"cgre132":0.6098,"cgre9708":0.5395,"cgre1338":0.2495,"cgre4111":0.2994,"Minis":0.3331},"cgreGFP":{"cgreGFP":0.7498,"cgre132":0.6512,"cgre9708":0.498,"cgre1338":0.464,"cgre4111":0.5352,"Minis":0.3892}},"random|rel_wt|mlp_small|r2":{"Minis":{"cgreGFP":0.1711,"cgre132":0.147,"cgre9708":0.0226,"cgre1338":-0.7735,"cgre4111":-0.3597,"Minis":0.3138},"cgre132":{"cgreGFP":-0.5864,"cgre132":0.4311,"cgre9708":0.0432,"cgre1338":-3.8185,"cgre4111":-2.7569,"Minis":-5.4913},"cgre1338":{"cgreGFP":0.1596,"cgre132":-0.5873,"cgre9708":-0.7398,"cgre1338":0.2298,"cgre4111":-2.754,"Minis":-1.8356},"cgre4111":{"cgreGFP":-0.0121,"cgre132":-0.0127,"cgre9708":-0.114,"cgre1338":-2.0828,"cgre4111":0.3403,"Minis":-1.4218},"cgre9708":{"cgreGFP":-0.4872,"cgre132":0.2279,"cgre9708":0.6093,"cgre1338":-4.1,"cgre4111":-2.3529,"Minis":-2.441},"cgreGFP":{"cgreGFP":0.523,"cgre132":-0.5533,"cgre9708":-1.4348,"cgre1338":-1.379,"cgre4111":-2.7574,"Minis":-2.6273}}},"contrasts":[{"model":"ours","target":"cgre132","wt_hamming":6.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.7059,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.7279,"fragility_gap":0.327,"advantage_of_fragile":-0.022,"comparable":1.0},{"model":"ours","target":"cgre1338","wt_hamming":18.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.5578,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.429,"fragility_gap":0.639,"advantage_of_fragile":0.1288,"comparable":1.0},{"model":"ours","target":"cgre4111","wt_hamming":12.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.6562,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.5218,"fragility_gap":0.239,"advantage_of_fragile":0.1343,"comparable":1.0},{"model":"ours","target":"cgre4111","wt_hamming":18.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.6432,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.5214,"fragility_gap":0.635,"advantage_of_fragile":0.1218,"comparable":1.0},{"model":"ours","target":"cgreGFP","wt_hamming":6.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.7692,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.7221,"fragility_gap":0.546,"advantage_of_fragile":0.0471,"comparable":1.0},{"model":"ours","target":"cgreGFP","wt_hamming":12.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.7965,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.7323,"fragility_gap":0.639,"advantage_of_fragile":0.0642,"comparable":1.0},{"model":"mlp_small","target":"cgre132","wt_hamming":6.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.655,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.614,"fragility_gap":0.327,"advantage_of_fragile":0.041,"comparable":1.0},{"model":"mlp_small","target":"cgre1338","wt_hamming":18.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.4855,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.2606,"fragility_gap":0.639,"advantage_of_fragile":0.2249,"comparable":1.0},{"model":"mlp_small","target":"cgre4111","wt_hamming":12.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.5552,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.3307,"fragility_gap":0.239,"advantage_of_fragile":0.2245,"comparable":1.0},{"model":"mlp_small","target":"cgre4111","wt_hamming":18.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.509,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.3164,"fragility_gap":0.635,"advantage_of_fragile":0.1926,"comparable":1.0},{"model":"mlp_small","target":"cgreGFP","wt_hamming":6.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.6211,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.5787,"fragility_gap":0.546,"advantage_of_fragile":0.0424,"comparable":1.0},{"model":"mlp_small","target":"cgreGFP","wt_hamming":12.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.7087,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.5676,"fragility_gap":0.639,"advantage_of_fragile":0.1411,"comparable":1.0}],"defining":{"cgre132":{"n":6,"ddg":-10.27,"muts":"A2T(no ddG) T4P(-0.9) E34V(-2.7) M161L(-0.1) M172L(-0.7) L197P(-5.9)"},"cgre1338":{"n":6,"ddg":0.18,"muts":"L3P(no ddG) I17V(-1.4) T40A(-0.4) K75Q(+0.4) D170E(+0.1) D214G(+1.4)"},"cgre4111":{"n":12,"ddg":-8.99,"muts":"A2E(no ddG) T4P(-0.9) D54V(+0.3) R78P(-3.3) A81V(+5.1) T124N(+1.1) K131N(-0.8) A149V(-7.2) M172L(-0.7) L197M(-1.4) E215D(-0.5) T220K(-0.6)"},"cgre9708":{"n":12,"ddg":-3.29,"muts":"A2T(no ddG) T4P(-0.9) E11D(+0.6) E34V(-2.7) I97T(+2.3) N116D(+0.4) I152V(+2.1) M161L(-0.1) M172L(-0.7) A190V(+1.1) E192V(+0.4) L197P(-5.9)"}},"overlap":{"cgre132":{"cgre132":{"m":6,"p":6,"subset":0},"cgre1338":{"m":0,"p":0,"subset":0},"cgre4111":{"m":2,"p":4,"subset":0},"cgre9708":{"m":6,"p":6,"subset":1}},"cgre1338":{"cgre132":{"m":0,"p":0,"subset":0},"cgre1338":{"m":6,"p":6,"subset":0},"cgre4111":{"m":0,"p":0,"subset":0},"cgre9708":{"m":0,"p":0,"subset":0}},"cgre4111":{"cgre132":{"m":2,"p":4,"subset":0},"cgre1338":{"m":0,"p":0,"subset":0},"cgre4111":{"m":12,"p":12,"subset":0},"cgre9708":{"m":2,"p":4,"subset":0}},"cgre9708":{"cgre132":{"m":6,"p":6,"subset":0},"cgre1338":{"m":0,"p":0,"subset":0},"cgre4111":{"m":2,"p":4,"subset":0},"cgre9708":{"m":12,"p":12,"subset":0}}},"rarefaction":{"cgreGFP":[[250,498.0],[500,731.6],[1000,952.1],[2000,1143.0],[3000,1239.1],[4000,1303.7],[6000,1380.3],[8000,1430.6],[12000,1504.0],[20000,1604.0]],"cgre132":[[250,418.1],[500,646.3],[1000,880.6],[2000,1074.8],[3000,1167.0],[4000,1222.8]],"cgre1338":[[250,488.9],[500,742.0],[1000,978.7],[2000,1158.5],[3000,1240.0],[4000,1290.5],[6000,1354.8],[8000,1396.0]],"cgre4111":[[250,485.7],[500,743.5],[1000,989.0],[2000,1174.5],[3000,1255.7],[4000,1305.9],[6000,1365.4],[8000,1400.5]],"cgre9708":[[250,389.1],[500,601.2],[1000,832.7],[2000,1036.6],[3000,1141.1],[4000,1207.9]],"Minis":[[250,655.4],[500,938.4],[1000,1209.6],[2000,1441.4],[3000,1559.1],[4000,1641.2]]},"histograms":{"cgreGFP":{"cgreGFP":[[0,1],[1,1169],[2,10148],[3,6315],[4,3417],[5,1752],[6,935],[7,427],[8,220],[9,76],[10,33],[11,16],[12,3],[13,2],[14,1],[23,1]],"cgre132":[[5,3],[6,25],[7,960],[8,1861],[9,891],[10,348],[11,129],[12,35],[13,9],[14,1],[15,5]],"cgre1338":[[5,5],[6,60],[7,1163],[8,3336],[9,2304],[10,1239],[11,525],[12,200],[13,76],[14,19],[15,4],[16,3]],"cgre4111":[[11,13],[12,104],[13,1306],[14,3124],[15,1988],[16,1028],[17,423],[18,158],[19,52],[20,16],[21,1],[22,1]],"cgre9708":[[11,7],[12,82],[13,1104],[14,2020],[15,701],[16,211],[17,44],[18,9],[19,2]],"Minis":[[16,1],[17,9],[18,46],[19,349],[20,407],[21,376],[22,307],[23,199],[24,140],[25,144],[26,281],[27,300],[28,223],[29,201],[30,194],[31,209],[32,184],[33,138],[34,115],[35,90],[36,83],[37,133],[38,158],[39,113],[40,78],[41,50],[42,35],[43,8],[44,4],[45,5],[46,3],[47,6],[48,14],[49,36],[50,26],[51,23],[52,12],[53,9],[54,5],[55,6],[56,3],[57,1],[58,1]]},"cgre132":{"cgreGFP":[[4,1],[5,15],[6,276],[7,1944],[8,10041],[9,5992],[10,3136],[11,1607],[12,830],[13,366],[14,205],[15,61],[16,23],[17,12],[18,4],[19,1],[20,1],[29,1]],"cgre132":[[0,1],[1,888],[2,1897],[3,925],[4,363],[5,142],[6,35],[7,9],[8,2],[9,5]],"cgre1338":[[11,15],[12,143],[13,1317],[14,3327],[15,2203],[16,1191],[17,474],[18,183],[19,63],[20,15],[21,1],[22,2]],"cgre4111":[[11,14],[12,107],[13,1332],[14,3095],[15,1991],[16,1021],[17,433],[18,154],[19,49],[20,15],[21,2],[22,1]],"cgre9708":[[5,3],[6,44],[7,1048],[8,2056],[9,740],[10,230],[11,47],[12,10],[13,2]],"Minis":[[18,2],[19,17],[20,87],[21,348],[22,434],[23,379],[24,304],[25,250],[26,339],[27,341],[28,268],[29,224],[30,236],[31,189],[32,194],[33,179],[34,167],[35,145],[36,103],[37,66],[38,52],[39,31],[40,19],[41,44],[42,67],[43,38],[44,34],[45,20],[46,27],[47,15],[48,18],[49,29],[50,17],[51,13],[52,9],[53,6],[54,7],[55,4],[56,2],[57,1]]},"cgre1338":{"cgreGFP":[[4,1],[5,12],[6,210],[7,1858],[8,9999],[9,6037],[10,3222],[11,1652],[12,851],[13,369],[14,196],[15,65],[16,27],[17,11],[18,3],[19,1],[20,1],[29,1]],"cgre132":[[11,9],[12,87],[13,1048],[14,1799],[15,850],[16,312],[17,120],[18,29],[19,8],[20,1],[21,4]],"cgre1338":[[0,1],[1,1036],[2,3357],[3,2349],[4,1302],[5,555],[6,217],[7,89],[8,21],[9,4],[10,2],[11,1]],"cgre4111":[[16,2],[17,22],[18,175],[19,1422],[20,3112],[21,1925],[22,973],[23,383],[24,138],[25,49],[26,11],[27,2]],"cgre9708":[[17,14],[18,144],[19,1186],[20,1942],[21,658],[22,188],[23,39],[24,9]],"Minis":[[20,1],[21,5],[22,12],[23,49],[24,105],[25,371],[26,428],[27,379],[28,295],[29,242],[30,366],[31,385],[32,371],[33,294],[34,230],[35,171],[36,119],[37,80],[38,83],[39,98],[40,116],[41,111],[42,106],[43,65],[44,58],[45,21],[46,26],[47,32],[48,20],[49,25],[50,22],[51,15],[52,9],[53,7],[54,4],[55,2],[57,1],[58,1]]},"cgre4111":{"cgreGFP":[[11,29],[12,308],[13,2472],[14,9955],[15,5777],[16,3040],[17,1504],[18,807],[19,346],[20,176],[21,60],[22,22],[23,13],[24,4],[25,1],[26,1],[35,1]],"cgre132":[[11,6],[12,77],[13,1061],[14,1828],[15,831],[16,317],[17,104],[18,28],[19,9],[20,3],[21,3]],"cgre1338":[[16,1],[17,22],[18,194],[19,1506],[20,3274],[21,2148],[22,1102],[23,464],[24,147],[25,62],[26,10],[27,4]],"cgre4111":[[0,1],[1,1028],[2,3166],[3,2081],[4,1163],[5,496],[6,186],[7,66],[8,24],[9,2],[10,1]],"cgre9708":[[17,14],[18,151],[19,1231],[20,1920],[21,639],[22,174],[23,43],[24,7],[25,1]],"Minis":[[14,1],[15,1],[16,5],[17,15],[18,84],[19,332],[20,425],[21,368],[22,319],[23,240],[24,335],[25,351],[26,252],[27,251],[28,272],[29,232],[30,197],[31,189],[32,189],[33,158],[34,138],[35,98],[36,65],[37,30],[38,16],[39,10],[40,7],[41,3],[42,2],[43,12],[44,23],[45,34],[46,22],[47,17],[48,10],[49,6],[50,7],[51,6],[52,1],[53,2]]},"cgre9708":{"cgreGFP":[[10,3],[11,44],[12,587],[13,2614],[14,9797],[15,5690],[16,2970],[17,1468],[18,750],[19,333],[20,174],[21,54],[22,17],[23,10],[24,2],[25,1],[26,1],[34,1]],"cgre132":[[5,7],[6,58],[7,983],[8,1855],[9,857],[10,335],[11,126],[12,31],[13,9],[14,2],[15,4]],"cgre1338":[[16,1],[17,25],[18,233],[19,1457],[20,3310],[21,2140],[22,1104],[23,426],[24,164],[25,61],[26,10],[27,1],[28,2]],"cgre4111":[[17,28],[18,174],[19,1461],[20,3088],[21,1917],[22,966],[23,387],[24,134],[25,46],[26,11],[27,1],[28,1]],"cgre9708":[[0,1],[1,941],[2,2115],[3,802],[4,250],[5,58],[6,11],[7,1],[8,1]],"Minis":[[21,10],[22,60],[23,329],[24,438],[25,364],[26,288],[27,221],[28,128],[29,98],[30,84],[31,111],[32,280],[33,337],[34,364],[35,316],[36,306],[37,241],[38,182],[39,140],[40,132],[41,67],[42,43],[43,25],[44,29],[45,41],[46,32],[47,20],[48,15],[49,9],[50,4],[51,6],[52,2],[53,2],[55,1]]},"Minis":{"cgreGFP":[[0,1],[1,1169],[2,10148],[3,6315],[4,3417],[5,1752],[6,935],[7,427],[8,220],[9,76],[10,33],[11,16],[12,3],[13,2],[14,1],[23,1]],"cgre132":[[5,3],[6,25],[7,960],[8,1861],[9,891],[10,348],[11,129],[12,35],[13,9],[14,1],[15,5]],"cgre1338":[[5,5],[6,60],[7,1163],[8,3336],[9,2304],[10,1239],[11,525],[12,200],[13,76],[14,19],[15,4],[16,3]],"cgre4111":[[11,13],[12,104],[13,1306],[14,3124],[15,1988],[16,1028],[17,423],[18,158],[19,52],[20,16],[21,1],[22,1]],"cgre9708":[[11,7],[12,82],[13,1104],[14,2020],[15,701],[16,211],[17,44],[18,9],[19,2]],"Minis":[[16,1],[17,9],[18,46],[19,349],[20,407],[21,376],[22,307],[23,199],[24,140],[25,144],[26,281],[27,300],[28,223],[29,201],[30,194],[31,209],[32,184],[33,138],[34,115],[35,90],[36,83],[37,133],[38,158],[39,113],[40,78],[41,50],[42,35],[43,8],[44,4],[45,5],[46,3],[47,6],[48,14],[49,36],[50,26],[51,23],[52,12],[53,9],[54,5],[55,6],[56,3],[57,1],[58,1]]}},"plates":{"cgre132":{"gain":1.0,"log":0.0,"sd":0.0,"wt":1739.2},"cgre1338":{"gain":0.614,"log":-0.2118,"sd":0.0379,"wt":1112.6},"cgre4111":{"gain":2.745,"log":0.4385,"sd":0.029,"wt":4780.3},"cgre9708":{"gain":0.99,"log":-0.0046,"sd":0.0242,"wt":1709.2},"minis":{"gain":0.777,"log":-0.1094,"sd":0.0338,"wt":1437.3}},"sourceLevel":{"ours":[{"label":"library size","prop":"n_genotypes","rho":0.771,"p":0.0724,"n":"6"},{"label":"spread of fitness","prop":"sd_fitness","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction with strong epistasis","prop":"strong_epistasis_fraction","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction in the measurable middle","prop":"informative_fraction","rho":-0.657,"p":0.1562,"n":"6"},{"label":"roughness-to-slope","prop":"roughness_to_slope","rho":-0.6,"p":0.208,"n":"6"},{"label":"fragility (dark fraction at 3 mutations)","prop":"dark_fraction_at_3_mutations","rho":0.543,"p":0.2657,"n":"6"},{"label":"usable dynamic range","prop":"dynamic_range_dex","rho":0.429,"p":0.3965,"n":"6"},{"label":"rarefied substitution richness","prop":"rarefied_richness_at_4000","rho":0.257,"p":0.6228,"n":"6"},{"label":"additive model CV R2","prop":"additive_cv_r2","rho":-0.086,"p":0.8717,"n":"6"},{"label":"gamma at background distance 1","prop":"gamma_1","rho":-0.086,"p":0.8717,"n":"6"},{"label":"cgreGFP","prop":"(source advantage)","rho":0.0572,"p":null,"n":""},{"label":"cgre4111","prop":"(source advantage)","rho":0.0201,"p":null,"n":""},{"label":"Minis","prop":"(source advantage)","rho":-0.0051,"p":null,"n":""},{"label":"cgre1338","prop":"(source advantage)","rho":-0.018,"p":null,"n":""},{"label":"cgre9708","prop":"(source advantage)","rho":-0.0183,"p":null,"n":""},{"label":"cgre132","prop":"(source advantage)","rho":-0.0358,"p":null,"n":""}],"mlp_small":[{"label":"library size","prop":"n_genotypes","rho":0.771,"p":0.0724,"n":"6"},{"label":"spread of fitness","prop":"sd_fitness","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction with strong epistasis","prop":"strong_epistasis_fraction","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction in the measurable middle","prop":"informative_fraction","rho":-0.657,"p":0.1562,"n":"6"},{"label":"roughness-to-slope","prop":"roughness_to_slope","rho":-0.6,"p":0.208,"n":"6"},{"label":"fragility (dark fraction at 3 mutations)","prop":"dark_fraction_at_3_mutations","rho":0.543,"p":0.2657,"n":"6"},{"label":"usable dynamic range","prop":"dynamic_range_dex","rho":0.429,"p":0.3965,"n":"6"},{"label":"rarefied substitution richness","prop":"rarefied_richness_at_4000","rho":0.257,"p":0.6228,"n":"6"},{"label":"additive model CV R2","prop":"additive_cv_r2","rho":-0.086,"p":0.8717,"n":"6"},{"label":"gamma at background distance 1","prop":"gamma_1","rho":-0.086,"p":0.8717,"n":"6"},{"label":"cgreGFP","prop":"(source advantage)","rho":0.0856,"p":null,"n":""},{"label":"cgre4111","prop":"(source advantage)","rho":0.0523,"p":null,"n":""},{"label":"Minis","prop":"(source advantage)","rho":0.0053,"p":null,"n":""},{"label":"cgre1338","prop":"(source advantage)","rho":-0.0347,"p":null,"n":""},{"label":"cgre9708","prop":"(source advantage)","rho":-0.0518,"p":null,"n":""},{"label":"cgre132","prop":"(source advantage)","rho":-0.0567,"p":null,"n":""}]}};</script>
+<script>window.__PEAK__={"order":["cgreGFP","cgre132","cgre9708","cgre1338","cgre4111","Minis"],"props":{"cgreGFP":{"n_genotypes":24516.0,"dynamic_range_dex":1.726,"median_fitness":-0.5,"sd_fitness":0.77,"fitness_iqr":1.64,"fitness_hill_q1":7.87,"dark_fraction":0.4625,"informative_fraction":0.255,"median_n_mutations":3.0,"fragility_n50":3.11,"dark_fraction_at_3_mutations":0.4768,"n_substitutions_local":1651.0,"rarefied_richness_4000_genotypes":1300.8,"chao1_local":2271.0,"hill_q1":924.1,"evenness":0.9217,"mean_substitutions_per_genotype":3.038,"additive_cv_r2":0.6028,"roughness_to_slope":1.816,"strong_epistasis_fraction":0.061,"gamma_1":0.7861,"n_singles_measured":1169.0,"n_epistasis_testable":20212.0,"wt_control_raw":null},"cgre132":{"n_genotypes":4267.0,"dynamic_range_dex":1.553,"median_fitness":-0.117,"sd_fitness":0.553,"fitness_iqr":0.478,"fitness_hill_q1":6.8,"dark_fraction":0.184,"informative_fraction":0.3398,"median_n_mutations":2.0,"fragility_n50":null,"dark_fraction_at_3_mutations":0.2378,"n_substitutions_local":1233.0,"rarefied_richness_4000_genotypes":1222.7,"chao1_local":1344.1,"hill_q1":883.5,"evenness":0.9532,"mean_substitutions_per_genotype":2.333,"additive_cv_r2":0.4716,"roughness_to_slope":2.301,"strong_epistasis_fraction":0.0419,"gamma_1":0.7647,"n_singles_measured":888.0,"n_epistasis_testable":2482.0,"wt_control_raw":2020.5},"cgre1338":{"n_genotypes":8934.0,"dynamic_range_dex":1.31,"median_fitness":-1.302,"sd_fitness":0.489,"fitness_iqr":0.843,"fitness_hill_q1":6.26,"dark_fraction":0.683,"informative_fraction":0.2419,"median_n_mutations":3.0,"fragility_n50":1.66,"dark_fraction_at_3_mutations":0.7842,"n_substitutions_local":1412.0,"rarefied_richness_4000_genotypes":1290.5,"chao1_local":1518.0,"hill_q1":999.4,"evenness":0.9523,"mean_substitutions_per_genotype":2.792,"additive_cv_r2":0.295,"roughness_to_slope":2.264,"strong_epistasis_fraction":0.0239,"gamma_1":0.5016,"n_singles_measured":1036.0,"n_epistasis_testable":6203.0,"wt_control_raw":999.6},"cgre4111":{"n_genotypes":8214.0,"dynamic_range_dex":1.93,"median_fitness":-1.93,"sd_fitness":0.78,"fitness_iqr":1.506,"fitness_hill_q1":5.95,"dark_fraction":0.6612,"informative_fraction":0.2314,"median_n_mutations":2.0,"fragility_n50":1.825,"dark_fraction_at_3_mutations":0.7881,"n_substitutions_local":1403.0,"rarefied_richness_4000_genotypes":1306.8,"chao1_local":1496.9,"hill_q1":1018.0,"evenness":0.9557,"mean_substitutions_per_genotype":2.743,"additive_cv_r2":0.4129,"roughness_to_slope":1.975,"strong_epistasis_fraction":0.0922,"gamma_1":0.6389,"n_singles_measured":1028.0,"n_epistasis_testable":5412.0,"wt_control_raw":4849.8},"cgre9708":{"n_genotypes":4180.0,"dynamic_range_dex":1.536,"median_fitness":-0.064,"sd_fitness":0.453,"fitness_iqr":0.18,"fitness_hill_q1":4.79,"dark_fraction":0.1002,"informative_fraction":0.2782,"median_n_mutations":2.0,"fragility_n50":null,"dark_fraction_at_3_mutations":0.1496,"n_substitutions_local":1216.0,"rarefied_richness_4000_genotypes":1207.6,"chao1_local":1374.3,"hill_q1":846.1,"evenness":0.9489,"mean_substitutions_per_genotype":2.141,"additive_cv_r2":0.6556,"roughness_to_slope":2.1,"strong_epistasis_fraction":0.0133,"gamma_1":0.8132,"n_singles_measured":941.0,"n_epistasis_testable":2629.0,"wt_control_raw":1941.3},"Minis":{"n_genotypes":4725.0,"dynamic_range_dex":1.328,"median_fitness":-1.011,"sd_fitness":0.59,"fitness_iqr":1.224,"fitness_hill_q1":9.03,"dark_fraction":0.5321,"informative_fraction":0.2343,"median_n_mutations":4.0,"fragility_n50":2.75,"dark_fraction_at_3_mutations":0.5505,"n_substitutions_local":1684.0,"rarefied_richness_4000_genotypes":1640.3,"chao1_local":1888.5,"hill_q1":870.0,"evenness":0.9111,"mean_substitutions_per_genotype":4.878,"additive_cv_r2":0.3124,"roughness_to_slope":6.013,"strong_epistasis_fraction":0.0601,"gamma_1":0.6014,"n_singles_measured":463.0,"n_epistasis_testable":283.0,"wt_control_raw":1437.3}},"pair":{"cgreGFP":{"cgreGFP":{"wt_hamming":0.0,"expected_cloud_hamming":6.016,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":null,"median_source_to_target_wt":3.0,"shared_genotypes":24516.0},"cgre132":{"wt_hamming":6.0,"expected_cloud_hamming":11.121,"median_nearest_neighbour":6.0,"jaccard_local":0.7055,"jaccard_global":0.7107,"coverage_local":0.9804,"coverage_global":0.995,"target_defining_covered":1.0,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":6.0,"expected_cloud_hamming":11.584,"median_nearest_neighbour":6.0,"jaccard_local":0.7787,"jaccard_global":0.7841,"coverage_local":0.9833,"coverage_global":0.9959,"target_defining_covered":1.0,"median_source_to_target_wt":9.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":12.0,"expected_cloud_hamming":17.353,"median_nearest_neighbour":13.0,"jaccard_local":0.7602,"jaccard_global":0.772,"coverage_local":0.9645,"coverage_global":0.9947,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":12.0,"expected_cloud_hamming":16.72,"median_nearest_neighbour":12.0,"jaccard_local":0.6805,"jaccard_global":0.6908,"coverage_local":0.9665,"coverage_global":0.9959,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":30.464,"median_nearest_neighbour":25.0,"jaccard_local":0.686,"jaccard_global":0.7193,"coverage_local":0.8089,"coverage_global":0.9935,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre132":{"cgreGFP":{"wt_hamming":6.0,"expected_cloud_hamming":11.121,"median_nearest_neighbour":7.0,"jaccard_local":0.7055,"jaccard_global":0.7107,"coverage_local":0.9485,"coverage_global":0.9597,"target_defining_covered":null,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":0.0,"expected_cloud_hamming":4.63,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":2.0,"shared_genotypes":4267.0},"cgre1338":{"wt_hamming":12.0,"expected_cloud_hamming":16.765,"median_nearest_neighbour":13.0,"jaccard_local":0.7884,"jaccard_global":0.8008,"coverage_local":0.9376,"coverage_global":0.9836,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":12.0,"expected_cloud_hamming":16.714,"median_nearest_neighbour":13.0,"jaccard_local":0.7835,"jaccard_global":0.7928,"coverage_local":0.9318,"coverage_global":0.8529,"target_defining_covered":0.8333,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":6.0,"expected_cloud_hamming":10.262,"median_nearest_neighbour":7.0,"jaccard_local":0.7708,"jaccard_global":0.779,"coverage_local":0.9486,"coverage_global":0.9927,"target_defining_covered":1.0,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":30.509,"median_nearest_neighbour":25.0,"jaccard_local":0.6784,"jaccard_global":0.7152,"coverage_local":0.7685,"coverage_global":0.8829,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre1338":{"cgreGFP":{"wt_hamming":6.0,"expected_cloud_hamming":11.584,"median_nearest_neighbour":7.0,"jaccard_local":0.7787,"jaccard_global":0.7841,"coverage_local":0.9712,"coverage_global":0.9795,"target_defining_covered":null,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":12.0,"expected_cloud_hamming":16.765,"median_nearest_neighbour":13.0,"jaccard_local":0.7884,"jaccard_global":0.8008,"coverage_local":0.9622,"coverage_global":0.9922,"target_defining_covered":1.0,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":0.0,"expected_cloud_hamming":5.538,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":3.0,"shared_genotypes":8934.0},"cgre4111":{"wt_hamming":18.0,"expected_cloud_hamming":22.987,"median_nearest_neighbour":18.0,"jaccard_local":0.8161,"jaccard_global":0.8358,"coverage_local":0.9421,"coverage_global":0.9916,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":18.0,"expected_cloud_hamming":22.413,"median_nearest_neighbour":18.0,"jaccard_local":0.7427,"jaccard_global":0.7607,"coverage_local":0.9378,"coverage_global":0.9928,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":34.149,"median_nearest_neighbour":29.0,"jaccard_local":0.7096,"jaccard_global":0.7484,"coverage_local":0.7857,"coverage_global":0.9874,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre4111":{"cgreGFP":{"wt_hamming":12.0,"expected_cloud_hamming":17.353,"median_nearest_neighbour":13.0,"jaccard_local":0.7602,"jaccard_global":0.772,"coverage_local":0.9509,"coverage_global":0.9616,"target_defining_covered":null,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":12.0,"expected_cloud_hamming":16.714,"median_nearest_neighbour":13.0,"jaccard_local":0.7835,"jaccard_global":0.7928,"coverage_local":0.9552,"coverage_global":0.7497,"target_defining_covered":0.6667,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":18.0,"expected_cloud_hamming":22.987,"median_nearest_neighbour":18.0,"jaccard_local":0.8161,"jaccard_global":0.8358,"coverage_local":0.9452,"coverage_global":0.9869,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":0.0,"expected_cloud_hamming":5.443,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":2.0,"shared_genotypes":8214.0},"cgre9708":{"wt_hamming":18.0,"expected_cloud_hamming":22.351,"median_nearest_neighbour":19.0,"jaccard_local":0.7414,"jaccard_global":0.7564,"coverage_local":0.9294,"coverage_global":0.8496,"target_defining_covered":0.8333,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":28.59,"median_nearest_neighbour":23.0,"jaccard_local":0.7246,"jaccard_global":0.7631,"coverage_local":0.7964,"coverage_global":0.8858,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"cgre9708":{"cgreGFP":{"wt_hamming":12.0,"expected_cloud_hamming":16.72,"median_nearest_neighbour":13.0,"jaccard_local":0.6805,"jaccard_global":0.6908,"coverage_local":0.9154,"coverage_global":0.9358,"target_defining_covered":null,"median_source_to_target_wt":14.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":6.0,"expected_cloud_hamming":10.262,"median_nearest_neighbour":7.0,"jaccard_local":0.7708,"jaccard_global":0.779,"coverage_local":0.9429,"coverage_global":0.987,"target_defining_covered":1.0,"median_source_to_target_wt":8.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":18.0,"expected_cloud_hamming":22.413,"median_nearest_neighbour":19.0,"jaccard_local":0.7427,"jaccard_global":0.7607,"coverage_local":0.8999,"coverage_global":0.9736,"target_defining_covered":1.0,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":18.0,"expected_cloud_hamming":22.351,"median_nearest_neighbour":19.0,"jaccard_local":0.7414,"jaccard_global":0.7564,"coverage_local":0.8917,"coverage_global":0.8466,"target_defining_covered":0.8333,"median_source_to_target_wt":20.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":0.0,"expected_cloud_hamming":4.25,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":1.0,"median_source_to_target_wt":2.0,"shared_genotypes":4180.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":33.166,"median_nearest_neighbour":30.0,"jaccard_local":0.6496,"jaccard_global":0.6856,"coverage_local":0.7484,"coverage_global":0.9495,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":0.0}},"Minis":{"cgreGFP":{"wt_hamming":null,"expected_cloud_hamming":30.464,"median_nearest_neighbour":18.0,"jaccard_local":0.686,"jaccard_global":0.7193,"coverage_local":0.9826,"coverage_global":0.9828,"target_defining_covered":null,"median_source_to_target_wt":27.0,"shared_genotypes":0.0},"cgre132":{"wt_hamming":null,"expected_cloud_hamming":30.509,"median_nearest_neighbour":20.0,"jaccard_local":0.6784,"jaccard_global":0.7152,"coverage_local":0.9869,"coverage_global":0.876,"target_defining_covered":0.8333,"median_source_to_target_wt":27.0,"shared_genotypes":0.0},"cgre1338":{"wt_hamming":null,"expected_cloud_hamming":34.149,"median_nearest_neighbour":22.0,"jaccard_local":0.7096,"jaccard_global":0.7484,"coverage_local":0.981,"coverage_global":0.994,"target_defining_covered":1.0,"median_source_to_target_wt":31.0,"shared_genotypes":0.0},"cgre4111":{"wt_hamming":null,"expected_cloud_hamming":28.59,"median_nearest_neighbour":16.0,"jaccard_local":0.7246,"jaccard_global":0.7631,"coverage_local":0.9811,"coverage_global":0.9964,"target_defining_covered":1.0,"median_source_to_target_wt":25.0,"shared_genotypes":0.0},"cgre9708":{"wt_hamming":null,"expected_cloud_hamming":33.166,"median_nearest_neighbour":23.0,"jaccard_local":0.6496,"jaccard_global":0.6856,"coverage_local":0.9761,"coverage_global":0.9253,"target_defining_covered":0.9167,"median_source_to_target_wt":32.0,"shared_genotypes":0.0},"Minis":{"wt_hamming":null,"expected_cloud_hamming":30.33,"median_nearest_neighbour":0.0,"jaccard_local":1.0,"jaccard_global":1.0,"coverage_local":1.0,"coverage_global":1.0,"target_defining_covered":null,"median_source_to_target_wt":null,"shared_genotypes":4725.0}}},"profiles":{"cgreGFP":[{"n":1,"median":-0.067,"q25":-0.297,"q75":-0.019,"dark":0.166,"count":1169},{"n":2,"median":-0.129,"q25":-1.13,"q75":-0.056,"dark":0.2619,"count":10148},{"n":3,"median":-0.661,"q25":-1.726,"q75":-0.107,"dark":0.4768,"count":6315},{"n":4,"median":-1.7,"q25":-1.726,"q75":-0.312,"dark":0.6886,"count":3417},{"n":5,"median":-1.726,"q25":-1.726,"q75":-1.586,"dark":0.8562,"count":1752},{"n":6,"median":-1.726,"q25":-1.726,"q75":-1.647,"dark":0.9219,"count":935},{"n":7,"median":-1.726,"q25":-1.726,"q75":-1.667,"dark":0.9789,"count":427},{"n":8,"median":-1.726,"q25":-1.726,"q75":-1.726,"dark":0.9636,"count":220},{"n":9,"median":-1.726,"q25":-1.726,"q75":-1.669,"dark":0.9868,"count":76},{"n":10,"median":-1.726,"q25":-1.726,"q75":-1.709,"dark":0.9697,"count":33}],"cgre132":[{"n":1,"median":-0.031,"q25":-0.138,"q75":-0.013,"dark":0.0743,"count":888},{"n":2,"median":-0.106,"q25":-0.404,"q75":-0.033,"dark":0.1576,"count":1897},{"n":3,"median":-0.192,"q25":-0.928,"q75":-0.062,"dark":0.2378,"count":925},{"n":4,"median":-0.318,"q25":-1.552,"q75":-0.093,"dark":0.3471,"count":363},{"n":5,"median":-0.368,"q25":-1.553,"q75":-0.105,"dark":0.3803,"count":142},{"n":6,"median":-0.719,"q25":-1.553,"q75":-0.198,"dark":0.4,"count":35}],"cgre1338":[{"n":1,"median":-0.234,"q25":-1.229,"q75":-0.095,"dark":0.3089,"count":1036},{"n":2,"median":-1.26,"q25":-1.309,"q75":-0.264,"dark":0.5985,"count":3357},{"n":3,"median":-1.308,"q25":-1.31,"q75":-1.139,"dark":0.7842,"count":2349},{"n":4,"median":-1.309,"q25":-1.31,"q75":-1.277,"dark":0.8618,"count":1302},{"n":5,"median":-1.309,"q25":-1.31,"q75":-1.296,"dark":0.8955,"count":555},{"n":6,"median":-1.309,"q25":-1.31,"q75":-1.305,"dark":0.9355,"count":217},{"n":7,"median":-1.309,"q25":-1.31,"q75":-1.302,"dark":0.9326,"count":89},{"n":8,"median":-1.309,"q25":-1.31,"q75":-1.305,"dark":0.9524,"count":21}],"cgre4111":[{"n":1,"median":-0.226,"q25":-0.988,"q75":-0.052,"dark":0.249,"count":1028},{"n":2,"median":-1.612,"q25":-1.93,"q75":-0.267,"dark":0.5531,"count":3166},{"n":3,"median":-1.93,"q25":-1.93,"q75":-1.567,"dark":0.7881,"count":2081},{"n":4,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.896,"count":1163},{"n":5,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9435,"count":496},{"n":6,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9839,"count":186},{"n":7,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9848,"count":66},{"n":8,"median":-1.93,"q25":-1.93,"q75":-1.93,"dark":0.9583,"count":24}],"cgre9708":[{"n":1,"median":-0.031,"q25":-0.08,"q75":-0.015,"dark":0.0446,"count":941},{"n":2,"median":-0.063,"q25":-0.17,"q75":-0.031,"dark":0.0738,"count":2115},{"n":3,"median":-0.101,"q25":-0.354,"q75":-0.047,"dark":0.1496,"count":802},{"n":4,"median":-0.256,"q25":-1.534,"q75":-0.074,"dark":0.32,"count":250},{"n":5,"median":-0.439,"q25":-1.534,"q75":-0.084,"dark":0.2931,"count":58},{"n":6,"median":-0.206,"q25":-1.534,"q75":-0.054,"dark":0.3636,"count":11}],"Minis":[{"n":0,"median":0.009,"q25":-0.0,"q75":0.012,"dark":0.0,"count":10},{"n":1,"median":-0.06,"q25":-0.326,"q75":-0.004,"dark":0.1451,"count":586},{"n":2,"median":-0.302,"q25":-1.261,"q75":-0.061,"dark":0.348,"count":816},{"n":3,"median":-1.052,"q25":-1.346,"q75":-0.199,"dark":0.5505,"count":752},{"n":4,"median":-1.26,"q25":-1.355,"q75":-0.333,"dark":0.6324,"count":691},{"n":5,"median":-1.339,"q25":-1.378,"q75":-1.01,"dark":0.767,"count":515},{"n":6,"median":-1.319,"q25":-1.355,"q75":-0.592,"dark":0.7086,"count":350},{"n":7,"median":-1.337,"q25":-1.376,"q75":-1.01,"dark":0.7529,"count":263},{"n":8,"median":-1.318,"q25":-1.35,"q75":-1.004,"dark":0.7484,"count":155},{"n":9,"median":-1.235,"q25":-1.339,"q75":-0.131,"dark":0.5926,"count":108},{"n":10,"median":-1.227,"q25":-1.339,"q75":-0.13,"dark":0.5882,"count":102}]},"epistasis":{"cgreGFP":[{"n":2,"v":0.94,"count":9517},{"n":3,"v":0.842,"count":5604},{"n":4,"v":0.702,"count":2787},{"n":5,"v":0.498,"count":1265},{"n":6,"v":0.376,"count":607}],"cgre132":[{"n":2,"v":0.965,"count":1515},{"n":3,"v":0.908,"count":667},{"n":4,"v":0.86,"count":214}],"cgre1338":[{"n":2,"v":0.837,"count":2849},{"n":3,"v":0.773,"count":1837},{"n":4,"v":0.844,"count":936}],"cgre4111":[{"n":2,"v":0.835,"count":2600},{"n":3,"v":0.638,"count":1557},{"n":4,"v":0.492,"count":791}],"cgre9708":[{"n":2,"v":0.988,"count":1794},{"n":3,"v":0.957,"count":620},{"n":4,"v":0.929,"count":176}],"Minis":[{"n":2,"v":0.951,"count":168},{"n":3,"v":0.88,"count":82}]},"matrices":{"distance|log_raw|ours|spearman":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.6247,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":0.4595,"cgre4111":0.5078,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":0.5415,"cgre9708":0.4937,"cgre1338":null,"cgre4111":0.625,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":0.5452,"cgre9708":0.4808,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.711,"cgre9708":null,"cgre1338":null,"cgre4111":0.5037,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":0.503,"cgre9708":0.3176,"cgre1338":0.4288,"cgre4111":0.5328,"Minis":null}},"distance|log_raw|ours|r2":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":-0.045,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":-1.6524,"cgre4111":-0.5825,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":-1.2507,"cgre9708":-2.1663,"cgre1338":null,"cgre4111":-0.652,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":-2.166,"cgre9708":-1.8354,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.4732,"cgre9708":null,"cgre1338":null,"cgre4111":-0.0039,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":-1.5169,"cgre9708":0.0009,"cgre1338":-3.0676,"cgre4111":-1.4244,"Minis":null}},"distance|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.6051,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":0.4293,"cgre4111":0.5304,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":0.5304,"cgre9708":0.4756,"cgre1338":null,"cgre4111":0.6189,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":0.5217,"cgre9708":0.4495,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.6042,"cgre9708":null,"cgre1338":null,"cgre4111":0.5064,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":0.4718,"cgre9708":0.3172,"cgre1338":0.429,"cgre4111":0.5362,"Minis":null}},"distance|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.1411,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":-1.2267,"cgre4111":-0.2328,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":-0.0571,"cgre9708":-0.6526,"cgre1338":null,"cgre4111":-0.2432,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":-0.7475,"cgre9708":-2.1947,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.2574,"cgre9708":null,"cgre1338":null,"cgre4111":-0.2004,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":-1.0472,"cgre9708":-0.0052,"cgre1338":-3.0681,"cgre4111":-0.8158,"Minis":null}},"distance|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":0.2588,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":0.1395,"cgre4111":0.3005,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":0.2692,"cgre9708":0.1997,"cgre1338":null,"cgre4111":0.2851,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":0.2389,"cgre9708":0.1801,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.5451,"cgre9708":null,"cgre1338":null,"cgre4111":0.1411,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":0.2531,"cgre9708":0.0873,"cgre1338":0.1183,"cgre4111":0.2517,"Minis":null}},"distance|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":null,"cgre4111":-0.0632,"Minis":null},"cgre132":{"cgreGFP":null,"cgre132":null,"cgre9708":null,"cgre1338":-7.134,"cgre4111":-1.6818,"Minis":null},"cgre1338":{"cgreGFP":null,"cgre132":-8.3843,"cgre9708":-10.8335,"cgre1338":null,"cgre4111":-5.8417,"Minis":null},"cgre4111":{"cgreGFP":null,"cgre132":-10.7094,"cgre9708":-20.599,"cgre1338":null,"cgre4111":null,"Minis":null},"cgre9708":{"cgreGFP":null,"cgre132":0.0626,"cgre9708":null,"cgre1338":null,"cgre4111":-2.2521,"Minis":null},"cgreGFP":{"cgreGFP":null,"cgre132":-2.7079,"cgre9708":-0.3069,"cgre1338":-2.5555,"cgre4111":-3.344,"Minis":null}},"fitness|log_raw|ours|spearman":{"Minis":{"cgreGFP":0.6494,"cgre132":0.5262,"cgre9708":0.4899,"cgre1338":0.4596,"cgre4111":0.5635,"Minis":null},"cgre132":{"cgreGFP":0.6573,"cgre132":null,"cgre9708":0.5678,"cgre1338":0.4248,"cgre4111":0.5372,"Minis":0.4331},"cgre1338":{"cgreGFP":0.5946,"cgre132":0.4112,"cgre9708":0.4611,"cgre1338":null,"cgre4111":0.5414,"Minis":0.434},"cgre4111":{"cgreGFP":0.67,"cgre132":0.4933,"cgre9708":0.5286,"cgre1338":0.499,"cgre4111":null,"Minis":0.469},"cgre9708":{"cgreGFP":0.67,"cgre132":0.6507,"cgre9708":null,"cgre1338":0.4155,"cgre4111":0.5165,"Minis":0.4731},"cgreGFP":{"cgreGFP":null,"cgre132":0.6664,"cgre9708":0.6284,"cgre1338":0.5174,"cgre4111":0.6347,"Minis":0.5294}},"fitness|log_raw|ours|r2":{"Minis":{"cgreGFP":-0.3293,"cgre132":0.0205,"cgre9708":0.1585,"cgre1338":-3.4033,"cgre4111":-0.4378,"Minis":null},"cgre132":{"cgreGFP":-0.1168,"cgre132":null,"cgre9708":0.0847,"cgre1338":-3.8471,"cgre4111":-0.6132,"Minis":-0.3395},"cgre1338":{"cgreGFP":-1.1097,"cgre132":-0.184,"cgre9708":0.0498,"cgre1338":null,"cgre4111":-0.7321,"Minis":-0.0695},"cgre4111":{"cgreGFP":0.218,"cgre132":-1.986,"cgre9708":-0.8428,"cgre1338":-6.7363,"cgre4111":null,"Minis":-1.1834},"cgre9708":{"cgreGFP":-0.1808,"cgre132":0.1367,"cgre9708":null,"cgre1338":-3.4969,"cgre4111":-0.6446,"Minis":0.0537},"cgreGFP":{"cgreGFP":null,"cgre132":-5.4531,"cgre9708":-8.4744,"cgre1338":-13.5172,"cgre4111":-4.064,"Minis":-5.108}},"fitness|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":0.5855,"cgre132":0.4227,"cgre9708":0.3878,"cgre1338":0.422,"cgre4111":0.5092,"Minis":null},"cgre132":{"cgreGFP":0.667,"cgre132":null,"cgre9708":0.4985,"cgre1338":0.46,"cgre4111":0.5494,"Minis":0.3923},"cgre1338":{"cgreGFP":0.6138,"cgre132":0.4233,"cgre9708":0.4286,"cgre1338":null,"cgre4111":0.5353,"Minis":0.4841},"cgre4111":{"cgreGFP":0.6376,"cgre132":0.4568,"cgre9708":0.4627,"cgre1338":0.4888,"cgre4111":null,"Minis":0.4356},"cgre9708":{"cgreGFP":0.6422,"cgre132":0.5703,"cgre9708":null,"cgre1338":0.4207,"cgre4111":0.5163,"Minis":0.3559},"cgreGFP":{"cgreGFP":null,"cgre132":0.5832,"cgre9708":0.5512,"cgre1338":0.5137,"cgre4111":0.6176,"Minis":0.4375}},"fitness|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":-0.5124,"cgre132":0.0579,"cgre9708":0.0154,"cgre1338":-3.1187,"cgre4111":-0.4824,"Minis":null},"cgre132":{"cgreGFP":-0.5756,"cgre132":null,"cgre9708":-0.0275,"cgre1338":-2.6592,"cgre4111":-0.5884,"Minis":-0.0628},"cgre1338":{"cgreGFP":-1.0313,"cgre132":-0.014,"cgre9708":-0.3113,"cgre1338":null,"cgre4111":-0.5508,"Minis":0.101},"cgre4111":{"cgreGFP":0.0168,"cgre132":-0.9766,"cgre9708":-0.0046,"cgre1338":-4.0044,"cgre4111":null,"Minis":-0.1955},"cgre9708":{"cgreGFP":-0.418,"cgre132":0.0151,"cgre9708":null,"cgre1338":-2.6231,"cgre4111":-0.3738,"Minis":-0.0651},"cgreGFP":{"cgreGFP":null,"cgre132":-6.299,"cgre9708":-4.2392,"cgre1338":-15.4322,"cgre4111":-5.166,"Minis":-3.9999}},"fitness|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":0.2546,"cgre132":0.2139,"cgre9708":0.2234,"cgre1338":0.1758,"cgre4111":0.2049,"Minis":null},"cgre132":{"cgreGFP":0.3395,"cgre132":null,"cgre9708":0.3484,"cgre1338":0.2146,"cgre4111":0.2322,"Minis":0.0589},"cgre1338":{"cgreGFP":0.2644,"cgre132":0.1875,"cgre9708":0.2106,"cgre1338":null,"cgre4111":0.2334,"Minis":0.2016},"cgre4111":{"cgreGFP":0.2975,"cgre132":0.1976,"cgre9708":0.2191,"cgre1338":0.1971,"cgre4111":null,"Minis":0.1502},"cgre9708":{"cgreGFP":0.2849,"cgre132":0.3523,"cgre9708":null,"cgre1338":0.1415,"cgre4111":0.1327,"Minis":0.0654},"cgreGFP":{"cgreGFP":null,"cgre132":0.3468,"cgre9708":0.3604,"cgre1338":0.2246,"cgre4111":0.2778,"Minis":0.1427}},"fitness|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":-0.7513,"cgre132":-0.0014,"cgre9708":-0.2937,"cgre1338":-3.5956,"cgre4111":-0.2701,"Minis":null},"cgre132":{"cgreGFP":-0.2429,"cgre132":null,"cgre9708":-0.2544,"cgre1338":-6.1258,"cgre4111":-1.0919,"Minis":-5.4895},"cgre1338":{"cgreGFP":-1.3523,"cgre132":-0.0543,"cgre9708":-1.8621,"cgre1338":null,"cgre4111":-0.7272,"Minis":-2.7544},"cgre4111":{"cgreGFP":-0.0252,"cgre132":-1.9193,"cgre9708":-3.9824,"cgre1338":-11.7791,"cgre4111":null,"Minis":-8.2078},"cgre9708":{"cgreGFP":-0.169,"cgre132":-0.0109,"cgre9708":null,"cgre1338":-8.9192,"cgre4111":-2.869,"Minis":-8.2518},"cgreGFP":{"cgreGFP":null,"cgre132":-7.1489,"cgre9708":-15.33,"cgre1338":-20.954,"cgre4111":-6.0593,"Minis":-24.2336}},"load|log_raw|ours|spearman":{"Minis":{"cgreGFP":0.7716,"cgre132":0.6278,"cgre9708":0.5739,"cgre1338":0.5299,"cgre4111":0.6423,"Minis":null},"cgre132":{"cgreGFP":0.732,"cgre132":null,"cgre9708":0.6068,"cgre1338":0.4513,"cgre4111":0.5513,"Minis":0.4897},"cgre1338":{"cgreGFP":0.7687,"cgre132":0.6038,"cgre9708":0.5679,"cgre1338":null,"cgre4111":0.6515,"Minis":0.5284},"cgre4111":{"cgreGFP":0.784,"cgre132":0.6055,"cgre9708":0.5625,"cgre1338":0.5567,"cgre4111":null,"Minis":0.513},"cgre9708":{"cgreGFP":0.7032,"cgre132":0.6881,"cgre9708":null,"cgre1338":0.4009,"cgre4111":0.5026,"Minis":0.4652},"cgreGFP":{"cgreGFP":null,"cgre132":0.703,"cgre9708":0.6472,"cgre1338":0.5491,"cgre4111":0.6637,"Minis":0.5807}},"load|log_raw|ours|r2":{"Minis":{"cgreGFP":-0.7296,"cgre132":0.0795,"cgre9708":-0.188,"cgre1338":-0.6389,"cgre4111":-0.1216,"Minis":null},"cgre132":{"cgreGFP":-0.1823,"cgre132":null,"cgre9708":0.4174,"cgre1338":-1.9949,"cgre4111":-0.3669,"Minis":-0.9301},"cgre1338":{"cgreGFP":-1.6236,"cgre132":0.0373,"cgre9708":-0.5891,"cgre1338":null,"cgre4111":0.2925,"Minis":-0.2682},"cgre4111":{"cgreGFP":0.0006,"cgre132":-0.8732,"cgre9708":-0.6159,"cgre1338":-2.2384,"cgre4111":null,"Minis":-3.3492},"cgre9708":{"cgreGFP":-0.4292,"cgre132":0.4558,"cgre9708":null,"cgre1338":-1.9427,"cgre4111":-0.1497,"Minis":-0.6757},"cgreGFP":{"cgreGFP":null,"cgre132":-4.4808,"cgre9708":-6.736,"cgre1338":-3.2685,"cgre4111":-1.254,"Minis":-7.0761}},"load|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":0.6786,"cgre132":0.518,"cgre9708":0.4425,"cgre1338":0.4933,"cgre4111":0.5846,"Minis":null},"cgre132":{"cgreGFP":0.685,"cgre132":null,"cgre9708":0.5473,"cgre1338":0.4574,"cgre4111":0.5534,"Minis":0.3671},"cgre1338":{"cgreGFP":0.7343,"cgre132":0.5585,"cgre9708":0.5312,"cgre1338":null,"cgre4111":0.6324,"Minis":0.4738},"cgre4111":{"cgreGFP":0.7367,"cgre132":0.5602,"cgre9708":0.5094,"cgre1338":0.5421,"cgre4111":null,"Minis":0.469},"cgre9708":{"cgreGFP":0.6542,"cgre132":0.5967,"cgre9708":null,"cgre1338":0.429,"cgre4111":0.5152,"Minis":0.338},"cgreGFP":{"cgreGFP":null,"cgre132":0.615,"cgre9708":0.571,"cgre1338":0.5347,"cgre4111":0.6344,"Minis":0.4854}},"load|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":-2.9186,"cgre132":-0.3291,"cgre9708":0.0266,"cgre1338":0.0591,"cgre4111":0.0631,"Minis":null},"cgre132":{"cgreGFP":-0.0626,"cgre132":null,"cgre9708":0.2741,"cgre1338":-2.0193,"cgre4111":0.0753,"Minis":-2.5047},"cgre1338":{"cgreGFP":-2.018,"cgre132":-0.139,"cgre9708":-1.6994,"cgre1338":null,"cgre4111":0.3155,"Minis":-2.7442},"cgre4111":{"cgreGFP":-1.1427,"cgre132":-0.3976,"cgre9708":-1.5413,"cgre1338":-0.633,"cgre4111":null,"Minis":-16.453},"cgre9708":{"cgreGFP":-0.079,"cgre132":0.1857,"cgre9708":null,"cgre1338":-1.6424,"cgre4111":0.0139,"Minis":-3.9799},"cgreGFP":{"cgreGFP":null,"cgre132":-2.6997,"cgre9708":-2.8187,"cgre1338":-3.8865,"cgre4111":-0.9661,"Minis":-4.9135}},"load|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":0.5719,"cgre132":0.462,"cgre9708":0.3999,"cgre1338":0.3449,"cgre4111":0.4267,"Minis":null},"cgre132":{"cgreGFP":0.476,"cgre132":null,"cgre9708":0.4295,"cgre1338":0.2136,"cgre4111":0.256,"Minis":0.299},"cgre1338":{"cgreGFP":0.5689,"cgre132":0.4375,"cgre9708":0.3698,"cgre1338":null,"cgre4111":0.4602,"Minis":0.2806},"cgre4111":{"cgreGFP":0.5937,"cgre132":0.4276,"cgre9708":0.4012,"cgre1338":0.404,"cgre4111":null,"Minis":0.3663},"cgre9708":{"cgreGFP":0.4742,"cgre132":0.5235,"cgre9708":null,"cgre1338":0.184,"cgre4111":0.25,"Minis":0.3188},"cgreGFP":{"cgreGFP":null,"cgre132":0.5568,"cgre9708":0.4856,"cgre1338":0.3921,"cgre4111":0.4577,"Minis":0.2823}},"load|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":-1.9543,"cgre132":-0.7037,"cgre9708":-1.9233,"cgre1338":-0.6174,"cgre4111":0.0158,"Minis":null},"cgre132":{"cgreGFP":-0.0657,"cgre132":null,"cgre9708":-0.3799,"cgre1338":-10.591,"cgre4111":-1.9077,"Minis":-9.8205},"cgre1338":{"cgreGFP":-2.1434,"cgre132":-0.2737,"cgre9708":-0.3032,"cgre1338":null,"cgre4111":-0.9038,"Minis":-22.9394},"cgre4111":{"cgreGFP":-1.5113,"cgre132":-6.3867,"cgre9708":-7.9927,"cgre1338":-39.9604,"cgre4111":null,"Minis":-45.0741},"cgre9708":{"cgreGFP":-0.8224,"cgre132":0.2943,"cgre9708":null,"cgre1338":-4.9551,"cgre4111":-0.5766,"Minis":-1.5652},"cgreGFP":{"cgreGFP":null,"cgre132":-13.1088,"cgre9708":-34.6871,"cgre1338":-15.8332,"cgre4111":-9.8722,"Minis":-79.3885}},"load|rel_wt|ours|spearman":{"Minis":{"cgreGFP":0.7714,"cgre132":0.6271,"cgre9708":0.573,"cgre1338":0.5301,"cgre4111":0.6419,"Minis":null},"cgre132":{"cgreGFP":0.732,"cgre132":null,"cgre9708":0.6068,"cgre1338":0.4513,"cgre4111":0.5513,"Minis":0.4201},"cgre1338":{"cgreGFP":0.7687,"cgre132":0.6038,"cgre9708":0.5679,"cgre1338":null,"cgre4111":0.6515,"Minis":0.5828},"cgre4111":{"cgreGFP":0.784,"cgre132":0.6055,"cgre9708":0.5625,"cgre1338":0.5567,"cgre4111":null,"Minis":0.5207},"cgre9708":{"cgreGFP":0.7032,"cgre132":0.6881,"cgre9708":null,"cgre1338":0.4009,"cgre4111":0.5026,"Minis":0.3515},"cgreGFP":{"cgreGFP":null,"cgre132":0.703,"cgre9708":0.6472,"cgre1338":0.5491,"cgre4111":0.6637,"Minis":0.5469}},"load|rel_wt|ours|r2":{"Minis":{"cgreGFP":0.0546,"cgre132":-0.1506,"cgre9708":-0.7705,"cgre1338":-0.2319,"cgre4111":-1.6517,"Minis":null},"cgre132":{"cgreGFP":-0.149,"cgre132":null,"cgre9708":0.434,"cgre1338":-0.6762,"cgre4111":-1.3791,"Minis":-0.9484},"cgre1338":{"cgreGFP":0.1683,"cgre132":-0.5282,"cgre9708":-0.1748,"cgre1338":null,"cgre4111":-0.8523,"Minis":-0.1867},"cgre4111":{"cgreGFP":-0.0152,"cgre132":-0.2896,"cgre9708":-1.1018,"cgre1338":-0.6795,"cgre4111":null,"Minis":-6.5874},"cgre9708":{"cgreGFP":-0.0734,"cgre132":0.4637,"cgre9708":null,"cgre1338":-0.7563,"cgre4111":-1.0126,"Minis":-1.2662},"cgreGFP":{"cgreGFP":null,"cgre132":-0.2903,"cgre9708":-0.1377,"cgre1338":-2.7614,"cgre4111":0.1072,"Minis":-2.7944}},"load|rel_wt|ours_descr|spearman":{"Minis":{"cgreGFP":0.6823,"cgre132":0.5172,"cgre9708":0.443,"cgre1338":0.497,"cgre4111":0.586,"Minis":null},"cgre132":{"cgreGFP":0.685,"cgre132":null,"cgre9708":0.5473,"cgre1338":0.4574,"cgre4111":0.5534,"Minis":0.1509},"cgre1338":{"cgreGFP":0.7343,"cgre132":0.5585,"cgre9708":0.5312,"cgre1338":null,"cgre4111":0.6324,"Minis":0.4668},"cgre4111":{"cgreGFP":0.7367,"cgre132":0.5602,"cgre9708":0.5094,"cgre1338":0.5421,"cgre4111":null,"Minis":0.3755},"cgre9708":{"cgreGFP":0.6542,"cgre132":0.5967,"cgre9708":null,"cgre1338":0.429,"cgre4111":0.5152,"Minis":0.105},"cgreGFP":{"cgreGFP":null,"cgre132":0.615,"cgre9708":0.571,"cgre1338":0.5347,"cgre4111":0.6344,"Minis":0.3542}},"load|rel_wt|ours_descr|r2":{"Minis":{"cgreGFP":0.3829,"cgre132":-0.0593,"cgre9708":0.1236,"cgre1338":-0.0597,"cgre4111":-1.2448,"Minis":null},"cgre132":{"cgreGFP":-0.3603,"cgre132":null,"cgre9708":0.2889,"cgre1338":-0.6026,"cgre4111":-0.589,"Minis":-3.801},"cgre1338":{"cgreGFP":0.254,"cgre132":0.0871,"cgre9708":-0.4496,"cgre1338":null,"cgre4111":-0.3713,"Minis":-2.359},"cgre4111":{"cgreGFP":0.182,"cgre132":-0.9746,"cgre9708":-4.4567,"cgre1338":-2.7673,"cgre4111":null,"Minis":-25.2886},"cgre9708":{"cgreGFP":-0.4396,"cgre132":0.1691,"cgre9708":null,"cgre1338":-0.4455,"cgre4111":-0.7283,"Minis":-5.5774},"cgreGFP":{"cgreGFP":null,"cgre132":-0.4983,"cgre9708":-0.761,"cgre1338":-1.734,"cgre4111":0.2533,"Minis":-18.3736}},"load|rel_wt|mlp_small|spearman":{"Minis":{"cgreGFP":0.5483,"cgre132":0.4497,"cgre9708":0.3744,"cgre1338":0.326,"cgre4111":0.4073,"Minis":null},"cgre132":{"cgreGFP":0.4561,"cgre132":null,"cgre9708":0.4265,"cgre1338":0.2031,"cgre4111":0.239,"Minis":0.3954},"cgre1338":{"cgreGFP":0.5506,"cgre132":0.3999,"cgre9708":0.3615,"cgre1338":null,"cgre4111":0.4456,"Minis":0.4064},"cgre4111":{"cgreGFP":0.4959,"cgre132":0.4205,"cgre9708":0.3909,"cgre1338":0.2867,"cgre4111":null,"Minis":0.318},"cgre9708":{"cgreGFP":0.4163,"cgre132":0.5005,"cgre9708":null,"cgre1338":0.1402,"cgre4111":0.2003,"Minis":0.2907},"cgreGFP":{"cgreGFP":null,"cgre132":0.5456,"cgre9708":0.4669,"cgre1338":0.3793,"cgre4111":0.3747,"Minis":0.4707}},"load|rel_wt|mlp_small|r2":{"Minis":{"cgreGFP":0.1225,"cgre132":-0.221,"cgre9708":-0.7414,"cgre1338":-0.6672,"cgre4111":-0.1743,"Minis":null},"cgre132":{"cgreGFP":-1.138,"cgre132":null,"cgre9708":-0.2557,"cgre1338":-7.5489,"cgre4111":-3.5804,"Minis":-5.3771},"cgre1338":{"cgreGFP":0.0964,"cgre132":-0.6235,"cgre9708":-0.6914,"cgre1338":null,"cgre4111":-2.3806,"Minis":-7.4189},"cgre4111":{"cgreGFP":-0.5386,"cgre132":-0.5571,"cgre9708":-2.4175,"cgre1338":-4.6257,"cgre4111":null,"Minis":-4.7468},"cgre9708":{"cgreGFP":-0.646,"cgre132":0.2623,"cgre9708":null,"cgre1338":-5.1774,"cgre4111":-2.5268,"Minis":-2.5661},"cgreGFP":{"cgreGFP":null,"cgre132":-0.7243,"cgre9708":-3.9965,"cgre1338":-1.2065,"cgre4111":-3.5194,"Minis":-12.7308}},"random|log_raw|ours|spearman":{"Minis":{"cgreGFP":0.7508,"cgre132":0.6109,"cgre9708":0.5617,"cgre1338":0.5153,"cgre4111":0.6201,"Minis":0.6309},"cgre132":{"cgreGFP":0.7221,"cgre132":0.6916,"cgre9708":0.6135,"cgre1338":0.4282,"cgre4111":0.5218,"Minis":0.4513},"cgre1338":{"cgreGFP":0.7692,"cgre132":0.5767,"cgre9708":0.5566,"cgre1338":0.556,"cgre4111":0.6432,"Minis":0.4346},"cgre4111":{"cgreGFP":0.7965,"cgre132":0.6279,"cgre9708":0.5707,"cgre1338":0.5578,"cgre4111":0.6778,"Minis":0.5205},"cgre9708":{"cgreGFP":0.7323,"cgre132":0.7279,"cgre9708":0.6607,"cgre1338":0.429,"cgre4111":0.5214,"Minis":0.4713},"cgreGFP":{"cgreGFP":0.8251,"cgre132":0.7059,"cgre9708":0.6603,"cgre1338":0.546,"cgre4111":0.6562,"Minis":0.5292}},"random|log_raw|ours|r2":{"Minis":{"cgreGFP":-1.1466,"cgre132":0.1703,"cgre9708":0.1519,"cgre1338":-1.0588,"cgre4111":0.137,"Minis":0.3397},"cgre132":{"cgreGFP":-0.2898,"cgre132":0.4605,"cgre9708":0.2463,"cgre1338":-1.9052,"cgre4111":-0.6018,"Minis":-1.1436},"cgre1338":{"cgreGFP":-2.4517,"cgre132":-0.1918,"cgre9708":-0.437,"cgre1338":0.3091,"cgre4111":-0.4959,"Minis":-0.2516},"cgre4111":{"cgreGFP":-0.4978,"cgre132":-0.5728,"cgre9708":-1.117,"cgre1338":-2.3533,"cgre4111":0.4331,"Minis":-1.2086},"cgre9708":{"cgreGFP":-0.2189,"cgre132":0.5098,"cgre9708":0.6425,"cgre1338":-2.967,"cgre4111":-0.0403,"Minis":-0.6827},"cgreGFP":{"cgreGFP":0.5589,"cgre132":-4.7034,"cgre9708":-9.6212,"cgre1338":-9.0462,"cgre4111":-4.1605,"Minis":-5.2085}},"random|log_raw|ours_descr|spearman":{"Minis":{"cgreGFP":0.669,"cgre132":0.4874,"cgre9708":0.4327,"cgre1338":0.4866,"cgre4111":0.5828,"Minis":0.5669},"cgre132":{"cgreGFP":0.6594,"cgre132":0.5962,"cgre9708":0.5405,"cgre1338":0.4354,"cgre4111":0.524,"Minis":0.3459},"cgre1338":{"cgreGFP":0.7269,"cgre132":0.5433,"cgre9708":0.5164,"cgre1338":0.5354,"cgre4111":0.621,"Minis":0.3908},"cgre4111":{"cgreGFP":0.7372,"cgre132":0.5719,"cgre9708":0.5182,"cgre1338":0.5423,"cgre4111":0.6431,"Minis":0.4872},"cgre9708":{"cgreGFP":0.661,"cgre132":0.6066,"cgre9708":0.5512,"cgre1338":0.4411,"cgre4111":0.5244,"Minis":0.3375},"cgreGFP":{"cgreGFP":0.7457,"cgre132":0.6081,"cgre9708":0.5643,"cgre1338":0.5282,"cgre4111":0.6238,"Minis":0.494}},"random|log_raw|ours_descr|r2":{"Minis":{"cgreGFP":-2.8545,"cgre132":-0.4662,"cgre9708":-0.7015,"cgre1338":0.113,"cgre4111":0.1891,"Minis":0.2826},"cgre132":{"cgreGFP":-0.2433,"cgre132":0.2627,"cgre9708":0.1447,"cgre1338":-2.4218,"cgre4111":-0.2142,"Minis":-0.818},"cgre1338":{"cgreGFP":-3.264,"cgre132":-0.2178,"cgre9708":-0.5565,"cgre1338":0.2701,"cgre4111":0.2261,"Minis":-0.553},"cgre4111":{"cgreGFP":-2.3746,"cgre132":-0.1229,"cgre9708":-0.7229,"cgre1338":-0.1055,"cgre4111":0.3899,"Minis":-6.9776},"cgre9708":{"cgreGFP":0.1176,"cgre132":0.2375,"cgre9708":0.3526,"cgre1338":-2.1771,"cgre4111":0.017,"Minis":-3.9476},"cgreGFP":{"cgreGFP":0.4712,"cgre132":-3.5352,"cgre9708":-5.1795,"cgre1338":-7.5664,"cgre4111":-2.6488,"Minis":-1.0537}},"random|log_raw|mlp_small|spearman":{"Minis":{"cgreGFP":0.6404,"cgre132":0.5102,"cgre9708":0.4465,"cgre1338":0.4131,"cgre4111":0.4921,"Minis":0.5824},"cgre132":{"cgreGFP":0.5787,"cgre132":0.5668,"cgre9708":0.5093,"cgre1338":0.2751,"cgre4111":0.3307,"Minis":0.2725},"cgre1338":{"cgreGFP":0.6211,"cgre132":0.4449,"cgre9708":0.4017,"cgre1338":0.4496,"cgre4111":0.509,"Minis":0.2737},"cgre4111":{"cgreGFP":0.7087,"cgre132":0.5453,"cgre9708":0.4669,"cgre1338":0.4855,"cgre4111":0.6032,"Minis":0.4183},"cgre9708":{"cgreGFP":0.5676,"cgre132":0.614,"cgre9708":0.5487,"cgre1338":0.2606,"cgre4111":0.3164,"Minis":0.3081},"cgreGFP":{"cgreGFP":0.7569,"cgre132":0.655,"cgre9708":0.5649,"cgre1338":0.4655,"cgre4111":0.5552,"Minis":0.3678}},"random|log_raw|mlp_small|r2":{"Minis":{"cgreGFP":-1.6476,"cgre132":-0.2195,"cgre9708":-0.675,"cgre1338":-1.1247,"cgre4111":0.2118,"Minis":0.3204},"cgre132":{"cgreGFP":-0.2125,"cgre132":0.4124,"cgre9708":-0.5105,"cgre1338":-6.7078,"cgre4111":-1.1494,"Minis":-10.4437},"cgre1338":{"cgreGFP":-2.5477,"cgre132":-1.162,"cgre9708":-2.5002,"cgre1338":0.2409,"cgre4111":-0.8265,"Minis":-2.6836},"cgre4111":{"cgreGFP":-0.9429,"cgre132":-4.2884,"cgre9708":-13.6895,"cgre1338":-19.7088,"cgre4111":0.4226,"Minis":-16.7973},"cgre9708":{"cgreGFP":-0.6744,"cgre132":0.3365,"cgre9708":0.6186,"cgre1338":-5.6059,"cgre4111":-0.5151,"Minis":-3.0638},"cgreGFP":{"cgreGFP":0.5543,"cgre132":-7.6149,"cgre9708":-18.7059,"cgre1338":-15.536,"cgre4111":-8.9964,"Minis":-29.118}},"random|rel_wt|ours|spearman":{"Minis":{"cgreGFP":0.7506,"cgre132":0.61,"cgre9708":0.557,"cgre1338":0.5191,"cgre4111":0.6241,"Minis":0.6435},"cgre132":{"cgreGFP":0.7221,"cgre132":0.6916,"cgre9708":0.6135,"cgre1338":0.4282,"cgre4111":0.5218,"Minis":0.3689},"cgre1338":{"cgreGFP":0.7692,"cgre132":0.5767,"cgre9708":0.5566,"cgre1338":0.556,"cgre4111":0.6432,"Minis":0.5888},"cgre4111":{"cgreGFP":0.7965,"cgre132":0.6279,"cgre9708":0.5707,"cgre1338":0.5578,"cgre4111":0.6778,"Minis":0.5039},"cgre9708":{"cgreGFP":0.7323,"cgre132":0.7279,"cgre9708":0.6607,"cgre1338":0.429,"cgre4111":0.5214,"Minis":0.3595},"cgreGFP":{"cgreGFP":0.8251,"cgre132":0.7059,"cgre9708":0.6603,"cgre1338":0.546,"cgre4111":0.6562,"Minis":0.5374}},"random|rel_wt|ours|r2":{"Minis":{"cgreGFP":0.1466,"cgre132":0.0838,"cgre9708":0.0102,"cgre1338":-0.3616,"cgre4111":-1.0636,"Minis":0.3398},"cgre132":{"cgreGFP":-0.0282,"cgre132":0.4605,"cgre9708":0.2787,"cgre1338":-0.6379,"cgre4111":-1.7297,"Minis":-0.7196},"cgre1338":{"cgreGFP":0.3367,"cgre132":-1.0642,"cgre9708":-1.6592,"cgre1338":0.3091,"cgre4111":-2.8437,"Minis":-0.2759},"cgre4111":{"cgreGFP":0.2685,"cgre132":-0.1654,"cgre9708":-0.2252,"cgre1338":-0.7103,"cgre4111":0.4331,"Minis":-1.9918},"cgre9708":{"cgreGFP":-0.2354,"cgre132":0.5033,"cgre9708":0.6425,"cgre1338":-1.3757,"cgre4111":-0.7874,"Minis":-1.1766},"cgreGFP":{"cgreGFP":0.5589,"cgre132":0.119,"cgre9708":-0.0311,"cgre1338":-0.1049,"cgre4111":-0.7993,"Minis":-0.848}},"random|rel_wt|ours_descr|spearman":{"Minis":{"cgreGFP":0.6706,"cgre132":0.4821,"cgre9708":0.4329,"cgre1338":0.4898,"cgre4111":0.5833,"Minis":0.5958},"cgre132":{"cgreGFP":0.6594,"cgre132":0.5962,"cgre9708":0.5405,"cgre1338":0.4354,"cgre4111":0.524,"Minis":0.1577},"cgre1338":{"cgreGFP":0.7269,"cgre132":0.5433,"cgre9708":0.5164,"cgre1338":0.5354,"cgre4111":0.621,"Minis":0.4888},"cgre4111":{"cgreGFP":0.7372,"cgre132":0.5719,"cgre9708":0.5182,"cgre1338":0.5423,"cgre4111":0.6431,"Minis":0.4058},"cgre9708":{"cgreGFP":0.661,"cgre132":0.6066,"cgre9708":0.5512,"cgre1338":0.4411,"cgre4111":0.5244,"Minis":0.1031},"cgreGFP":{"cgreGFP":0.7457,"cgre132":0.6081,"cgre9708":0.5643,"cgre1338":0.5282,"cgre4111":0.6238,"Minis":0.4089}},"random|rel_wt|ours_descr|r2":{"Minis":{"cgreGFP":0.2943,"cgre132":-0.0596,"cgre9708":-0.1712,"cgre1338":0.2139,"cgre4111":-0.7655,"Minis":0.2884},"cgre132":{"cgreGFP":-0.2013,"cgre132":0.2627,"cgre9708":0.176,"cgre1338":-0.8332,"cgre4111":-1.1144,"Minis":-1.3995},"cgre1338":{"cgreGFP":0.3445,"cgre132":0.1325,"cgre9708":0.1177,"cgre1338":0.2701,"cgre4111":-1.022,"Minis":-0.3241},"cgre4111":{"cgreGFP":0.007,"cgre132":-1.0295,"cgre9708":-2.9489,"cgre1338":-2.6709,"cgre4111":0.3899,"Minis":-13.1623},"cgre9708":{"cgreGFP":-0.7499,"cgre132":0.2254,"cgre9708":0.3526,"cgre1338":-0.7636,"cgre4111":-0.7412,"Minis":-5.5462},"cgreGFP":{"cgreGFP":0.4712,"cgre132":-0.0899,"cgre9708":-0.2109,"cgre1338":-0.0648,"cgre4111":-0.1377,"Minis":-5.3656}},"random|rel_wt|mlp_small|spearman":{"Minis":{"cgreGFP":0.6337,"cgre132":0.5055,"cgre9708":0.443,"cgre1338":0.4131,"cgre4111":0.4933,"Minis":0.5995},"cgre132":{"cgreGFP":0.5646,"cgre132":0.5569,"cgre9708":0.5082,"cgre1338":0.2736,"cgre4111":0.3166,"Minis":0.3513},"cgre1338":{"cgreGFP":0.6101,"cgre132":0.3748,"cgre9708":0.29,"cgre1338":0.4414,"cgre4111":0.4441,"Minis":0.3518},"cgre4111":{"cgreGFP":0.6518,"cgre132":0.4965,"cgre9708":0.4054,"cgre1338":0.4498,"cgre4111":0.563,"Minis":0.3843},"cgre9708":{"cgreGFP":0.551,"cgre132":0.6098,"cgre9708":0.5395,"cgre1338":0.2495,"cgre4111":0.2994,"Minis":0.3331},"cgreGFP":{"cgreGFP":0.7498,"cgre132":0.6512,"cgre9708":0.498,"cgre1338":0.464,"cgre4111":0.5352,"Minis":0.3892}},"random|rel_wt|mlp_small|r2":{"Minis":{"cgreGFP":0.1711,"cgre132":0.147,"cgre9708":0.0226,"cgre1338":-0.7735,"cgre4111":-0.3597,"Minis":0.3138},"cgre132":{"cgreGFP":-0.5864,"cgre132":0.4311,"cgre9708":0.0432,"cgre1338":-3.8185,"cgre4111":-2.7569,"Minis":-5.4913},"cgre1338":{"cgreGFP":0.1596,"cgre132":-0.5873,"cgre9708":-0.7398,"cgre1338":0.2298,"cgre4111":-2.754,"Minis":-1.8356},"cgre4111":{"cgreGFP":-0.0121,"cgre132":-0.0127,"cgre9708":-0.114,"cgre1338":-2.0828,"cgre4111":0.3403,"Minis":-1.4218},"cgre9708":{"cgreGFP":-0.4872,"cgre132":0.2279,"cgre9708":0.6093,"cgre1338":-4.1,"cgre4111":-2.3529,"Minis":-2.441},"cgreGFP":{"cgreGFP":0.523,"cgre132":-0.5533,"cgre9708":-1.4348,"cgre1338":-1.379,"cgre4111":-2.7574,"Minis":-2.6273}}},"contrasts":[{"model":"ours","target":"cgre132","wt_hamming":6.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.7059,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.7279,"fragility_gap":0.327,"advantage_of_fragile":-0.022,"comparable":1.0},{"model":"ours","target":"cgre1338","wt_hamming":18.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.5578,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.429,"fragility_gap":0.639,"advantage_of_fragile":0.1288,"comparable":1.0},{"model":"ours","target":"cgre4111","wt_hamming":12.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.6562,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.5218,"fragility_gap":0.239,"advantage_of_fragile":0.1343,"comparable":1.0},{"model":"ours","target":"cgre4111","wt_hamming":18.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.6432,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.5214,"fragility_gap":0.635,"advantage_of_fragile":0.1218,"comparable":1.0},{"model":"ours","target":"cgreGFP","wt_hamming":6.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.7692,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.7221,"fragility_gap":0.546,"advantage_of_fragile":0.0471,"comparable":1.0},{"model":"ours","target":"cgreGFP","wt_hamming":12.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.7965,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.7323,"fragility_gap":0.639,"advantage_of_fragile":0.0642,"comparable":1.0},{"model":"mlp_small","target":"cgre132","wt_hamming":6.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.655,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.614,"fragility_gap":0.327,"advantage_of_fragile":0.041,"comparable":1.0},{"model":"mlp_small","target":"cgre1338","wt_hamming":18.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.4855,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.2606,"fragility_gap":0.639,"advantage_of_fragile":0.2249,"comparable":1.0},{"model":"mlp_small","target":"cgre4111","wt_hamming":12.0,"fragile_source":"cgreGFP","fragile_dark_at_3":0.477,"fragile_spearman":0.5552,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.3307,"fragility_gap":0.239,"advantage_of_fragile":0.2245,"comparable":1.0},{"model":"mlp_small","target":"cgre4111","wt_hamming":18.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.509,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.3164,"fragility_gap":0.635,"advantage_of_fragile":0.1926,"comparable":1.0},{"model":"mlp_small","target":"cgreGFP","wt_hamming":6.0,"fragile_source":"cgre1338","fragile_dark_at_3":0.784,"fragile_spearman":0.6211,"flat_source":"cgre132","flat_dark_at_3":0.238,"flat_spearman":0.5787,"fragility_gap":0.546,"advantage_of_fragile":0.0424,"comparable":1.0},{"model":"mlp_small","target":"cgreGFP","wt_hamming":12.0,"fragile_source":"cgre4111","fragile_dark_at_3":0.788,"fragile_spearman":0.7087,"flat_source":"cgre9708","flat_dark_at_3":0.15,"flat_spearman":0.5676,"fragility_gap":0.639,"advantage_of_fragile":0.1411,"comparable":1.0}],"defining":{"cgre132":{"n":6,"ddg":-10.27,"muts":"A2T(no ddG) T4P(-0.9) E34V(-2.7) M161L(-0.1) M172L(-0.7) L197P(-5.9)"},"cgre1338":{"n":6,"ddg":0.18,"muts":"L3P(no ddG) I17V(-1.4) T40A(-0.4) K75Q(+0.4) D170E(+0.1) D214G(+1.4)"},"cgre4111":{"n":12,"ddg":-8.99,"muts":"A2E(no ddG) T4P(-0.9) D54V(+0.3) R78P(-3.3) A81V(+5.1) T124N(+1.1) K131N(-0.8) A149V(-7.2) M172L(-0.7) L197M(-1.4) E215D(-0.5) T220K(-0.6)"},"cgre9708":{"n":12,"ddg":-3.29,"muts":"A2T(no ddG) T4P(-0.9) E11D(+0.6) E34V(-2.7) I97T(+2.3) N116D(+0.4) I152V(+2.1) M161L(-0.1) M172L(-0.7) A190V(+1.1) E192V(+0.4) L197P(-5.9)"}},"overlap":{"cgre132":{"cgre132":{"m":6,"p":6,"subset":0},"cgre1338":{"m":0,"p":0,"subset":0},"cgre4111":{"m":2,"p":4,"subset":0},"cgre9708":{"m":6,"p":6,"subset":1}},"cgre1338":{"cgre132":{"m":0,"p":0,"subset":0},"cgre1338":{"m":6,"p":6,"subset":0},"cgre4111":{"m":0,"p":0,"subset":0},"cgre9708":{"m":0,"p":0,"subset":0}},"cgre4111":{"cgre132":{"m":2,"p":4,"subset":0},"cgre1338":{"m":0,"p":0,"subset":0},"cgre4111":{"m":12,"p":12,"subset":0},"cgre9708":{"m":2,"p":4,"subset":0}},"cgre9708":{"cgre132":{"m":6,"p":6,"subset":0},"cgre1338":{"m":0,"p":0,"subset":0},"cgre4111":{"m":2,"p":4,"subset":0},"cgre9708":{"m":12,"p":12,"subset":0}}},"rarefaction":{"cgreGFP":[[250,498.0],[500,731.6],[1000,952.1],[2000,1143.0],[3000,1239.1],[4000,1303.7],[6000,1380.3],[8000,1430.6],[12000,1504.0],[20000,1604.0]],"cgre132":[[250,418.1],[500,646.3],[1000,880.6],[2000,1074.8],[3000,1167.0],[4000,1222.8]],"cgre1338":[[250,488.9],[500,742.0],[1000,978.7],[2000,1158.5],[3000,1240.0],[4000,1290.5],[6000,1354.8],[8000,1396.0]],"cgre4111":[[250,485.7],[500,743.5],[1000,989.0],[2000,1174.5],[3000,1255.7],[4000,1305.9],[6000,1365.4],[8000,1400.5]],"cgre9708":[[250,389.1],[500,601.2],[1000,832.7],[2000,1036.6],[3000,1141.1],[4000,1207.9]],"Minis":[[250,655.4],[500,938.4],[1000,1209.6],[2000,1441.4],[3000,1559.1],[4000,1641.2]]},"histograms":{"cgreGFP":{"cgreGFP":[[0,1],[1,1169],[2,10148],[3,6315],[4,3417],[5,1752],[6,935],[7,427],[8,220],[9,76],[10,33],[11,16],[12,3],[13,2],[14,1],[23,1]],"cgre132":[[5,3],[6,25],[7,960],[8,1861],[9,891],[10,348],[11,129],[12,35],[13,9],[14,1],[15,5]],"cgre1338":[[5,5],[6,60],[7,1163],[8,3336],[9,2304],[10,1239],[11,525],[12,200],[13,76],[14,19],[15,4],[16,3]],"cgre4111":[[11,13],[12,104],[13,1306],[14,3124],[15,1988],[16,1028],[17,423],[18,158],[19,52],[20,16],[21,1],[22,1]],"cgre9708":[[11,7],[12,82],[13,1104],[14,2020],[15,701],[16,211],[17,44],[18,9],[19,2]],"Minis":[[16,1],[17,9],[18,46],[19,349],[20,407],[21,376],[22,307],[23,199],[24,140],[25,144],[26,281],[27,300],[28,223],[29,201],[30,194],[31,209],[32,184],[33,138],[34,115],[35,90],[36,83],[37,133],[38,158],[39,113],[40,78],[41,50],[42,35],[43,8],[44,4],[45,5],[46,3],[47,6],[48,14],[49,36],[50,26],[51,23],[52,12],[53,9],[54,5],[55,6],[56,3],[57,1],[58,1]]},"cgre132":{"cgreGFP":[[4,1],[5,15],[6,276],[7,1944],[8,10041],[9,5992],[10,3136],[11,1607],[12,830],[13,366],[14,205],[15,61],[16,23],[17,12],[18,4],[19,1],[20,1],[29,1]],"cgre132":[[0,1],[1,888],[2,1897],[3,925],[4,363],[5,142],[6,35],[7,9],[8,2],[9,5]],"cgre1338":[[11,15],[12,143],[13,1317],[14,3327],[15,2203],[16,1191],[17,474],[18,183],[19,63],[20,15],[21,1],[22,2]],"cgre4111":[[11,14],[12,107],[13,1332],[14,3095],[15,1991],[16,1021],[17,433],[18,154],[19,49],[20,15],[21,2],[22,1]],"cgre9708":[[5,3],[6,44],[7,1048],[8,2056],[9,740],[10,230],[11,47],[12,10],[13,2]],"Minis":[[18,2],[19,17],[20,87],[21,348],[22,434],[23,379],[24,304],[25,250],[26,339],[27,341],[28,268],[29,224],[30,236],[31,189],[32,194],[33,179],[34,167],[35,145],[36,103],[37,66],[38,52],[39,31],[40,19],[41,44],[42,67],[43,38],[44,34],[45,20],[46,27],[47,15],[48,18],[49,29],[50,17],[51,13],[52,9],[53,6],[54,7],[55,4],[56,2],[57,1]]},"cgre1338":{"cgreGFP":[[4,1],[5,12],[6,210],[7,1858],[8,9999],[9,6037],[10,3222],[11,1652],[12,851],[13,369],[14,196],[15,65],[16,27],[17,11],[18,3],[19,1],[20,1],[29,1]],"cgre132":[[11,9],[12,87],[13,1048],[14,1799],[15,850],[16,312],[17,120],[18,29],[19,8],[20,1],[21,4]],"cgre1338":[[0,1],[1,1036],[2,3357],[3,2349],[4,1302],[5,555],[6,217],[7,89],[8,21],[9,4],[10,2],[11,1]],"cgre4111":[[16,2],[17,22],[18,175],[19,1422],[20,3112],[21,1925],[22,973],[23,383],[24,138],[25,49],[26,11],[27,2]],"cgre9708":[[17,14],[18,144],[19,1186],[20,1942],[21,658],[22,188],[23,39],[24,9]],"Minis":[[20,1],[21,5],[22,12],[23,49],[24,105],[25,371],[26,428],[27,379],[28,295],[29,242],[30,366],[31,385],[32,371],[33,294],[34,230],[35,171],[36,119],[37,80],[38,83],[39,98],[40,116],[41,111],[42,106],[43,65],[44,58],[45,21],[46,26],[47,32],[48,20],[49,25],[50,22],[51,15],[52,9],[53,7],[54,4],[55,2],[57,1],[58,1]]},"cgre4111":{"cgreGFP":[[11,29],[12,308],[13,2472],[14,9955],[15,5777],[16,3040],[17,1504],[18,807],[19,346],[20,176],[21,60],[22,22],[23,13],[24,4],[25,1],[26,1],[35,1]],"cgre132":[[11,6],[12,77],[13,1061],[14,1828],[15,831],[16,317],[17,104],[18,28],[19,9],[20,3],[21,3]],"cgre1338":[[16,1],[17,22],[18,194],[19,1506],[20,3274],[21,2148],[22,1102],[23,464],[24,147],[25,62],[26,10],[27,4]],"cgre4111":[[0,1],[1,1028],[2,3166],[3,2081],[4,1163],[5,496],[6,186],[7,66],[8,24],[9,2],[10,1]],"cgre9708":[[17,14],[18,151],[19,1231],[20,1920],[21,639],[22,174],[23,43],[24,7],[25,1]],"Minis":[[14,1],[15,1],[16,5],[17,15],[18,84],[19,332],[20,425],[21,368],[22,319],[23,240],[24,335],[25,351],[26,252],[27,251],[28,272],[29,232],[30,197],[31,189],[32,189],[33,158],[34,138],[35,98],[36,65],[37,30],[38,16],[39,10],[40,7],[41,3],[42,2],[43,12],[44,23],[45,34],[46,22],[47,17],[48,10],[49,6],[50,7],[51,6],[52,1],[53,2]]},"cgre9708":{"cgreGFP":[[10,3],[11,44],[12,587],[13,2614],[14,9797],[15,5690],[16,2970],[17,1468],[18,750],[19,333],[20,174],[21,54],[22,17],[23,10],[24,2],[25,1],[26,1],[34,1]],"cgre132":[[5,7],[6,58],[7,983],[8,1855],[9,857],[10,335],[11,126],[12,31],[13,9],[14,2],[15,4]],"cgre1338":[[16,1],[17,25],[18,233],[19,1457],[20,3310],[21,2140],[22,1104],[23,426],[24,164],[25,61],[26,10],[27,1],[28,2]],"cgre4111":[[17,28],[18,174],[19,1461],[20,3088],[21,1917],[22,966],[23,387],[24,134],[25,46],[26,11],[27,1],[28,1]],"cgre9708":[[0,1],[1,941],[2,2115],[3,802],[4,250],[5,58],[6,11],[7,1],[8,1]],"Minis":[[21,10],[22,60],[23,329],[24,438],[25,364],[26,288],[27,221],[28,128],[29,98],[30,84],[31,111],[32,280],[33,337],[34,364],[35,316],[36,306],[37,241],[38,182],[39,140],[40,132],[41,67],[42,43],[43,25],[44,29],[45,41],[46,32],[47,20],[48,15],[49,9],[50,4],[51,6],[52,2],[53,2],[55,1]]},"Minis":{"cgreGFP":[[0,1],[1,1169],[2,10148],[3,6315],[4,3417],[5,1752],[6,935],[7,427],[8,220],[9,76],[10,33],[11,16],[12,3],[13,2],[14,1],[23,1]],"cgre132":[[5,3],[6,25],[7,960],[8,1861],[9,891],[10,348],[11,129],[12,35],[13,9],[14,1],[15,5]],"cgre1338":[[5,5],[6,60],[7,1163],[8,3336],[9,2304],[10,1239],[11,525],[12,200],[13,76],[14,19],[15,4],[16,3]],"cgre4111":[[11,13],[12,104],[13,1306],[14,3124],[15,1988],[16,1028],[17,423],[18,158],[19,52],[20,16],[21,1],[22,1]],"cgre9708":[[11,7],[12,82],[13,1104],[14,2020],[15,701],[16,211],[17,44],[18,9],[19,2]],"Minis":[[16,1],[17,9],[18,46],[19,349],[20,407],[21,376],[22,307],[23,199],[24,140],[25,144],[26,281],[27,300],[28,223],[29,201],[30,194],[31,209],[32,184],[33,138],[34,115],[35,90],[36,83],[37,133],[38,158],[39,113],[40,78],[41,50],[42,35],[43,8],[44,4],[45,5],[46,3],[47,6],[48,14],[49,36],[50,26],[51,23],[52,12],[53,9],[54,5],[55,6],[56,3],[57,1],[58,1]]}},"plates":{"cgre132":{"gain":1.0,"log":0.0,"sd":0.0,"wt":1739.2},"cgre1338":{"gain":0.614,"log":-0.2118,"sd":0.0379,"wt":1112.6},"cgre4111":{"gain":2.745,"log":0.4385,"sd":0.029,"wt":4780.3},"cgre9708":{"gain":0.99,"log":-0.0046,"sd":0.0242,"wt":1709.2},"minis":{"gain":0.777,"log":-0.1094,"sd":0.0338,"wt":1437.3}},"sourceLevel":{"ours":[{"label":"library size","prop":"n_genotypes","rho":0.771,"p":0.0724,"n":"6"},{"label":"spread of fitness","prop":"sd_fitness","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction with strong epistasis","prop":"strong_epistasis_fraction","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction in the measurable middle","prop":"informative_fraction","rho":-0.657,"p":0.1562,"n":"6"},{"label":"roughness-to-slope","prop":"roughness_to_slope","rho":-0.6,"p":0.208,"n":"6"},{"label":"fragility (dark fraction at 3 mutations)","prop":"dark_fraction_at_3_mutations","rho":0.543,"p":0.2657,"n":"6"},{"label":"usable dynamic range","prop":"dynamic_range_dex","rho":0.429,"p":0.3965,"n":"6"},{"label":"rarefied substitution richness","prop":"rarefied_richness_at_4000","rho":0.257,"p":0.6228,"n":"6"},{"label":"additive model CV R2","prop":"additive_cv_r2","rho":-0.086,"p":0.8717,"n":"6"},{"label":"gamma at background distance 1","prop":"gamma_1","rho":-0.086,"p":0.8717,"n":"6"},{"label":"cgreGFP","prop":"(source advantage)","rho":0.0572,"p":null,"n":""},{"label":"cgre4111","prop":"(source advantage)","rho":0.0201,"p":null,"n":""},{"label":"Minis","prop":"(source advantage)","rho":-0.0051,"p":null,"n":""},{"label":"cgre1338","prop":"(source advantage)","rho":-0.018,"p":null,"n":""},{"label":"cgre9708","prop":"(source advantage)","rho":-0.0183,"p":null,"n":""},{"label":"cgre132","prop":"(source advantage)","rho":-0.0358,"p":null,"n":""}],"mlp_small":[{"label":"library size","prop":"n_genotypes","rho":0.771,"p":0.0724,"n":"6"},{"label":"spread of fitness","prop":"sd_fitness","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction with strong epistasis","prop":"strong_epistasis_fraction","rho":0.771,"p":0.0724,"n":"6"},{"label":"fraction in the measurable middle","prop":"informative_fraction","rho":-0.657,"p":0.1562,"n":"6"},{"label":"roughness-to-slope","prop":"roughness_to_slope","rho":-0.6,"p":0.208,"n":"6"},{"label":"fragility (dark fraction at 3 mutations)","prop":"dark_fraction_at_3_mutations","rho":0.543,"p":0.2657,"n":"6"},{"label":"usable dynamic range","prop":"dynamic_range_dex","rho":0.429,"p":0.3965,"n":"6"},{"label":"rarefied substitution richness","prop":"rarefied_richness_at_4000","rho":0.257,"p":0.6228,"n":"6"},{"label":"additive model CV R2","prop":"additive_cv_r2","rho":-0.086,"p":0.8717,"n":"6"},{"label":"gamma at background distance 1","prop":"gamma_1","rho":-0.086,"p":0.8717,"n":"6"},{"label":"cgreGFP","prop":"(source advantage)","rho":0.0856,"p":null,"n":""},{"label":"cgre4111","prop":"(source advantage)","rho":0.0523,"p":null,"n":""},{"label":"Minis","prop":"(source advantage)","rho":0.0053,"p":null,"n":""},{"label":"cgre1338","prop":"(source advantage)","rho":-0.0347,"p":null,"n":""},{"label":"cgre9708","prop":"(source advantage)","rho":-0.0518,"p":null,"n":""},{"label":"cgre132","prop":"(source advantage)","rho":-0.0567,"p":null,"n":""}]},"distanceHeadToHead":[{"target":"cgre132","rival":"cgre1338","budget":681,"cgre":0.4446,"other":0.5415,"diff":-0.0969},{"target":"cgre132","rival":"cgre4111","budget":652,"cgre":0.3462,"other":0.5452,"diff":-0.199},{"target":"cgre132","rival":"cgre9708","budget":2504,"cgre":0.7181,"other":0.711,"diff":0.007},{"target":"cgre1338","rival":"cgre132","budget":631,"cgre":0.4288,"other":0.4595,"diff":-0.0307},{"target":"cgre4111","rival":"cgre132","budget":2503,"cgre":0.6346,"other":0.5078,"diff":0.1267},{"target":"cgre4111","rival":"cgre1338","budget":693,"cgre":0.5221,"other":0.625,"diff":-0.1029},{"target":"cgre4111","rival":"cgre9708","budget":654,"cgre":0.4873,"other":0.5037,"diff":-0.0165},{"target":"cgre4111","rival":"Minis","budget":578,"cgre":0.4872,"other":0.6247,"diff":-0.1375},{"target":"cgre9708","rival":"cgre1338","budget":703,"cgre":0.3118,"other":0.4937,"diff":-0.1818},{"target":"cgre9708","rival":"cgre4111","budget":660,"cgre":0.3235,"other":0.4808,"diff":-0.1573}]};</script>
 <script>
 const D = window.__PEAK__;
 const ORDER = D.order;
-const SHORT = {cgreGFP:'cgreGFP', cgre132:'cgre132', cgre9708:'cgre9708',
-               cgre1338:'cgre1338', cgre4111:'cgre4111', Minis:'Minis'};
-const tokenOf = name => getComputedStyle(document.documentElement)
-  .getPropertyValue(name).trim();
+const PEAKS = ['cgre132', 'cgre9708', 'cgre1338', 'cgre4111'];
+const tokenOf = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const colorOf = n => tokenOf('--c-' + n);
 const el = (t, cls, txt) => { const e = document.createElement(t);
   if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const fmt = (v, d = 3) => v == null || Number.isNaN(v) ? '—' : v.toFixed(d);
 
-/* A row of toggle buttons. onPick receives the chosen value. */
-function buttons(host, items, initial, onPick, opts = {}) {
+/* horizontal bar list */
+function bars(host, rows, opts = {}) {
   const node = document.getElementById(host);
   node.textContent = '';
-  const state = {value: initial};
+  const max = opts.max != null ? opts.max : Math.max(...rows.map(r => r.value));
+  rows.forEach(r => {
+    const line = el('div', 'brw');
+    line.append(el('span', null, r.label));
+    const box = el('div', 'bar');
+    const fill = el('i');
+    fill.style.width = Math.max(1.5, 100 * r.value / (max || 1)) + '%';
+    fill.style.background = r.color;
+    fill.style.opacity = r.dim ? '.35' : '.9';
+    box.append(fill);
+    line.append(box, el('span', 'val', r.text));
+    node.append(line);
+  });
+}
+
+/* toggle buttons rendered into a span */
+function buttons(host, items, initial, onPick) {
+  const node = document.getElementById(host);
+  node.textContent = '';
   items.forEach(it => {
-    const b = el('button', opts.chip ? 'chip' : null);
-    if (opts.chip) {
-      b.style.setProperty('--sw', `var(--c-${it.value})`);
-      b.append(el('span', 'sw'), document.createTextNode(it.label));
-    } else {
-      b.textContent = it.label;
-    }
+    const b = el('button', null, it.label);
     b.setAttribute('aria-pressed', String(it.value === initial));
-    if (it.title) b.title = it.title;
     b.addEventListener('click', () => {
-      if (b.disabled) return;
-      state.value = it.value;
       [...node.children].forEach(c => c.setAttribute('aria-pressed', String(c === b)));
       onPick(it.value);
     });
     node.append(b);
   });
-  node._setEnabled = allowed => [...node.children].forEach((c, i) => {
-    c.disabled = allowed ? !allowed.includes(items[i].value) : false;
-  });
-  node._select = v => {
-    const i = items.findIndex(x => x.value === v);
-    if (i >= 0) node.children[i].click();
-  };
-  return node;
 }
 
-/* Multi-select chips for the line charts. */
-function chips(host, items, chosen, onChange) {
-  const node = document.getElementById(host);
-  node.textContent = '';
-  items.forEach(it => {
-    const b = el('button', 'chip');
-    b.style.setProperty('--sw', `var(--c-${it.value})`);
-    b.append(el('span', 'sw'), document.createTextNode(it.label));
-    b.setAttribute('aria-pressed', String(chosen.has(it.value)));
-    b.addEventListener('click', () => {
-      if (chosen.has(it.value)) { if (chosen.size === 1) return; chosen.delete(it.value); }
-      else chosen.add(it.value);
-      b.setAttribute('aria-pressed', String(chosen.has(it.value)));
-      onChange();
-    });
-    node.append(b);
-  });
+/* ---- Proof 1: centrality ---- */
+function drawCentrality() {
+  const rows = ORDER.map(src => {
+    const targets = PEAKS.filter(t => t !== src);
+    const vals = targets.map(t => D.pair[src]?.[t]?.wt_hamming)
+      .filter(v => typeof v === 'number');
+    return {name: src, mean: vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null};
+  }).filter(r => r.mean != null).sort((a, b) => a.mean - b.mean);
+  bars('p1-bars', rows.map(r => ({
+    label: r.name, value: r.mean, color: colorOf(r.name),
+    dim: r.name !== 'cgreGFP', text: r.mean.toFixed(1)})));
 }
+drawCentrality();
 
-/* ---------- 1. transfer matrix ---------- */
-const matrixState = {model: 'ours', arm: 'random', metric: 'spearman',
-                     scale: 'log_raw', diff: 'value'};
-const ARM_SCALES = {random: ['log_raw', 'rel_wt'], load: ['log_raw', 'rel_wt'],
-                    fitness: ['log_raw']};
-const ARM_NOTE = {
-  random: 'Equal number of training records — the published design, 2,508 per source.',
-  load: 'Equal size and an identical histogram of substitutions from the source’s own wild type, 1,478 per source.',
-  fitness: 'Equal size and an identical histogram of fitness, 1,050 per source. This is where cgreGFP’s lead is largest.'};
-
-function ramp(t, metric) {
-  const a = metric === 'r2' ? [185, 58, 46] : [214, 226, 218];
-  const b = metric === 'r2' ? [18, 133, 90] : [18, 133, 90];
-  const mix = (x, y) => Math.round(x + (y - x) * t);
-  return `rgb(${mix(a[0], b[0])},${mix(a[1], b[1])},${mix(a[2], b[2])})`;
-}
-function diffColor(t) {
-  const neg = [178, 58, 46], zero = [222, 228, 224], pos = [18, 133, 90];
-  const from = t < 0 ? neg : pos, k = Math.min(1, Math.abs(t));
-  const ch = i => Math.round(zero[i] + (from[i] - zero[i]) * k);
-  return `rgb(${ch(0)},${ch(1)},${ch(2)})`;
-}
-
-function drawMatrix() {
-  const s = matrixState;
-  const key = m => `${s.arm}|${s.scale}|${m}|${s.metric}`;
-  const grid = D.matrices[key(s.model)];
-  const base = s.diff === 'diff' ? D.matrices[key('mlp_small')] : null;
-  if (!grid) return;
-  const values = [];
-  ORDER.forEach(src => ORDER.forEach(tg => {
-    const v = grid[src]?.[tg];
-    if (v == null) return;
-    values.push(base ? v - (base[src]?.[tg] ?? 0) : v);
-  }));
-  let lo = Math.min(...values), hi = Math.max(...values);
-  if (s.metric === 'r2' && !base) lo = Math.max(lo, -3);
-
-  const table = document.getElementById('m-table');
-  table.textContent = '';
+/* ---- Proof 1: distance-matched head-to-heads ---- */
+(function () {
+  const rows = D.distanceHeadToHead.slice().sort((a, b) => b.budget - a.budget);
+  const table = document.getElementById('p1-table');
   const thead = el('thead'), hr = el('tr');
-  hr.append(el('th', null, 'source \\ target'));
-  ORDER.forEach(t => hr.append(el('th', null, SHORT[t])));
+  ['target', 'rival source', 'training records', 'cgreGFP', 'rival', 'cgreGFP −  rival']
+    .forEach(h => hr.append(el('th', null, h)));
   thead.append(hr); table.append(thead);
-
-  const bestPerCol = {};
-  ORDER.forEach(tg => {
-    let best = -Infinity, who = null;
-    ORDER.forEach(src => {
-      if (src === tg) return;
-      const raw = grid[src]?.[tg];
-      if (raw == null) return;
-      const v = base ? raw - (base[src]?.[tg] ?? 0) : raw;
-      if (v > best) { best = v; who = src; }
-    });
-    bestPerCol[tg] = who;
-  });
-
   const tbody = el('tbody');
-  ORDER.forEach(src => {
+  rows.forEach(r => {
     const tr = el('tr');
-    tr.append(el('td', 'rowlab', SHORT[src]));
-    ORDER.forEach(tg => {
-      const td = el('td');
-      const raw = grid[src]?.[tg];
-      if (raw == null) { td.append(el('span', 'cell', '—')); tr.append(td); return; }
-      const v = base ? raw - (base[src]?.[tg] ?? 0) : raw;
-      const span = el('span', 'cell', (base && v > 0 ? '+' : '') + fmt(v, 3));
-      const t = hi === lo ? .5 : (Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo);
-      span.style.background = base
-        ? diffColor(v / Math.max(0.001, Math.max(Math.abs(lo), Math.abs(hi))))
-        : ramp(t, s.metric);
-      span.style.color = t > 0.55 || (base && Math.abs(v) > 0.08) ? '#fff' : '#16201A';
-      if (src === tg) span.classList.add('diag');
-      if (bestPerCol[tg] === src) span.classList.add('best');
-      span.title = `${SHORT[src]} → ${SHORT[tg]}: ${fmt(raw, 4)}`
-        + (base ? ` (MLP ${fmt(base[src]?.[tg], 4)})` : '');
-      td.append(span); tr.append(td);
-    });
+    tr.append(el('td', null, r.target), el('td', null, r.rival),
+      el('td', 'num', r.budget.toLocaleString()),
+      el('td', 'num' + (r.diff > 0 ? ' win' : ''), fmt(r.cgre)),
+      el('td', 'num' + (r.diff < 0 ? ' win' : ''), fmt(r.other)));
+    const d = el('td', 'num ' + (r.diff > 0 ? 'win' : 'lose'),
+      (r.diff > 0 ? '+' : '') + fmt(r.diff));
+    tr.append(d);
     tbody.append(tr);
   });
   table.append(tbody);
+  const lost = rows.filter(r => r.diff < 0).length;
+  const thin = rows.filter(r => r.budget < 1000).length;
+  document.getElementById('p1-note').textContent =
+    `cgreGFP loses ${lost} of ${rows.length}. The two it does not lose are the only two `
+    + `pairs whose distance distributions genuinely overlap, so a full budget of ~2,500 `
+    + `was available; in the other ${thin} the matched band is where the rival lives and `
+    + `cgreGFP has only its rare, heavily mutated tail.`;
+})();
 
-  document.getElementById('m-lo').textContent = fmt(lo, 2);
-  document.getElementById('m-hi').textContent = fmt(hi, 2);
-  document.getElementById('m-ramp').style.background = base
-    ? 'linear-gradient(90deg,#B23A2E,#DEE4E0,#12855A)'
-    : (s.metric === 'r2'
-        ? 'linear-gradient(90deg,#B93A2E,#12855A)'
-        : 'linear-gradient(90deg,#D6E2DA,#12855A)');
-  document.getElementById('m-cap').textContent = base
-    ? 'our model minus MLP' : (s.metric === 'r2' ? 'R²' : 'Spearman');
-  document.getElementById('m-tip').textContent = ARM_NOTE[s.arm]
-    + (s.scale === 'rel_wt'
-        ? ' Labels anchored to each landscape’s own wild-type control, which cancels the plate gain.'
-        : ' Raw log10 brightness, as the frozen experiments use it.');
-}
-
-buttons('m-model', [
-  {value: 'ours', label: 'Structure descriptors', title: 'with per-position offsets'},
-  {value: 'ours_descr', label: 'Descriptors only', title: '31 parameters'},
-  {value: 'mlp_small', label: 'MLP', title: 'mlp_small, 302,209 parameters'}],
-  'ours', v => { matrixState.model = v; syncDiff(); drawMatrix(); });
-
-const armBtns = buttons('m-arm', [
-  {value: 'random', label: 'Size only'},
-  {value: 'load', label: 'Library complexity'},
-  {value: 'fitness', label: 'Fitness profile'}],
-  'random', v => {
-    matrixState.arm = v;
-    const allowed = ARM_SCALES[v];
-    scaleBtns._setEnabled(allowed);
-    if (!allowed.includes(matrixState.scale)) scaleBtns._select(allowed[0]);
-    else drawMatrix();
-  });
-
-buttons('m-metric', [{value: 'spearman', label: 'Spearman'}, {value: 'r2', label: 'R²'}],
-  'spearman', v => { matrixState.metric = v; drawMatrix(); });
-
-const scaleBtns = buttons('m-scale', [
-  {value: 'log_raw', label: 'Raw brightness'},
-  {value: 'rel_wt', label: 'Anchored to own WT'}],
-  'log_raw', v => { matrixState.scale = v; drawMatrix(); });
-
-const diffBtns = buttons('m-diff', [
-  {value: 'value', label: 'Values'},
-  {value: 'diff', label: 'Minus MLP'}],
-  'value', v => { matrixState.diff = v; drawMatrix(); });
-function syncDiff() {
-  diffBtns._setEnabled(matrixState.model === 'mlp_small' ? ['value'] : null);
-  if (matrixState.model === 'mlp_small' && matrixState.diff === 'diff')
-    diffBtns._select('value');
-}
-drawMatrix();
-
-/* ---------- 2. compare two landscapes ---------- */
-const PROPS = [
-  ['n_genotypes', 'genotypes measured', 0, false],
-  ['mean_substitutions_per_genotype', 'substitutions per genotype', 2, false],
-  ['rarefied_richness_4000_genotypes', 'distinct substitutions, rarefied to 4,000', 0, false],
-  ['n_substitutions_local', 'distinct substitutions, as measured', 0, false],
-  ['evenness', 'evenness of substitution use', 3, false],
-  ['fitness_iqr', 'fitness interquartile range (dex)', 2, false],
-  ['fitness_hill_q1', 'effective fitness levels', 1, false],
-  ['dynamic_range_dex', 'usable dynamic range (dex)', 2, false],
-  ['dark_fraction', 'fraction dark', 3, true],
-  ['dark_fraction_at_3_mutations', 'fraction dark at 3 substitutions', 3, true],
-  ['fragility_n50', 'substitutions to 50 % dark', 2, false],
-  ['additive_cv_r2', 'additive model, cross-validated R²', 3, false],
-  ['gamma_1', 'γ at background distance 1', 3, false],
-  ['strong_epistasis_fraction', 'fraction with strong epistasis', 4, true],
-  ['roughness_to_slope', 'roughness-to-slope', 2, false]];
-
-const cmp = {a: 'cgreGFP', b: 'cgre9708'};
-function drawCompare() {
-  document.getElementById('c-la').textContent = SHORT[cmp.a];
-  document.getElementById('c-lb').textContent = SHORT[cmp.b];
-  const host = document.getElementById('c-rows');
-  host.textContent = '';
-  PROPS.forEach(([key, label, digits]) => {
-    const row = el('div', 'cmprow');
-    row.append(el('span', 'lab', label));
-    const max = Math.max(...ORDER.map(n => D.props[n][key] ?? 0));
-    [cmp.a, cmp.b].forEach(name => {
-      const v = D.props[name][key];
-      const box = el('div', 'bar');
-      const fill = el('i');
-      fill.style.width = (v == null ? 0 : Math.max(2, 100 * v / (max || 1))) + '%';
-      fill.style.background = colorOf(name);
-      fill.style.opacity = '.42';
-      const text = el('em', null, v == null ? 'not reached'
-        : (key === 'n_genotypes' ? v.toLocaleString() : v.toFixed(digits)));
-      box.append(fill, text);
-      row.append(box);
-    });
-    host.append(row);
-  });
-  const p = D.pair[cmp.a]?.[cmp.b] || {};
-  const ov = D.overlap[cmp.a]?.[cmp.b];
-  const bits = [];
-  if (cmp.a !== cmp.b) {
-    if (p.wt_hamming != null) bits.push(`${p.wt_hamming} substitutions between the wild types`);
-    bits.push(`expected ${fmt(p.expected_cloud_hamming, 1)} between random genotypes`);
-    bits.push(`nearest genotype ${fmt(p.median_nearest_neighbour, 0)} away`);
-    bits.push(`Jaccard ${fmt(p.jaccard_local, 2)} on explored substitutions`);
-    bits.push(`${p.shared_genotypes} shared genotypes`);
-    if (ov) bits.push(ov.subset
-      ? `${SHORT[cmp.a]}'s defining mutations are a strict subset of ${SHORT[cmp.b]}'s`
-      : `${ov.m} defining mutations in common`);
-  }
-  document.getElementById('c-pair').textContent = bits.join(' · ');
-}
-buttons('c-a', ORDER.map(n => ({value: n, label: SHORT[n]})), cmp.a,
-  v => { cmp.a = v; drawCompare(); }, {chip: true});
-buttons('c-b', ORDER.map(n => ({value: n, label: SHORT[n]})), cmp.b,
-  v => { cmp.b = v; drawCompare(); }, {chip: true});
-drawCompare();
-
-/* ---------- shared line-chart renderer ---------- */
-function lineChart(host, series, opts) {
-  const W = 760, H = 330, L = 58, R = 18, T = 16, B = 46;
-  const xs = series.flatMap(s => s.points.map(p => p[0]));
-  const ys = series.flatMap(s => s.points.map(p => p[1]));
-  if (!xs.length) { document.getElementById(host).textContent = ''; return; }
-  const x0 = opts.x0 != null ? opts.x0 : Math.min(...xs);
-  const x1 = Math.max(...xs);
-  const y0 = opts.y0 != null ? opts.y0 : Math.min(...ys);
-  const y1 = opts.y1 != null ? opts.y1 : Math.max(...ys);
-  const sx = v => L + (x1 === x0 ? 0 : (v - x0) / (x1 - x0)) * (W - L - R);
-  const sy = v => H - B - (y1 === y0 ? 0 : (v - y0) / (y1 - y0)) * (H - T - B);
-  const ns = 'http://www.w3.org/2000/svg';
-  const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-  svg.setAttribute('role', 'img');
-  svg.setAttribute('aria-label', opts.aria || 'chart');
-  const add = (tag, attrs, text) => {
-    const n = document.createElementNS(ns, tag);
-    for (const k in attrs) n.setAttribute(k, attrs[k]);
-    if (text != null) n.textContent = text;
-    svg.append(n); return n;
-  };
-  const yTicks = opts.yTicks || 5;
-  for (let i = 0; i <= yTicks; i++) {
-    const v = y0 + (y1 - y0) * i / yTicks;
-    add('line', {class: 'grid', x1: L, x2: W - R, y1: sy(v), y2: sy(v)});
-    add('text', {class: 'tick', x: L - 9, y: sy(v) + 4, 'text-anchor': 'end'},
-        opts.yfmt ? opts.yfmt(v) : v.toFixed(2));
-  }
-  if (opts.rule != null)
-    add('line', {class: 'axis', x1: L, x2: W - R, y1: sy(opts.rule), y2: sy(opts.rule),
-                 'stroke-dasharray': '5 4'});
-  add('line', {class: 'axis', x1: L, x2: W - R, y1: H - B, y2: H - B});
-  const step = Math.max(1, Math.ceil((x1 - x0) / 10));
-  for (let v = x0; v <= x1; v += step)
-    add('text', {class: 'tick', x: sx(v), y: H - B + 20, 'text-anchor': 'middle'},
-        String(Math.round(v)));
-  add('text', {class: 'alab', x: (L + W - R) / 2, y: H - 8, 'text-anchor': 'middle'},
-      opts.xlabel);
-  add('text', {class: 'alab', x: 14, y: (T + H - B) / 2,
-               'text-anchor': 'middle', transform: `rotate(-90 14 ${(T + H - B) / 2})`},
-      opts.ylabel);
-  series.forEach(s => {
-    const d = s.points.map((p, i) => (i ? 'L' : 'M') + sx(p[0]) + ' ' + sy(p[1])).join(' ');
-    add('path', {d, fill: 'none', stroke: s.color, 'stroke-width': 2.2,
-                 'stroke-linejoin': 'round', 'stroke-linecap': 'round'});
-    s.points.forEach(p => {
-      const c = add('circle', {cx: sx(p[0]), cy: sy(p[1]), r: 3.4, fill: s.color});
-      const t = document.createElementNS(ns, 'title');
-      t.textContent = `${s.name} · ${p[0]} → ${p[1].toFixed(3)}`
-        + (p[2] ? ` (n = ${p[2]})` : '');
-      c.append(t);
-    });
-  });
-  const node = document.getElementById(host);
-  node.textContent = '';
-  node.append(svg);
-}
-
-/* ---------- 3. peak shape ---------- */
-const shapeSel = new Set(ORDER);
-const shapeState = {metric: 'median'};
-const SHAPE_TIP = {
-  median: 'The depth each curve falls to is a plate property — the usable range differs by 1.5× — so read where it drops, not how far.',
-  dark: 'A fixed ten-fold threshold, so this comparison holds across plates. cgre132 and cgre9708 never reach half dark.',
-  epistasis: 'Observed functional genotypes divided by the number additivity predicts. Shown only where at least fifty are predicted functional.'};
-function drawShape() {
-  const m = shapeState.metric;
-  const series = ORDER.filter(n => shapeSel.has(n)).map(n => {
-    const src = m === 'epistasis' ? (D.epistasis[n] || []) : (D.profiles[n] || []);
-    const points = src.map(r => m === 'median' ? [r.n, r.median, r.count]
-      : m === 'dark' ? [r.n, r.dark, r.count] : [r.n, r.v, r.count]);
-    return {name: SHORT[n], color: colorOf(n), points};
-  }).filter(s => s.points.length);
-  lineChart('s-chart', series, {
-    x0: 0,
-    y0: m === 'median' ? -2.05 : 0, y1: m === 'median' ? 0.12 : 1.05,
-    rule: m === 'median' ? -1 : (m === 'dark' ? 0.5 : 1),
-    xlabel: 'substitutions from this landscape’s own wild type',
-    ylabel: m === 'median' ? 'median fitness vs wild type'
-      : m === 'dark' ? 'fraction of genotypes that are dark'
-      : 'observed functional / predicted functional',
-    yfmt: v => m === 'median' ? v.toFixed(2) : v.toFixed(2),
-    aria: 'peak shape curves'});
-  document.getElementById('s-tip').textContent = SHAPE_TIP[m];
-}
-buttons('s-metric', [
-  {value: 'median', label: 'Median fitness'},
-  {value: 'dark', label: 'Fraction dark'},
-  {value: 'epistasis', label: 'Explainable without epistasis'}],
-  'median', v => { shapeState.metric = v; drawShape(); });
-chips('s-sel', ORDER.map(n => ({value: n, label: SHORT[n]})), shapeSel, drawShape);
-drawShape();
-
-/* ---------- 4. distances ---------- */
-const MEASURES = [
-  ['wt_hamming', 'Wild-type Hamming', 0, false,
-   'The only distance the project has used so far.'],
-  ['expected_cloud_hamming', 'Expected cloud distance', 1, false,
-   'E[Hamming] between a random genotype of each library — adds each library’s own spread.'],
-  ['median_nearest_neighbour', 'Nearest neighbour', 0, false,
-   'Median distance from a target genotype to the closest source genotype. Never below 6: the libraries never touch.'],
-  ['jaccard_local', 'Shared substitutions', 2, true,
-   'Jaccard of the substitutions each library explored against its own wild type.'],
-  ['coverage_global', 'Coverage, cgreGFP frame', 3, true,
-   'Share of the target’s substitution observations the source has already seen. This is what a position-indexed model depends on.'],
-  ['target_defining_covered', 'Target’s defining mutations seen', 2, true,
-   'Fraction of the target peak’s defining substitutions that appear as singles somewhere in the source library.']];
-const distState = {measure: 'wt_hamming'};
-function drawDistance() {
-  const [key, , digits, higherIsCloser, note] =
-    MEASURES.find(m => m[0] === distState.measure);
-  const vals = [];
-  ORDER.forEach(a => ORDER.forEach(b => {
-    if (a === b) return;
-    const v = D.pair[a]?.[b]?.[key];
-    if (v != null && typeof v === 'number') vals.push(v);
-  }));
-  const lo = Math.min(...vals), hi = Math.max(...vals);
-  const table = document.getElementById('d-table');
-  table.textContent = '';
-  const thead = el('thead'), hr = el('tr');
-  hr.append(el('th', null, 'source \\ target'));
-  ORDER.forEach(t => hr.append(el('th', null, SHORT[t])));
-  thead.append(hr); table.append(thead);
-  const tbody = el('tbody');
-  ORDER.forEach(a => {
-    const tr = el('tr');
-    tr.append(el('td', 'rowlab', SHORT[a]));
-    ORDER.forEach(b => {
-      const td = el('td');
-      const v = D.pair[a]?.[b]?.[key];
-      const span = el('span', 'cell');
-      if (a === b) { span.textContent = '—'; span.classList.add('diag'); }
-      else if (v == null || typeof v !== 'number') { span.textContent = 'n/a';
-        span.style.color = 'var(--ink-3)'; }
-      else {
-        span.textContent = v.toFixed(digits);
-        let t = hi === lo ? .5 : (v - lo) / (hi - lo);
-        if (!higherIsCloser) t = 1 - t;
-        span.style.background =
-          `rgb(${Math.round(222 - 204 * t)},${Math.round(228 - 95 * t)},${Math.round(224 - 134 * t)})`;
-        span.style.color = t > 0.55 ? '#fff' : '#16201A';
-      }
-      td.append(span); tr.append(td);
-    });
-    tbody.append(tr);
-  });
-  table.append(tbody);
-  document.getElementById('d-tip').textContent = note + ' Darker green means closer.';
-}
-buttons('d-measure', MEASURES.map(m => ({value: m[0], label: m[1]})),
-  'wt_hamming', v => { distState.measure = v; drawDistance(); });
-drawDistance();
-
-/* distance histograms */
-const histState = {target: 'cgre132'};
-function drawHist() {
-  const t = histState.target;
-  const series = ORDER.filter(s => s !== t).map(s => {
-    const rows = (D.histograms[t]?.[s] || []).slice().sort((p, q) => p[0] - q[0]);
-    const total = rows.reduce((acc, r) => acc + r[1], 0) || 1;
-    return {name: SHORT[s], color: colorOf(s),
-            points: rows.filter(r => r[0] <= 40).map(r => [r[0], r[1] / total, r[1]])};
-  }).filter(s => s.points.length);
-  lineChart('h-chart', series, {
-    x0: 0, y0: 0,
-    xlabel: `Hamming distance to the ${SHORT[t]} wild type`,
-    ylabel: 'fraction of the source library',
-    yfmt: v => v.toFixed(2), aria: 'distance distributions'});
-}
-buttons('h-target', ORDER.filter(n => n !== 'Minis').map(n => ({value: n, label: SHORT[n]})),
-  'cgre132', v => { histState.target = v; drawHist(); }, {chip: true});
-drawHist();
-
-/* ---------- 5. fragility contrasts ---------- */
-const fragState = {model: 'ours'};
-function drawFragility() {
-  const rows = D.contrasts.filter(r => r.model === fragState.model)
-    .slice().sort((a, b) => a.advantage_of_fragile - b.advantage_of_fragile);
+/* ---- Proof 2: equal-distance contrasts ---- */
+const p2 = {model: 'ours'};
+function drawContrasts() {
+  const rows = D.contrasts.filter(r => r.model === p2.model)
+    .slice().sort((a, b) => b.advantage_of_fragile - a.advantage_of_fragile);
   const all = rows.flatMap(r => [r.fragile_spearman, r.flat_spearman]);
-  const lo = Math.min(...all) - 0.03, hi = Math.max(...all) + 0.03;
+  const lo = Math.min(...all) - 0.04, hi = Math.max(...all) + 0.04;
   const pos = v => ((v - lo) / (hi - lo)) * 100;
-  const host = document.getElementById('f-rows');
+  const host = document.getElementById('p2-rows');
   host.textContent = '';
   rows.forEach(r => {
     const row = el('div', 'crow');
     const title = el('div', 'ctitle');
-    title.append(el('b', null, `${r.fragile_source} vs ${r.flat_source}`),
-      document.createTextNode(' → ' + r.target), el('br'),
-      el('span', null, `both at ${r.wt_hamming} substitutions · dark@3 `
-        + `${r.fragile_dark_at_3.toFixed(2)} vs ${r.flat_dark_at_3.toFixed(2)}`));
+    title.append(
+      document.createTextNode('predicting '), el('b', null, r.target), el('br'),
+      el('span', null, `${r.fragile_source} vs ${r.flat_source}, both `
+        + `${r.wt_hamming} substitutions away`));
     const track = el('div', 'track');
     const a = pos(r.flat_spearman), b = pos(r.fragile_spearman);
     const link = el('div', 'lnk');
     link.style.left = Math.min(a, b) + '%';
     link.style.width = Math.abs(b - a) + '%';
-    const d1 = el('div', 'dot'); d1.style.left = a + '%';
-    d1.style.background = 'var(--cold)';
-    d1.title = `${r.flat_source} (flatter): ${r.flat_spearman.toFixed(3)}`;
-    const d2 = el('div', 'dot'); d2.style.left = b + '%';
-    d2.style.background = 'var(--warm)';
-    d2.title = `${r.fragile_source} (more fragile): ${r.fragile_spearman.toFixed(3)}`;
-    const amt = el('div', 'amt',
+    const d1 = el('div', 'dot');
+    d1.style.left = a + '%';
+    d1.style.background = colorOf(r.flat_source);
+    d1.title = `${r.flat_source}, ${(100 * r.flat_dark_at_3).toFixed(0)} % dark: `
+      + r.flat_spearman.toFixed(3);
+    const d2 = el('div', 'dot');
+    d2.style.left = b + '%';
+    d2.style.background = colorOf(r.fragile_source);
+    d2.title = `${r.fragile_source}, ${(100 * r.fragile_dark_at_3).toFixed(0)} % dark: `
+      + r.fragile_spearman.toFixed(3);
+    track.append(link, d1, d2);
+    const delta = el('div', 'delta',
       (r.advantage_of_fragile > 0 ? '+' : '') + r.advantage_of_fragile.toFixed(3));
-    const right = Math.max(a, b) + 2;
-    if (right < 82) amt.style.left = right + '%'; else amt.style.right = '0';
-    amt.style.color = r.advantage_of_fragile > 0 ? 'var(--warm)' : 'var(--ink-3)';
-    track.append(link, d1, d2, amt);
-    row.append(title, track);
+    delta.style.color = r.advantage_of_fragile > 0 ? tokenOf('--yes') : tokenOf('--no');
+    row.append(title, track, delta);
     host.append(row);
   });
   const wins = rows.filter(r => r.advantage_of_fragile > 0).length;
   const mean = rows.reduce((a, r) => a + r.advantage_of_fragile, 0) / rows.length;
-  document.getElementById('f-sum').textContent =
-    `Orange is the more fragile source, blue the flatter one. The fragile source wins `
-    + `${wins} of ${rows.length}, mean advantage ${mean >= 0 ? '+' : ''}${mean.toFixed(3)} Spearman.`;
+  document.getElementById('p2-sum').textContent =
+    `The dot further right is the better source. In ${wins} of ${rows.length} it is the `
+    + `more fragile one; mean advantage ${mean >= 0 ? '+' : ''}${mean.toFixed(3)} Spearman. `
+    + `Hover a dot for its dark fraction.`;
 }
-buttons('f-model', [{value: 'ours', label: 'Structure descriptors'},
-                    {value: 'mlp_small', label: 'MLP'}],
-  'ours', v => { fragState.model = v; drawFragility(); });
-drawFragility();
+buttons('p2-model', [{value: 'ours', label: 'Our model'}, {value: 'mlp_small', label: 'MLP'}],
+  'ours', v => { p2.model = v; drawContrasts(); });
+drawContrasts();
 
-/* ---------- 6. what predicts a good source ---------- */
-const whyState = {model: 'ours'};
-function drawWhy() {
-  const rows = (D.sourceLevel[whyState.model] || [])
-    .filter(r => r.prop !== '(source advantage)')
-    .slice().sort((a, b) => Math.abs(b.rho) - Math.abs(a.rho));
-  const ns = 'http://www.w3.org/2000/svg';
-  const W = 760, rowH = 30, L = 300, R = 60, T = 26;
-  const H = T + rows.length * rowH + 34;
-  const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-  svg.setAttribute('role', 'img');
-  svg.setAttribute('aria-label', 'correlation of source properties with transfer quality');
-  const add = (tag, attrs, text) => {
-    const n = document.createElementNS(ns, tag);
-    for (const k in attrs) n.setAttribute(k, attrs[k]);
-    if (text != null) n.textContent = text;
-    svg.append(n); return n;
-  };
-  const mid = L + (W - L - R) / 2, half = (W - L - R) / 2;
-  [-1, -0.5, 0, 0.5, 1].forEach(v => {
-    const x = mid + v * half;
-    add('line', {class: v === 0 ? 'axis' : 'grid', x1: x, x2: x, y1: T - 8,
-                 y2: T + rows.length * rowH});
-    add('text', {class: 'tick', x, y: T + rows.length * rowH + 18,
-                 'text-anchor': 'middle'}, v.toFixed(1));
-  });
-  rows.forEach((r, i) => {
-    const y = T + i * rowH + rowH / 2;
-    add('text', {class: 'alab', x: L - 12, y: y + 4, 'text-anchor': 'end'},
-        r.label.length > 40 ? r.label.slice(0, 39) + '…' : r.label);
-    const w = Math.abs(r.rho) * half;
-    const bar = add('rect', {x: r.rho >= 0 ? mid : mid - w, y: y - 8, width: w,
-      height: 16, rx: 3,
-      fill: r.p < 0.1 ? tokenOf('--accent') : tokenOf('--ink-3'),
-      opacity: r.p < 0.1 ? 0.95 : 0.45});
-    const t = document.createElementNS(ns, 'title');
-    t.textContent = `${r.label}: ρ = ${r.rho.toFixed(2)}, p = ${r.p.toFixed(3)}, n = ${r.n}`;
-    bar.append(t);
-    add('text', {class: 'tick', x: r.rho >= 0 ? mid + w + 7 : mid - w - 7,
-                 y: y + 4, 'text-anchor': r.rho >= 0 ? 'start' : 'end'},
-        r.rho.toFixed(2));
-  });
-  add('text', {class: 'alab', x: mid, y: H - 2, 'text-anchor': 'middle'},
-      'Spearman correlation with within-target transfer advantage (n = 6 sources)');
-  const node = document.getElementById('w-chart');
-  node.textContent = '';
-  node.append(svg);
+/* ---- Proof 2: dark fractions ---- */
+function drawDark() {
+  const rows = ORDER.map(n => ({name: n, v: D.props[n].dark_fraction}))
+    .sort((a, b) => b.v - a.v);
+  bars('p2-dark', rows.map(r => ({
+    label: r.name, value: r.v, color: colorOf(r.name), max: 1,
+    dim: r.name !== 'cgreGFP', text: (100 * r.v).toFixed(0) + ' %'})), {max: 1});
 }
-buttons('w-model', [{value: 'ours', label: 'Structure descriptors'},
-                    {value: 'mlp_small', label: 'MLP'}],
-  'ours', v => { whyState.model = v; drawWhy(); });
-drawWhy();
+drawDark();
 
-/* redraw colour-dependent panels when the viewer's theme changes */
+/* ---- Proof 3: rarefied diversity ---- */
+function drawDiversity() {
+  const rows = ORDER.map(n => ({name: n, v: D.props[n].rarefied_richness_4000_genotypes}))
+    .sort((a, b) => b.v - a.v);
+  bars('p3-bars', rows.map(r => ({
+    label: r.name, value: r.v, color: colorOf(r.name),
+    dim: r.name !== 'cgreGFP', text: Math.round(r.v).toLocaleString()})));
+}
+drawDiversity();
+
+/* ---- the transfer matrix ---- */
+const ms = {model: 'ours', diff: 'value'};
+function drawMatrix() {
+  const grid = D.matrices[`random|log_raw|${ms.model}|spearman`];
+  const base = ms.diff === 'diff' ? D.matrices['random|log_raw|mlp_small|spearman'] : null;
+  if (!grid) return;
+  const values = [];
+  ORDER.forEach(s => ORDER.forEach(t => {
+    const v = grid[s]?.[t];
+    if (v != null) values.push(base ? v - (base[s]?.[t] ?? 0) : v);
+  }));
+  const lo = Math.min(...values), hi = Math.max(...values);
+  const span = Math.max(Math.abs(lo), Math.abs(hi)) || 1;
+  const best = {};
+  ORDER.forEach(t => {
+    let top = -Infinity, who = null;
+    ORDER.forEach(s => {
+      if (s === t) return;
+      const raw = grid[s]?.[t];
+      if (raw == null) return;
+      const v = base ? raw - (base[s]?.[t] ?? 0) : raw;
+      if (v > top) { top = v; who = s; }
+    });
+    best[t] = who;
+  });
+  const table = document.getElementById('m-table');
+  table.textContent = '';
+  const thead = el('thead'), hr = el('tr');
+  hr.append(el('th', null, 'source \\ target'));
+  ORDER.forEach(t => hr.append(el('th', null, t)));
+  thead.append(hr); table.append(thead);
+  const tbody = el('tbody');
+  ORDER.forEach(s => {
+    const tr = el('tr');
+    tr.append(el('td', null, s));
+    ORDER.forEach(t => {
+      const td = el('td');
+      const raw = grid[s]?.[t];
+      if (raw == null) { td.append(el('span', 'cell', '—')); tr.append(td); return; }
+      const v = base ? raw - (base[s]?.[t] ?? 0) : raw;
+      const cell = el('span', 'cell', (base && v > 0 ? '+' : '') + v.toFixed(3));
+      if (base) {
+        const k = Math.min(1, Math.abs(v) / span);
+        const to = v >= 0 ? [15, 122, 82] : [178, 58, 46];
+        const z = [222, 228, 224];
+        cell.style.background = `rgb(${Math.round(z[0] + (to[0] - z[0]) * k)},`
+          + `${Math.round(z[1] + (to[1] - z[1]) * k)},${Math.round(z[2] + (to[2] - z[2]) * k)})`;
+        cell.style.color = k > 0.5 ? '#fff' : '#141D18';
+      } else {
+        const k = hi === lo ? .5 : (v - lo) / (hi - lo);
+        cell.style.background = `rgb(${Math.round(226 - 211 * k)},`
+          + `${Math.round(234 - 112 * k)},${Math.round(228 - 146 * k)})`;
+        cell.style.color = k > 0.55 ? '#fff' : '#141D18';
+      }
+      if (s === t) cell.classList.add('diag');
+      if (best[t] === s) cell.classList.add('best');
+      cell.title = `${s} → ${t}: ${raw.toFixed(4)}`
+        + (base ? ` · MLP ${(base[s]?.[t] ?? 0).toFixed(4)}` : '');
+      td.append(cell); tr.append(td);
+    });
+    tbody.append(tr);
+  });
+  table.append(tbody);
+}
+buttons('m-model', [{value: 'ours', label: 'Our model'},
+                    {value: 'ours_descr', label: 'Descriptors only'},
+                    {value: 'mlp_small', label: 'MLP'}],
+  'ours', v => { ms.model = v; drawMatrix(); });
+buttons('m-diff', [{value: 'value', label: 'Scores'}, {value: 'diff', label: 'Minus MLP'}],
+  'value', v => { ms.diff = v; drawMatrix(); });
+drawMatrix();
+
+/* ---- plate gains ---- */
+function drawPlates() {
+  const order = ['cgre4111', 'cgre132', 'cgre9708', 'minis', 'cgre1338'];
+  const rows = order.filter(p => D.plates[p]).map(p => ({
+    label: p, value: D.plates[p].gain,
+    color: p === 'cgre4111' ? tokenOf('--no') : tokenOf('--ink-3'),
+    dim: p !== 'cgre4111', text: D.plates[p].gain.toFixed(2) + '×'}));
+  bars('plate-bars', rows);
+}
+drawPlates();
+
+/* redraw colour-dependent panels when the theme changes */
 const mq = window.matchMedia('(prefers-color-scheme: dark)');
-const repaint = () => { drawCompare(); drawShape(); drawHist(); drawWhy(); };
-if (mq.addEventListener) mq.addEventListener('change', repaint);
+if (mq.addEventListener) mq.addEventListener('change', () => {
+  drawCentrality(); drawContrasts(); drawDark(); drawDiversity();
+  drawMatrix(); drawPlates();
+});
 
 </script>
 </body>

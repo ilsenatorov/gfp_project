@@ -17,6 +17,7 @@ results/structure_model_preliminary/*
 !results/peak_characterization/
 results/peak_characterization/*
 !results/peak_characterization/REPORT.md
+!results/peak_characterization/DETAILS.md
 !results/peak_characterization/*.csv
 !results/peak_characterization/*.json
 !results/peak_characterization/*.png
