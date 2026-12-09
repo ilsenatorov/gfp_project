@@ -204,8 +204,26 @@ Three things are worth separating:
   JS divergence stalls at 0.354. Clamping at the floor — zero extra parameters,
   and physically correct since the assay cannot report lower — brings JS to
   **0.043** and Spearman to **0.925**.
-* The descriptor prior is worth **+0.031 Spearman** over the *same* per-position
-  capacity fitted without it (0.859 vs 0.828).
+* **Inside one protein the descriptors add almost nothing.** Against a properly
+  fitted control — the same per-position columns, jointly ridged, with no
+  descriptors at all — they are worth +0.000 additively (0.859 vs 0.859) and
+  +0.007 in the full model (0.924 vs 0.917). An earlier version of this report
+  claimed +0.031 against a weaker two-stage control; that comparison was unfair
+  and the number is withdrawn.
+
+  This sharpens rather than weakens the story. Within a protein the work is done
+  by the per-position weights and the link; across proteins those weights cannot
+  transfer at all, and the descriptors are the whole model. The two claims are
+  cleanly separable:
+
+  | | within cgreGFP | cross-species |
+  |---|---|---|
+  | descriptors only | 0.750 | **0.641** |
+  | per-position weights only | 0.859 | not defined — no shared frame |
+  | both | 0.859 | — |
+
+  So the within-protein win over MLP and CNN is attributable to the **censored
+  saturating link**, not to the descriptors, and should be described that way.
 
 **Caveat:** the published CNN/MLP figures are 10-fold cross-validation
 (`docs/BENCHMARK_RESULTS.md`); the rows above are the frozen 60/20/20 test split.
@@ -300,6 +318,70 @@ peak→peak and collapses cgre1338-sourced models to a constant. Each peak has i
 own floor (1.69–1.76) and natural cgreGFP's is 2.77, so a floor fitted on the
 source is simply the wrong threshold for the target. Censoring stays a
 within-landscape device.
+
+## 3b. Which descriptors are mutation-specific, and what each group buys
+
+Of the 29 descriptors, **17 depend only on the position** and are therefore
+identical for all 19 substitutions at that site; **12 depend on which amino acid
+replaces which**.
+
+| | descriptors |
+|---|---|
+| position only (17) | rel_sasa, n_contacts_8, n_contacts_10, dist_chromophore, dist_centroid, bfactor_z, ss_helix, ss_strand, ss_coil, is_chromophore, wt_glycine, wcn, pos_mean_ddg, pos_max_ddg, ortholog_conserved, pssm_wt, pssm_entropy |
+| mutation-specific (12) | **ddg**, ddg_missing, blosum62, d_hydropathy, d_volume, d_charge, d_flexibility, mut_proline, mut_glycine, d_aromatic, mut_is_ortholog_residue, pssm_mut |
+
+**Every geometric descriptor is position-only.** The structure is read once from
+the wild type and never re-modelled for a mutant, so burial, contacts and
+distances cannot distinguish an alanine from a tryptophan at the same site. The
+one descriptor carrying mutation-specific *structural* information is **Rosetta
+ddG**, which was computed per substitution with repacking — part of why it is
+the strongest single feature. The rest of the mutation-specific group is
+chemistry and evolutionary profile, not geometry.
+
+Cross-species leave-one-out, best source per target, Spearman:
+
+| feature set | params | cgreGFP | amacGFP | ppluGFP | avGFP | mean |
+|---|---:|---:|---:|---:|---:|---:|
+| all 29 | 31 | +0.694 | +0.555 | +0.604 | +0.711 | **+0.641** |
+| position-only (17) | 19 | +0.627 | +0.490 | +0.573 | +0.650 | +0.585 |
+| mutation-specific (12) | 14 | +0.629 | +0.349 | +0.415 | +0.703 | +0.524 |
+| all minus geometry (18) | 20 | +0.668 | +0.405 | +0.459 | +0.741 | +0.568 |
+| mutation-specific minus ddG (10) | 12 | +0.538 | +0.266 | +0.336 | +0.647 | +0.447 |
+| published MLP | 302,209 | +0.411 | +0.419 | +0.050 | +0.545 | +0.356 |
+
+Three things follow. Knowing only *how important a site is*, with no information
+about which residue arrives, already beats MLP by **+0.23** — most of the
+cross-species signal is positional. The two groups are complementary, not
+redundant (0.585 and 0.524 separately, 0.641 together). And dropping geometry
+costs 0.073, concentrated on amacGFP and ppluGFP, the two distant targets.
+
+## 3c. What each layer buys inside one protein
+
+Natural cgreGFP, frozen 60/20/20 split, test n = 4,904:
+
+| model | params | ρ | R² | RMSE | JS div | predicted at floor |
+|---|---:|---:|---:|---:|---:|---:|
+| linear regression, position-only descriptors | 19 | 0.686 | 0.405 | 0.595 | 0.549 | 0% |
+| linear regression on all descriptors | 31 | 0.750 | 0.462 | 0.566 | 0.514 | 0% |
+| + jointly fitted sigmoid | 33 | 0.759 | 0.600 | 0.488 | 0.366 | 0% |
+| + censoring | 33 | 0.759 | 0.600 | 0.488 | 0.366 | 0% |
+| linear regression + per-position weights | 1,571 | 0.859 | 0.597 | 0.489 | 0.464 | 0% |
+| + post-hoc monotone link | 1,571 | 0.859 | 0.840 | 0.309 | 0.338 | 0.2% |
+| + jointly fitted sigmoid | 1,573 | 0.892 | 0.922 | 0.216 | 0.357 | 0% |
+| **+ censoring (full model)** | **1,573** | **0.924** | **0.912** | 0.229 | **0.041** | 43.0% |
+| control: per-position weights, no descriptors | 1,542 | 0.859 | 0.588 | 0.495 | 0.518 | 0% |
+| control + sigmoid + censoring | 1,544 | 0.917 | 0.903 | 0.240 | 0.041 | 42.1% |
+| published MLP (10-fold CV) | 302,209 | 0.897 | 0.880 | | | |
+| published CNN on OHE (10-fold CV) | 4,698,881 | 0.900 | 0.912 | | | |
+
+Reading the ladder: a plain ridge on descriptors reaches 0.750. Per-position
+weights take it to 0.859 and are the single biggest step. A monotone link
+applied *afterwards* leaves Spearman untouched at 0.859 and only repairs
+calibration (R² 0.597 → 0.840); fitting the same curve *jointly* moves the
+ranking to 0.892. Censoring adds nothing to the descriptor-only rows, because
+those predictions never reach the floor anyway, but on top of the per-position
+model it is what produces the atom at the detection limit: JS divergence 0.357 →
+0.041 and ρ 0.892 → 0.924.
 
 ## 4. Ablations — does structure actually help?
 
