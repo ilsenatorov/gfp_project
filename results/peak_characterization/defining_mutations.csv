@@ -1,0 +1,5 @@
+landscape,n_defining,n_with_ddg,ddg_sum_kcal,ddg_mean_kcal,ddg_max_kcal,mean_rel_sasa_z,mean_dist_chromophore_z,mutations
+cgre132,6,5,-10.27,-2.05,-0.06,1.177,0.692,A2T(no ddG) T4P(-0.9) E34V(-2.7) M161L(-0.1) M172L(-0.7) L197P(-5.9)
+cgre1338,6,5,0.18,0.04,1.42,0.686,0.394,L3P(no ddG) I17V(-1.4) T40A(-0.4) K75Q(+0.4) D170E(+0.1) D214G(+1.4)
+cgre4111,12,11,-8.99,-0.82,5.06,1.223,0.759,A2E(no ddG) T4P(-0.9) D54V(+0.3) R78P(-3.3) A81V(+5.1) T124N(+1.1) K131N(-0.8) A149V(-7.2) M172L(-0.7) L197M(-1.4) E215D(-0.5) T220K(-0.6)
+cgre9708,12,11,-3.29,-0.3,2.28,1.156,0.83,A2T(no ddG) T4P(-0.9) E11D(+0.6) E34V(-2.7) I97T(+2.3) N116D(+0.4) I152V(+2.1) M161L(-0.1) M172L(-0.7) A190V(+1.1) E192V(+0.4) L197P(-5.9)

@@ -1,0 +1,33 @@
+model,kind,property,label,spearman_raw,p_raw,spearman_within_target,p_within_target,n_cells
+ours,source,n_genotypes,library size,0.206,0.274,0.434,0.0165,30
+ours,source,dark_fraction_at_3_mutations,fragility (dark fraction at 3 mutations),0.17,0.3684,0.141,0.4576,30
+ours,source,sd_fitness,spread of fitness,0.157,0.4082,0.457,0.0112,30
+ours,source,informative_fraction,fraction in the measurable middle,-0.202,0.2848,-0.218,0.248,30
+ours,source,additive_cv_r2,additive model CV R2,-0.085,0.6568,0.197,0.296,30
+ours,source,roughness_to_slope,roughness-to-slope,-0.114,0.5491,-0.518,0.0034,30
+ours,source,strong_epistasis_fraction,fraction with strong epistasis,0.157,0.4082,0.457,0.0112,30
+ours,source,gamma_1,gamma at background distance 1,-0.085,0.6568,0.197,0.296,30
+ours,source,rarefied_richness_at_4000,rarefied substitution richness,0.1,0.5978,-0.073,0.7003,30
+ours,source,dynamic_range_dex,usable dynamic range,0.03,0.8731,0.407,0.0256,30
+ours,pair,wt_hamming,wild-type Hamming distance,-0.493,0.0274,-0.302,0.1953,20
+ours,pair,expected_cloud_hamming,expected distance between clouds,-0.499,0.005,-0.185,0.329,30
+ours,pair,median_nearest_neighbour,median nearest-neighbour distance,-0.62,0.0003,-0.306,0.1,30
+ours,pair,coverage_global,"source coverage of the target, cgreGFP frame",0.133,0.4841,0.54,0.002,30
+ours,pair,jaccard_local,"shared substitutions, own-wild-type frame",0.038,0.8406,0.042,0.826,30
+ours,pair,target_defining_covered,target's defining mutations seen by the source,0.121,0.6107,0.461,0.0405,20
+mlp_small,source,n_genotypes,library size,0.238,0.2055,0.554,0.0015,30
+mlp_small,source,dark_fraction_at_3_mutations,fragility (dark fraction at 3 mutations),0.206,0.274,0.353,0.0558,30
+mlp_small,source,sd_fitness,spread of fitness,0.301,0.106,0.642,0.0001,30
+mlp_small,source,informative_fraction,fraction in the measurable middle,-0.26,0.1645,-0.405,0.0265,30
+mlp_small,source,additive_cv_r2,additive model CV R2,-0.053,0.7809,0.019,0.9199,30
+mlp_small,source,roughness_to_slope,roughness-to-slope,-0.159,0.4014,-0.481,0.0071,30
+mlp_small,source,strong_epistasis_fraction,fraction with strong epistasis,0.301,0.106,0.642,0.0001,30
+mlp_small,source,gamma_1,gamma at background distance 1,-0.053,0.7809,0.019,0.9199,30
+mlp_small,source,rarefied_richness_at_4000,rarefied substitution richness,0.15,0.429,0.145,0.4431,30
+mlp_small,source,dynamic_range_dex,usable dynamic range,0.157,0.4082,0.452,0.0121,30
+mlp_small,pair,wt_hamming,wild-type Hamming distance,-0.582,0.0071,-0.302,0.1953,20
+mlp_small,pair,expected_cloud_hamming,expected distance between clouds,-0.505,0.0045,-0.099,0.6029,30
+mlp_small,pair,median_nearest_neighbour,median nearest-neighbour distance,-0.648,0.0001,-0.257,0.1706,30
+mlp_small,pair,coverage_global,"source coverage of the target, cgreGFP frame",0.162,0.3938,0.507,0.0042,30
+mlp_small,pair,jaccard_local,"shared substitutions, own-wild-type frame",0.03,0.8737,0.078,0.6803,30
+mlp_small,pair,target_defining_covered,target's defining mutations seen by the source,0.093,0.6958,0.457,0.0429,20

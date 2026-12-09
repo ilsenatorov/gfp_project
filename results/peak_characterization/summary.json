@@ -1,0 +1,27 @@
+{
+  "rarefaction_sample_observations": 4000,
+  "rarefaction_sample_genotypes": 4000,
+  "dark_threshold_rel_wt": -1.0,
+  "reference_plate": "cgre132",
+  "plate_log10_gains": {
+    "cgre132": 0.0,
+    "cgre1338": -0.2118,
+    "cgre4111": 0.4385,
+    "cgre9708": -0.0046,
+    "minis": -0.1094
+  },
+  "landscapes": 17,
+  "minis": [
+    "cgre2880",
+    "cgre900x",
+    "cgre985",
+    "cgre83",
+    "cgre626",
+    "cgre121",
+    "cgre3224",
+    "cgre567",
+    "cgre575",
+    "cgre1414",
+    "cgre13"
+  ]
+}

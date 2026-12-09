@@ -1,0 +1,6 @@
+plate,reference_plate,n_shared_controls,log10_gain,linear_gain,log10_gain_sd_over_controls,cgreGFP_wt_control_raw,table
+cgre132,cgre132,17,0.0,1.0,0.0,1739.2,240228__aadata_cgre132_c075-genotypes__err1__cgreWTgates.csv
+cgre1338,cgre132,17,-0.2118,0.614,0.0379,1112.6,240228B__aadata_cgre1338_c075-genotypes__err1__cgreWTgates.csv
+cgre4111,cgre132,17,0.4385,2.745,0.029,4780.3,240228__aadata_cgre4111_c075-genotypes__err1__cgreWTgates.csv
+cgre9708,cgre132,17,-0.0046,0.99,0.0242,1709.2,240228__aadata_cgre9708_c075-genotypes__err1__cgreWTgates.csv
+minis,cgre132,17,-0.1094,0.777,0.0338,1437.3,240228__aadata_cgre12minis_c075-genotypes__err1__cgreWTgates.csv
