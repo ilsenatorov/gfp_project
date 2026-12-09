@@ -574,8 +574,10 @@ inside one protein family, where sequence divergence is held constant.
 The two effects are separable and they point in different directions for
 different sources:
 
-- **Distance is the first-order term.** Remove it (distance-matched arm) and
-  cgreGFP's advantage reverses.
+- **Distance is the first-order term.** Across all 30 source-target cells,
+  transfer Spearman correlates with the median nearest-neighbour distance at
+  ρ = −0.62 (ours) and −0.65 (MLP). Remove the distance (distance-matched arm)
+  and cgreGFP's advantage reverses.
 - **Given distance, fragility is the second-order term**, worth +0.08 to +0.15
   Spearman. Remove it (fitness-matched arm) and cgre4111's advantage vanishes
   while cgreGFP's grows.
@@ -583,6 +585,11 @@ different sources:
   one axis and respectable on the other.
 
 ![transfer vs distance](transfer_vs_distance.png)
+
+Each point is one source-target cell, coloured by source. The correlation is
+partly confounded with how hard each target is — some targets are both distant
+from everything and intrinsically hard — which is why the within-target
+version below is the one to trust for source-level claims.
 
 ### What the numbers do *not* support
 
