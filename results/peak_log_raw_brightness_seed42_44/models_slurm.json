@@ -1,0 +1,14 @@
+{
+  "submit_host": "slurm-submit.lsv.uni-saarland.de",
+  "cnn_ohe_array_job_id": 634,
+  "esm_features_job_id": 635,
+  "cnn_esm_array_job_id": 640,
+  "cnn_esm_dependency": "afterok:635",
+  "report_job_id": 641,
+  "report_dependency": "afterok:634:640",
+  "array_indices_per_model": "0-17",
+  "maximum_concurrent_fits_per_model": 4,
+  "gpus_per_fit": 1,
+  "gpu_constraint": "vram32g",
+  "status_at_submission": "submitted"
+}

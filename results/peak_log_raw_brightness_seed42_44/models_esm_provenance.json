@@ -1,0 +1,40 @@
+{
+  "protocol_sha256": "55173274bd38fe11b65bb8631368362a525e4e7931d1f048b9882d2668eebc1b",
+  "records_sha256": "aea03b175651b8f31cf2457701f32e5a94dd77e1c7c7d7147b6f7df13ceabc56",
+  "feature_sha256": "7130d79a0f366a9eff151d9176f9d4e5bfd38b81de1a78ccf9d656e5125986a4",
+  "shape": [
+    41705,
+    235,
+    640
+  ],
+  "newly_embedded": 4828,
+  "caches": [
+    {
+      "directory": "/nethome/akolchina/gfp_project/esm_embeddings/cgreGFP_t30",
+      "manifest_sha256": "8ffc143942015d9f5dbfcc10fa9a58f8ff7ea3f95918654978d123afed4f3ad7",
+      "reused": 13304
+    },
+    {
+      "directory": "/nethome/akolchina/gfp_project/esm_embeddings/cgre132_t30",
+      "manifest_sha256": "de2b99a591ae285008f44fec54ece131c724ab95f6c4e1e0cf40bd5cb45b870a",
+      "reused": 4267
+    },
+    {
+      "directory": "/nethome/akolchina/gfp_project/esm_embeddings/cgre1338_t30",
+      "manifest_sha256": "90b7ff59eb9d77696a678513f10c22e91e6af7699368577c17f6cb307317de35",
+      "reused": 7725
+    },
+    {
+      "directory": "/nethome/akolchina/gfp_project/esm_embeddings/cgre4111_t30",
+      "manifest_sha256": "c1bb488286cb32ec2e3147b4d3ef95135f8fdf2f9b0344b27b984e9aecd5ed5c",
+      "reused": 7401
+    },
+    {
+      "directory": "/nethome/akolchina/gfp_project/esm_embeddings/cgre9708_t30",
+      "manifest_sha256": "811e1627e82e22017969d75e071f8535684605a489e3996ab157a0d2a983f502",
+      "reused": 4180
+    }
+  ],
+  "model": "facebook/esm2_t30_150M_UR50D",
+  "revision": "a695f6045e2e32885fa60af20c13cb35398ce30c"
+}

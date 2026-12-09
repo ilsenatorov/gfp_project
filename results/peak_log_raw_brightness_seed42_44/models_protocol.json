@@ -1,0 +1,279 @@
+{
+  "tasks": {
+    "tier1__row00": {
+      "kind": "combination",
+      "sources": [
+        "cgreGFP"
+      ],
+      "source_groups": [
+        "cgreGFP"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgreGFP"
+    },
+    "tier1__row04": {
+      "kind": "combination",
+      "sources": [
+        "cgre132"
+      ],
+      "source_groups": [
+        "cgre132"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre132"
+    },
+    "tier1__row05": {
+      "kind": "combination",
+      "sources": [
+        "cgre1338"
+      ],
+      "source_groups": [
+        "cgre1338"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre1338"
+    },
+    "tier1__row06": {
+      "kind": "combination",
+      "sources": [
+        "cgre4111"
+      ],
+      "source_groups": [
+        "cgre4111"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre4111"
+    },
+    "tier1__row07": {
+      "kind": "combination",
+      "sources": [
+        "cgre9708"
+      ],
+      "source_groups": [
+        "cgre9708"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "cgre9708"
+    },
+    "tier1__row08": {
+      "kind": "combination",
+      "sources": [
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "source_groups": [
+        "Minis"
+      ],
+      "targets": [
+        "cgreGFP",
+        "cgre132",
+        "cgre1338",
+        "cgre4111",
+        "cgre9708",
+        "cgre13",
+        "cgre567",
+        "cgre575",
+        "cgre3224",
+        "cgre1414",
+        "cgre626",
+        "cgre2880",
+        "cgre900x",
+        "cgre121",
+        "cgre83",
+        "cgre985"
+      ],
+      "n_train": 2508,
+      "n_validation": 836,
+      "tier": 1,
+      "label": "Minis"
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "MLP",
+    "CNN_OHE",
+    "CNN_ESM"
+  ],
+  "cnn_settings": {
+    "epochs": 120,
+    "min_epochs": 60,
+    "patience": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "mlp_settings": {
+    "epochs": 30,
+    "patience": 10,
+    "batch_size": 32,
+    "lr": 0.001
+  },
+  "manifests": {
+    "subsets/tier1__row00/42.csv": "5188b957711e09fe79afb3836e72c3aaf56eb99325883e4f34448beb0e103960",
+    "subsets/tier1__row00/43.csv": "3213b47762e1490daa24f772544e750ad0034ab516b77c62f8ce4c2bd3c47a0c",
+    "subsets/tier1__row00/44.csv": "7df975ad199f424dda739ddc64e659621fdd7414c8818d6c237603cb761734b1",
+    "subsets/tier1__row04/42.csv": "e5da5811368509c3f06a6410809497258cec7f24f480dda556b5f2152926785c",
+    "subsets/tier1__row04/43.csv": "429591094b4a5eac98c63e2558c207dab4c148fbd0f351dca0ec512cc3df2966",
+    "subsets/tier1__row04/44.csv": "d039ba54f80214c83de402c7c3c3069893adbe2024e031f0b6b5e0a2db5f4921",
+    "subsets/tier1__row05/42.csv": "0d050eba49ff2f9c0147941c4f27d4d749c9c8ef5467204ccbe9d936a1fe9641",
+    "subsets/tier1__row05/43.csv": "f719149abced2efb8620da142a9e416f614852713b68d8728b78fcd21df9dd88",
+    "subsets/tier1__row05/44.csv": "acbfaf98e1ee36dce1504d17a09b1e4cc3b94926cf176598e11330c642d12639",
+    "subsets/tier1__row06/42.csv": "840cd39f60d46e3ff88341092b64adc64c5be30e72b7e828db37190de9b46076",
+    "subsets/tier1__row06/43.csv": "f859b7879bd4451d4c693d333a1612be38b01c28a96cb36b4eed8297b0e91965",
+    "subsets/tier1__row06/44.csv": "e2fb30f26cdd2ddc2bfccf0095d410060c4efeedf1d7f4b6df6e14a456dff65f",
+    "subsets/tier1__row07/42.csv": "628c845e645651d05223848bb5b1a799a9d04af6c184cd8a8d7e31225ae7ae5f",
+    "subsets/tier1__row07/43.csv": "491ab2db6a63ff4d998f7d23e193c6bf49a9a0c015240a85804b9674a0d2790e",
+    "subsets/tier1__row07/44.csv": "f20ef2edfa408f1b7f0b967509937a63bd0b6835d8d9135f40627bdb9e160f7b",
+    "subsets/tier1__row08/42.csv": "34ac382aae153bbbec22102885d6f6300350df3e16bdc4a01c77e59d11eb71af",
+    "subsets/tier1__row08/43.csv": "1b9cd88676c392f327062b195515a0e38b87310cedef839d39359d1654ce7210",
+    "subsets/tier1__row08/44.csv": "4f54123f2931e945a5a319b37a7fe171165376f9a0162a705ae7598523b68833"
+  },
+  "source_hashes": {
+    "scripts/peak_transfer_models.py": "0600cb5f54fbc8761f2162fe3b068cc3ca73000be67067b93b926c41215431c1",
+    "scripts/peak_selection_training.py": "157d5bd05e1f56dbed78cc15ec0314125ae4eb1288b94c65141c623f9b91456d",
+    "scripts/peak_rotation/run.py": "b9ec9dc5c2506b0ea7808ca9eb78f0a941c6c55d09571a204c20d4345e319a5f",
+    "scripts/transfer_benchmark/models.py": "3b56f505baa4b675ad365ec04d0c53eae7604a8e826fe682db3d0f808fb3512e",
+    "scripts/esm_benchmark/models.py": "ca73a9d82558c30c83be9fdf58e99b1d4a06a2535c6fdaa58ac3e4151675da5f",
+    "scripts/aubin_model.py": "0b7e22c90f8c54c85e70b92dd7f603499e54043c86e69b0e0ec93ac1b0c703a4",
+    "scripts/regression_metrics.py": "01460f1e41cb8809ff44f08536832a3ac1cc94088f0365df8d3f41e29cf9893c"
+  },
+  "files": {
+    "records.csv": "ebf46ecf8e44f9f79854ff7459e8835a6bbde56949d3688a0132bf264778b411",
+    "test_records.csv": "e7eb1f63dd65958244408f4cc516b7639187e54835e2c5cf4ecdfc7f6a73b8af",
+    "mlp_reference.csv": "b63e530df1e7c5bfac8aee117691d4863427b50afebd73b2464bfe1e9b2fc176"
+  },
+  "original_raw_protocol_sha256": "5afc802497bd87bf9acd8dc4d515f7708d2a7eb1d408a7a112d884a9582b40f1",
+  "original_parent_protocol_sha256": "dfa67a5e10fbee6b0d8498367691180a02483f6d1f42d5375c6724c685d06c28",
+  "esm": {
+    "model": "facebook/esm2_t30_150M_UR50D",
+    "revision": "a695f6045e2e32885fa60af20c13cb35398ce30c",
+    "layer": 30,
+    "channels": 640,
+    "frozen": true,
+    "special_tokens": "excluded",
+    "storage": "float16",
+    "inference": "float32"
+  },
+  "test_counts": {
+    "cgreGFP": 4904,
+    "cgre132": 854,
+    "cgre1338": 1787,
+    "cgre4111": 1643,
+    "cgre9708": 836,
+    "Minis": 949
+  },
+  "policy": "Identical ordered train/validation manifests and frozen tests for all models. Peak/Minis training and validation use log10(raw brightness); WT and test labels unchanged. CNN targets standardized using training-only mean/SD, then predictions restored. CNN OHE and ESM share training settings and CNN topology except input channels. MLP retains its original recipe; architecture comparisons include training-recipe differences."
+}
