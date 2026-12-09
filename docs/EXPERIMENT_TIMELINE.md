@@ -6,6 +6,12 @@ use the [experiment catalog](EXPERIMENT_CATALOG.md).
 
 ## Latest activity
 
+### 9 December 2026 — sequence-only architecture bake-off
+
+- [Sequence-only architecture bake-off](../results/seqfit_bakeoff/REPORT.md): five architectures sharing one additive-plus-sigmoid readout, differing only in where a substitution's effect comes from. A **17-parameter** descriptor model beats every published baseline on all three cells (+0.616 / +0.421 / +0.605 Spearman against `aubin_linear` +0.448 / +0.172 and `mlp_small` +0.340 / -0.048 / +0.561) and turns R2 from **-28.2 to +0.28** and **-238.8 to -0.03**: the cross-species failure is calibration, not ranking. Neither pairwise couplings (rank-1 or per-pair) nor a measured-effect lookup table nor an alignment-free local-context model earns its parameters. No PDB, no Rosetta ddG. A screen only: three cells, one seed.
+- Found en route: `pssm_wt`/`pssm_mut`/`pssm_entropy` are **silently zero for amacGFP and avGFP** in every published structure-model number, because `scripts/structure_model/extra_features.py:62` matches the extant-FP alignment by exact string equality (amacGFP is present as `GFPxm` at Hamming 3; avGFP differs from our F64L reference at one position). Fixed in `scripts/seqfit/features.py`; the structure-model side is **not** yet fixed.
+- Also: the `ortholog_leave_one_out_v2` freeze predates commit `3ef3dee`, so three hashed scripts and `baseline_v1/sequences.csv` no longer match their recorded digests and that experiment can no longer be resumed in place. Splits, tests and alignments all still verify, and 139,272 labels read back from the frozen runs' own predictions agree to 0.0.
+
 ### 8 December 2026 — structure-aware mutation-descriptor model
 
 - [Structure-aware mutation-descriptor model](../results/structure_model_preliminary/REPORT.md): a 31-parameter model on protein-agnostic mutation descriptors (experimental structures, Rosetta ddG, chemistry) with a jointly fitted censored saturating link. Beats MLP by **+0.285 Spearman** and CNN by **+0.426** on the frozen four-protein leave-one-out protocol, best in all 28 target-by-source combinations; beats MLP by +0.065 on the 6x6 artificial-peak matrix; reaches 0.925 Spearman / 0.913 R2 within natural cgreGFP against CNN's 0.900 / 0.912. Preliminary: only the cross-species arm runs on a frozen protocol.

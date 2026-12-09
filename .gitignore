@@ -14,6 +14,15 @@ results/structure_model_preliminary/*
 !results/structure_model_preliminary/*.pdf
 !results/structure_model_preliminary/*.svg
 
+!results/seqfit_bakeoff/
+results/seqfit_bakeoff/*
+!results/seqfit_bakeoff/REPORT.md
+!results/seqfit_bakeoff/ABLATION.md
+!results/seqfit_bakeoff/STRUCTURE_VS_SEQUENCE.md
+!results/seqfit_bakeoff/*.csv
+!results/seqfit_bakeoff/*.png
+!results/seqfit_bakeoff/*.pdf
+
 !results/peak_characterization/
 results/peak_characterization/*
 !results/peak_characterization/REPORT.md
