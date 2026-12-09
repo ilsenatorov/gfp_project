@@ -9,6 +9,7 @@ use the [experiment catalog](EXPERIMENT_CATALOG.md).
 ### 8 December 2026 — structure-aware mutation-descriptor model
 
 - [Structure-aware mutation-descriptor model](../results/structure_model_preliminary/REPORT.md): a 31-parameter model on protein-agnostic mutation descriptors (experimental structures, Rosetta ddG, chemistry) with a jointly fitted censored saturating link. Beats MLP by **+0.285 Spearman** and CNN by **+0.426** on the frozen four-protein leave-one-out protocol, best in all 28 target-by-source combinations; beats MLP by +0.065 on the 6x6 artificial-peak matrix; reaches 0.925 Spearman / 0.913 R2 within natural cgreGFP against CNN's 0.900 / 0.912. Preliminary: only the cross-species arm runs on a frozen protocol.
+- [Artificial-peak characterisation and matched-split transfer](../results/peak_characterization/REPORT.md): fitness peak shape, four ruggedness measures, rarefied diversity, six inter-peak distance measures and mutation overlap for all six cgreGFP-family landscapes; transfer under four matching rules (2,798 fits). cgreGFP's advantage is proximity first and fragility second; mutational diversity explains nothing. Reports a 2.74x plate gain between the collaborator tables that accounts for most of the negative cross-peak R2.
 
 ### 7 December 2026 — RQ1 fluorescence-scale ablation
 

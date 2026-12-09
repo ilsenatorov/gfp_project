@@ -1,0 +1,7 @@
+target,source,common_support
+cgre132,Minis,5
+cgre1338,cgre4111,14
+cgre1338,cgre9708,13
+cgre1338,Minis,2
+cgre9708,cgre132,73
+cgre9708,Minis,30

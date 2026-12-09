@@ -1,0 +1,55 @@
+{
+  "parent_protocol": "55173274bd38fe11b65bb8631368362a525e4e7931d1f048b9882d2668eebc1b",
+  "files": {
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/records.csv": "ebf46ecf8e44f9f79854ff7459e8835a6bbde56949d3688a0132bf264778b411",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/test_records.csv": "e7eb1f63dd65958244408f4cc516b7639187e54835e2c5cf4ecdfc7f6a73b8af",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/jobs.csv": "ceca148084aec98bee3df53437d24f7ac189d4ddbe65bb070ad368af9aacc881",
+    "/data/users/akolchina/gfp_project_structure_model/descriptors/cgreGFP.npz": "5af474ab9fbe363a06ec4a28cc44d460bf23a997d11485467cf0eb02e2281c3a",
+    "/data/users/akolchina/gfp_project_structure_model/descriptors/manifest.json": "a002780e8c3ea6ae3c2c2d6201e0394e2e674ec64734c23a8207eb0856956551",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row00/42.csv": "5188b957711e09fe79afb3836e72c3aaf56eb99325883e4f34448beb0e103960",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row00/43.csv": "3213b47762e1490daa24f772544e750ad0034ab516b77c62f8ce4c2bd3c47a0c",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row00/44.csv": "7df975ad199f424dda739ddc64e659621fdd7414c8818d6c237603cb761734b1",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row04/42.csv": "e5da5811368509c3f06a6410809497258cec7f24f480dda556b5f2152926785c",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row04/43.csv": "429591094b4a5eac98c63e2558c207dab4c148fbd0f351dca0ec512cc3df2966",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row04/44.csv": "d039ba54f80214c83de402c7c3c3069893adbe2024e031f0b6b5e0a2db5f4921",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row05/42.csv": "0d050eba49ff2f9c0147941c4f27d4d749c9c8ef5467204ccbe9d936a1fe9641",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row05/43.csv": "f719149abced2efb8620da142a9e416f614852713b68d8728b78fcd21df9dd88",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row05/44.csv": "acbfaf98e1ee36dce1504d17a09b1e4cc3b94926cf176598e11330c642d12639",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row06/42.csv": "840cd39f60d46e3ff88341092b64adc64c5be30e72b7e828db37190de9b46076",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row06/43.csv": "f859b7879bd4451d4c693d333a1612be38b01c28a96cb36b4eed8297b0e91965",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row06/44.csv": "e2fb30f26cdd2ddc2bfccf0095d410060c4efeedf1d7f4b6df6e14a456dff65f",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row07/42.csv": "628c845e645651d05223848bb5b1a799a9d04af6c184cd8a8d7e31225ae7ae5f",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row07/43.csv": "491ab2db6a63ff4d998f7d23e193c6bf49a9a0c015240a85804b9674a0d2790e",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row07/44.csv": "f20ef2edfa408f1b7f0b967509937a63bd0b6835d8d9135f40627bdb9e160f7b",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row08/42.csv": "34ac382aae153bbbec22102885d6f6300350df3e16bdc4a01c77e59d11eb71af",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row08/43.csv": "1b9cd88676c392f327062b195515a0e38b87310cedef839d39359d1654ce7210",
+    "/data/users/akolchina/gfp_project/peak_transfer_models_seed42_44/subsets/tier1__row08/44.csv": "4f54123f2931e945a5a319b37a7fe171165376f9a0162a705ae7598523b68833",
+    "/nethome/akolchina/gfp_project/scripts/mutation_bag_benchmark.py": "64142c332d1b10b95b002528c5fa6239ad849f5fb5a3702978867a115a7901e5",
+    "/nethome/akolchina/gfp_project/scripts/peak_selection_training.py": "157d5bd05e1f56dbed78cc15ec0314125ae4eb1288b94c65141c623f9b91456d",
+    "/nethome/akolchina/gfp_project/scripts/structure_model/frames.py": "f48d5eb09dfded39fc8a07959bb47566ae336d664e087488961ac43aab5cd41b"
+  },
+  "settings": {
+    "epochs": 120,
+    "min_epochs": 60,
+    "patience": 20,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "arms": [
+    "Linear_OHE",
+    "Linear_bag",
+    "MLP_OHE",
+    "MLP_bag",
+    "CNN_OHE",
+    "CNN_bag"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "train": 2508,
+  "validation": 836,
+  "policy": "Frozen parent labels and splits; training-only scaling; source-only validation. All mutations relative to cgre WT including peak-defining substitutions. All neural arms use the parent CNN recipe and unrestricted linear output. Ridge alpha=1 for both linear arms. No saturating link added."
+}

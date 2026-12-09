@@ -1,0 +1,17 @@
+peak_a,peak_b,n_a,n_b,shared_mutations,shared_positions,a_subset_of_b
+cgre132,cgre132,6,6,6,6,0
+cgre132,cgre1338,6,6,0,0,0
+cgre132,cgre4111,6,12,2,4,0
+cgre132,cgre9708,6,12,6,6,1
+cgre1338,cgre132,6,6,0,0,0
+cgre1338,cgre1338,6,6,6,6,0
+cgre1338,cgre4111,6,12,0,0,0
+cgre1338,cgre9708,6,12,0,0,0
+cgre4111,cgre132,12,6,2,4,0
+cgre4111,cgre1338,12,6,0,0,0
+cgre4111,cgre4111,12,12,12,12,0
+cgre4111,cgre9708,12,12,2,4,0
+cgre9708,cgre132,12,6,6,6,0
+cgre9708,cgre1338,12,6,0,0,0
+cgre9708,cgre4111,12,12,2,4,0
+cgre9708,cgre9708,12,12,12,12,0

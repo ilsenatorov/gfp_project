@@ -1,0 +1,33 @@
+model,property,label,n_sources,spearman,p
+ours,n_genotypes,library size,6,0.771,0.0724
+ours,sd_fitness,spread of fitness,6,0.771,0.0724
+ours,strong_epistasis_fraction,fraction with strong epistasis,6,0.771,0.0724
+ours,informative_fraction,fraction in the measurable middle,6,-0.657,0.1562
+ours,roughness_to_slope,roughness-to-slope,6,-0.6,0.208
+ours,dark_fraction_at_3_mutations,fragility (dark fraction at 3 mutations),6,0.543,0.2657
+ours,dynamic_range_dex,usable dynamic range,6,0.429,0.3965
+ours,rarefied_richness_at_4000,rarefied substitution richness,6,0.257,0.6228
+ours,additive_cv_r2,additive model CV R2,6,-0.086,0.8717
+ours,gamma_1,gamma at background distance 1,6,-0.086,0.8717
+ours,(source advantage),cgreGFP,,0.0572,
+ours,(source advantage),cgre4111,,0.0201,
+ours,(source advantage),Minis,,-0.0051,
+ours,(source advantage),cgre1338,,-0.018,
+ours,(source advantage),cgre9708,,-0.0183,
+ours,(source advantage),cgre132,,-0.0358,
+mlp_small,n_genotypes,library size,6,0.771,0.0724
+mlp_small,sd_fitness,spread of fitness,6,0.771,0.0724
+mlp_small,strong_epistasis_fraction,fraction with strong epistasis,6,0.771,0.0724
+mlp_small,informative_fraction,fraction in the measurable middle,6,-0.657,0.1562
+mlp_small,roughness_to_slope,roughness-to-slope,6,-0.6,0.208
+mlp_small,dark_fraction_at_3_mutations,fragility (dark fraction at 3 mutations),6,0.543,0.2657
+mlp_small,dynamic_range_dex,usable dynamic range,6,0.429,0.3965
+mlp_small,rarefied_richness_at_4000,rarefied substitution richness,6,0.257,0.6228
+mlp_small,additive_cv_r2,additive model CV R2,6,-0.086,0.8717
+mlp_small,gamma_1,gamma at background distance 1,6,-0.086,0.8717
+mlp_small,(source advantage),cgreGFP,,0.0856,
+mlp_small,(source advantage),cgre4111,,0.0523,
+mlp_small,(source advantage),Minis,,0.0053,
+mlp_small,(source advantage),cgre1338,,-0.0347,
+mlp_small,(source advantage),cgre9708,,-0.0518,
+mlp_small,(source advantage),cgre132,,-0.0567,
