@@ -6,6 +6,7 @@ live in the linked reports.
 
 ## Latest results and data statistics
 
+- **[Global epistasis with structural features: four-protein leave-one-out transfer](results/ge_structural_ortholog_leave_one_out_seed42_46/REPORT.md)** — companion to the four-protein leave-one-out design; five seeds, frozen draws and test records reused unchanged.
 - **[Structure-aware mutation-descriptor model](results/structure_model_preliminary/REPORT.md)** — a 31-parameter model on protein-agnostic mutation descriptors (experimental structures, Rosetta ddG, chemistry). On the frozen four-protein leave-one-out protocol it beats MLP by **+0.285 Spearman** and CNN by **+0.426**, and is the best model in all 28 target-by-source combinations; ppluGFP goes 0.195 → 0.604. Within natural cgreGFP it reaches 0.925 Spearman / 0.913 R² against CNN's 0.900 / 0.912, at 1/3,000 of the parameters and on CPU. Preliminary.
 
 - **[Why cgreGFP is a better training source than another peak](results/peak_characterization/REPORT.md)** · **[interactive version](https://claude.ai/artifact/24t9hP8zcKnw4T7GcRWBxJ)** ([local copy](results/peak_characterization/peak_explorer.html)) — two things decide transfer and cgreGFP has both: it sits closest to every peak, and 46 % of it is dark so it can teach what breaks. Proved by removing each in turn — match the distance and **cgreGFP loses 8 of 10 head-to-heads**; at identical distance the more fragile source wins **5 of 6**, +0.079 Spearman. Size, library complexity and mutational diversity are all ruled out. Also finds raw `brightness` differs **2.74x** between collaborator plates, which accounts for most of the negative transfer R2 in the published matrices.
@@ -159,6 +160,7 @@ Unless a report explicitly states otherwise:
 | MLP | Fully connected nonlinear positional one-hot model |
 | CNN on OHE | Convolutional model operating on positional one-hot sequences |
 | Embedding models | MLP, Ridge or XGBoost on ESM-2 or ProteinBERT representations |
+| Global epistasis with structural features | Per-mutation-token additive effect shared across proteins through the alignment column, plus a network on chemistry and structure (`scripts/ge_structural/`) |
 
 Cross-protein positional models use an explicit reference alignment; alignment
 gaps are represented by zero feature vectors. Exact architectures and training

@@ -1,0 +1,14 @@
+universe = vanilla
+initialdir = /nethome/akolchina/gfp_project
+executable = /nethome/akolchina/gfp_project/condor/run_ge_structural.sh
+arguments = $(target) $(condition) $(seed)
+should_transfer_files = NO
+request_cpus = 1
+request_memory = 5GB
+request_disk = 2GB
+request_gpus = 0
+requirements = (TARGET.UidDomain == "lsv.uni-saarland.de")
+output = /data/users/akolchina/gfp_project/ge_structural_ortholog_leave_one_out_v2_seed42_46_runs/condor/cpu_$(target)_$(condition)_$(seed).$(ClusterId).out
+error = /data/users/akolchina/gfp_project/ge_structural_ortholog_leave_one_out_v2_seed42_46_runs/condor/cpu_$(target)_$(condition)_$(seed).$(ClusterId).err
+log = /data/users/akolchina/gfp_project/ge_structural_ortholog_leave_one_out_v2_seed42_46_runs/condor/cpu.$(ClusterId).log
+queue target,condition,seed from /data/users/akolchina/gfp_project/ge_structural_ortholog_leave_one_out_v2_seed42_46_runs/cpu_jobs.txt

@@ -6,6 +6,10 @@ use the [experiment catalog](EXPERIMENT_CATALOG.md).
 
 ## Latest activity
 
+### 10 December 2026 — global epistasis with structural features
+
+- [Global epistasis with structural features: four-protein leave-one-out transfer](../results/ge_structural_ortholog_leave_one_out_seed42_46/REPORT.md): a per-mutation-token additive model shared across proteins through the alignment column, plus a structural/chemistry prior, added as `scripts/ge_structural/`. Reuses the existing four-protein leave-one-out design's source budgets, draws and frozen test records unchanged; five seeds.
+
 ### 8 December 2026 — structure-aware mutation-descriptor model
 
 - [Structure-aware mutation-descriptor model](../results/structure_model_preliminary/REPORT.md): a 31-parameter model on protein-agnostic mutation descriptors (experimental structures, Rosetta ddG, chemistry) with a jointly fitted censored saturating link. Beats MLP by **+0.285 Spearman** and CNN by **+0.426** on the frozen four-protein leave-one-out protocol, best in all 28 target-by-source combinations; beats MLP by +0.065 on the 6x6 artificial-peak matrix; reaches 0.925 Spearman / 0.913 R2 within natural cgreGFP against CNN's 0.900 / 0.912. Preliminary: only the cross-species arm runs on a frozen protocol.
@@ -145,6 +149,7 @@ for provenance and should not be mistaken for the latest result.
 | [`experiment_2_sampling`](../results/experiment_2_sampling/) | Archive | Early sampling comparison; [results](../results/experiment_2_sampling/RESULTS.md) |
 | [`experiment_2_training_size`](../results/experiment_2_training_size/) | Archive | Student-style training-size ablation; [results](../results/experiment_2_training_size/RESULTS.md) |
 | [`experiment_3_sampling`](../results/experiment_3_sampling/) | Archive | Earlier random/Fancy sampling experiment; [results](../results/experiment_3_sampling/RESULTS.md) |
+| [`ge_structural_ortholog_leave_one_out_seed42_46`](../results/ge_structural_ortholog_leave_one_out_seed42_46/) | Current | Global epistasis with structural features, companion to the four-protein leave-one-out design; frozen draws and test records reused unchanged; [report](../results/ge_structural_ortholog_leave_one_out_seed42_46/REPORT.md) |
 | [`gmm_gated_cnn_seed42_46`](../results/gmm_gated_cnn_seed42_46/) | Current | Two-GMM-gated CNN; [report](../results/gmm_gated_cnn_seed42_46/REPORT.md) |
 | [`gmm_gated_linear_seed42_46`](../results/gmm_gated_linear_seed42_46/) | Current | Two-GMM-gated linear predictor; [report](../results/gmm_gated_linear_seed42_46/REPORT.md) |
 | [`hurdle_esm_ridge_seed42_46`](../results/hurdle_esm_ridge_seed42_46/) | Supporting | First hurdle pilot; [report](../results/hurdle_esm_ridge_seed42_46/REPORT.md) |
